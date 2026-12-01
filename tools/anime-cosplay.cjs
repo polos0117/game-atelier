@@ -15,7 +15,7 @@ function cutsFor(d, c) {
 }
 function problems(d, gameList) {
   const bad = [], G = gameList || { cuts: [], games: [] };
-  const cuts = d.cuts || [], gameCuts = (G.cuts || []).map(c => JSON.stringify(c));
+  const cuts = d.cuts || [], gameCuts = (G.cuts || []).filter(c => c.key !== 'faithful').map(c => JSON.stringify(c));   /* 게임 목록도 2026-12-01 부터 faithful 을 끝에 둔다 — 앞 열하나만 견준다 */
   if (cuts.length !== 12) bad.push('재단은 열둘(게임 목록 열하나 + faithful)');
   if (JSON.stringify(cuts.slice(0, 11).map(c => JSON.stringify(c))) !== JSON.stringify(gameCuts)) bad.push('앞 열하나 재단이 data/game-cosplay.json 과 다르다');
   const f = cuts[11] || {};

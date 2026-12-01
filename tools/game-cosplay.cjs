@@ -8,8 +8,13 @@ const SRC = path.join(ROOT, 'data/game-cosplay.json'), SIB = ['pkm-atelier', 'el
 function check() {
   const d = JSON.parse(fs.readFileSync(SRC, 'utf8')), G = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/game-design.json'), 'utf8'));
   const keys = new Set((G.games || G.cards).map(g => g.key)), bad = [];
-  if ((d.cuts || []).length !== 11) bad.push('재단은 열하나');
-  for (const c of d.cuts || []) if (!c.key || !c.ko || !/^cut as /.test(c.en || '')) bad.push('재단 ' + c.key);
+  /* 재단 열하나 + 열두째 faithful(원작 그대로 — modest 캐릭터만, 2026-12-01 토오사카 린) */
+  const cuts = d.cuts || [], fa = cuts[cuts.length - 1] || {};
+  if (cuts.length !== 12) bad.push('재단은 열둘(열하나 + faithful)');
+  for (const c of cuts) if (!c.key || !c.ko || !/^cut as /.test(c.en || '')) bad.push('재단 ' + c.key);
+  if (fa.key !== 'faithful' || fa.modest_only !== true) bad.push('열두째 재단은 faithful(modest_only: true)');
+  if (!/\{modest\}/.test((d.text || {}).modest || '') || !String(d.modest_text || '').trim() || /[가-힣]/.test(d.modest_text || '')) bad.push('modest 글(text.modest 의 {modest} · modest_text 영어 한 줄)');
+  for (const g of d.games || []) for (const c of g.characters || []) if ('modest' in c && c.modest !== true) bad.push(g.key + ' ' + c.name + ' modest 는 true 이거나 없다');
   for (const g of d.games || []) {
     if (!keys.has(g.key)) bad.push('설계표에 없는 게임 ' + g.key);
     if (!g.en || !g.ko) bad.push(g.key + ' 이름');
