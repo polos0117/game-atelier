@@ -10,7 +10,8 @@ function check() {
   const keys = new Set((G.games || G.cards).map(g => g.key)), bad = [];
   /* 재단 열하나 + 열두째 faithful(원작 그대로 — modest 캐릭터만, 2026-12-01 토오사카 린) */
   const cuts = d.cuts || [], mods = cuts.filter(c => c.modest_ok === true);   /* 노출 재단 열하나 + 덮는 재단(modest_ok — 2026-12-01 「중간정도 의상」) */
-  if (cuts.length - mods.length !== 11 || cuts.slice(0, 11).some(c => c.modest_ok) || !mods.some(c => c.key === 'faithful')) bad.push('재단은 노출 열하나 + 덮는 재단(faithful 포함)');
+  const nExp = cuts.length - mods.length;   /* 노출 재단(성인 캐릭터만) 먼저, 덮는 재단 뒤 — 2026-12-01 「성인케릭터는 더 풀어줘」 로 노출 열일곱 */
+  if (nExp < 11 || cuts.slice(0, nExp).some(c => c.modest_ok) || !mods.some(c => c.key === 'faithful')) bad.push('재단은 노출 재단(열하나 이상) 먼저 + 덮는 재단(faithful 포함)');
   for (const c of cuts) if (!c.key || !c.ko || !/^cut as /.test(c.en || '')) bad.push('재단 ' + c.key);
   if (!/\{modest\}/.test((d.text || {}).modest || '') || !String(d.modest_text || '').trim() || /[가-힣]/.test(d.modest_text || '')) bad.push('modest 글(text.modest 의 {modest} · modest_text 영어 한 줄)');
   for (const g of d.games || []) for (const c of g.characters || []) if ('modest' in c && c.modest !== true) bad.push(g.key + ' ' + c.name + ' modest 는 true 이거나 없다');

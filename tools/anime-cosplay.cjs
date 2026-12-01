@@ -19,7 +19,8 @@ function problems(d, gameList) {
   const cuts = d.cuts || [];
   if (JSON.stringify(cuts.map(c => JSON.stringify(c))) !== JSON.stringify((G.cuts || []).map(c => JSON.stringify(c)))) bad.push('재단이 data/game-cosplay.json 과 다르다(같은 열일곱)');
   const mods = cuts.filter(c => c.modest_ok === true);
-  if (cuts.slice(0, EXPOSE_N).some(c => c.modest_ok) || mods.length !== cuts.length - EXPOSE_N || !mods.some(c => c.key === FAITHFUL)) bad.push('재단은 노출 재단 열하나 + 덮는 재단(modest_ok · faithful 포함)');
+  const nExp = cuts.length - mods.length;
+  if (nExp < EXPOSE_N || cuts.slice(0, nExp).some(c => c.modest_ok) || !mods.some(c => c.key === FAITHFUL)) bad.push('재단은 노출 재단(열하나 이상) 먼저 + 덮는 재단(modest_ok · faithful 포함)');
   for (const c of cuts) if (!c.key || !c.ko || !/^cut as /.test(c.en || '')) bad.push('재단 ' + c.key);
   for (const k of ['fixed', 'pick', 'again', 'none', 'assigned', 'modest']) if (!(d.text || {})[k]) bad.push('글 ' + k);
   if (!/\{modest\}/.test((d.text || {}).modest || '')) bad.push('text.modest 에 {modest} 자리');
