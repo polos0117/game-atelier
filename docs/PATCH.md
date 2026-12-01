@@ -12,6 +12,14 @@
 
 
 
+## 2026-12-01 · claude · Fate/Grand Order 추가 · 게임 코스프레 목록
+- 사용자 「게임공방에 fate grand order 게임을 추가해서 게임 코스튬 의상에 fate 관련 의상 등도 추가해줘」
+- data/game-design.json · data/wikidata/fate_grand_order.json — 페이트/그랜드 오더 한 편(RPG · 성장 · 요즘, 56편). 능력은 커맨드 카드 다섯 장에서 석 장을 고르는 체인과 보구 해방, 세 폼은 칼데아 제복(눈 덮인 관측소 관제실) · 전투복(불탄 도시) · 금 장식 예장(별하늘 신전), 머리 flame_orange · 눈 gold. 정한 말 셋(mystic_code_twill · seal_raise · chaldea_white_orange). 매체는 pc_online — 처음 판이 스마트폰 앱이라 맞는 말이 없어, 늘 서버에 붙는 서비스 게임 자리에 두었다. 사실 칸은 Q18339082(2015 · Lasengle · 애니플렉스 · iOS · 안드로이드) — 질의 서버가 「너무 잦다(429) — 1000초」 라 find 대신 영어 위키백과 「Fate/Grand Order」 문서 이름으로 항목을 집고(wbgetentities — 비디오 게임 · 2015-07-30 확인) pull --entity 로 받았다. 폼 지시문 충돌 0
+- data/game-cosplay.json — 게임 스물다섯(주인공 하나 열둘 · 등장인물 많음 열셋): 페이트/그랜드 오더 서번트 마흔(여 서른넷 · 남 여섯, 한글 이름 · 다른 표기 aka). 원작에서나 겉모습으로나 분명히 어른인 캐릭터만 — 십대 · 어린아이 모습(마슈 · 일리야 · 클로에 · 너서리 라임 · 잭 · 애비게일 · 엘레나 · 카마 · 니토크리스 · 오키타 등), 십대의 몸을 빌린 의사 서번트(이슈타르 · 에레쉬키갈 · BB 등), 열다섯에 성장이 멈춘 알트리아(세이버) 계열 · 모드레드 · 알트리아 캐스터는 뺐다. 알트리아는 랜서 쪽만, 메두사는 라이더 쪽만
+- tools/game-cosplay.cjs — sync 가 도시 공방(../city-atelier)에도 쓴다(도시 계획기도 같은 사본을 읽고 다르면 경고한다). 네 공방 사본에 썼다(커밋은 그 저장소에서)
+- lib/prompt-spec.js · prompt.html — 새 정한 말 셋의 영어, prompt-spec v=fgo1
+- docs/GAME_CONCEPT.md 6-9절 — 아홉째 한 편 표와 고른 까닭 · AGENTS.md — 코스프레 사본은 네 공방
+
 ## 2026-11-30 · claude · core v12 — 길고 가는 눈은 뜬 눈으로
 - 사용자 「이거봐봐 완전 못생겼잖아」(GPT 세션 베이징 사이버펑크 · 제갈량 메카 1안 — 긴 홑꺼풀 눈이 실눈 · 눈 감은 웃음으로) → 「응 고쳐서 다시 그리는데 gpt 세션에서도 그려봐야겠어」
 - lib/prompt-spec.js — style-atelier core v12 블록(core/sync.cjs): 눈 monolid_long · fox · phoenix 에 「fully open … not squinting」, half_smile 에 「eyes open」, 인상 decadent 의 heavy-lidded → 뜬 눈

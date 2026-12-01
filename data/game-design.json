@@ -193,7 +193,8 @@
    "kunoichi_silk",
    "twin_flame_twill",
    "witch_hair_weave",
-   "vision_brocade"
+   "vision_brocade",
+   "mystic_code_twill"
   ],
   "pose": [
    "dash_corner",
@@ -250,7 +251,8 @@
    "hold_counter",
    "max_flare",
    "heel_aim",
-   "wind_glide"
+   "wind_glide",
+   "seal_raise"
   ],
   "palette": [
    "neon_yellow_navy",
@@ -307,7 +309,8 @@
    "kunoichi_blue_sakura",
    "twin_flame_crimson_violet",
    "witch_black_gold_rose",
-   "teyvat_white_gold_teal"
+   "teyvat_white_gold_teal",
+   "chaldea_white_orange"
   ],
   "hair_color": [
    "antique_gold",
@@ -11855,6 +11858,176 @@
    "costume": {
     "who": "루미네(여행자)",
     "en": "Lumine's traveller look — a short white dress with gold trim and a gold-edged neckpiece, a white flower hair ornament and white thigh boots trimmed in gold"
+   }
+  },
+  {
+   "key": "fate_grand_order",
+   "title": "페이트/그랜드 오더",
+   "title_en": "Fate/Grand Order",
+   "facts": {
+    "qid": "Q18339082",
+    "year": 2015,
+    "developer": [
+     {
+      "qid": "Q111977364",
+      "ko": null,
+      "en": "Lasengle"
+     }
+    ],
+    "publisher": [
+     {
+      "qid": "Q770328",
+      "ko": "애니플렉스",
+      "en": "Aniplex"
+     }
+    ],
+    "platforms": [
+     {
+      "qid": "Q48493",
+      "ko": "iOS",
+      "en": null
+     },
+     {
+      "qid": "Q94",
+      "ko": "안드로이드 (운영체제)",
+      "en": "Android"
+     }
+    ],
+    "genres": [
+     {
+      "qid": "Q48835388",
+      "ko": "가챠 게임",
+      "en": "gacha game"
+     },
+     {
+      "qid": "Q744038",
+      "ko": "롤플레잉 비디오 게임",
+      "en": "role-playing video game"
+     }
+    ],
+    "series": null,
+    "modes": [
+     {
+      "qid": "Q208850",
+      "ko": "1인용 비디오 게임",
+      "en": "single-player video game"
+     }
+    ],
+    "wiki": {
+     "ko": "https://ko.wikipedia.org/wiki/%ED%8E%98%EC%9D%B4%ED%8A%B8/%EA%B7%B8%EB%9E%9C%EB%93%9C_%EC%98%A4%EB%8D%94",
+     "en": "https://en.wikipedia.org/wiki/Fate/Grand_Order"
+    },
+    "fetched": "2026-12-01"
+   },
+   "genre": "RPG",
+   "group": "growth",
+   "era": "modern",
+   "package": "pc_online",
+   "series": [],
+   "persona": "일곱 클래스의 영령을 불러 계약하고, 카드 석 장으로 차례를 엮어 불타 버린 역사를 되찾으러 가는 마지막 마스터",
+   "voice": {
+    "타이틀": "부름에 응해 줘. 계약은 여기서부터야.",
+    "중반": "버스터, 아츠, 퀵 — 석 장이면 충분해.",
+    "엔딩": "일곱 특이점을 다 건넜어. 이제 미래를 되찾자."
+   },
+   "desire": "불타 사라진 인류의 역사를 일곱 특이점을 바로잡아 되찾기",
+   "conflict": "혼자서는 싸울 수 없는 마스터의 약함과 그 손등에 맡겨진 영령들의 힘",
+   "symbols": [
+    "커맨드 카드",
+    "성배",
+    "소환진"
+   ],
+   "signature": [
+    "빨강·파랑·초록 테두리의 커맨드 카드 다섯 장",
+    "무지갯빛으로 빛나는 뾰족한 별 모양 결정(성정석)",
+    "금빛 성배",
+    "손등에 새겨진 붉은 세 획의 영주 문양"
+   ],
+   "signature_hold": [
+    0,
+    1,
+    2
+   ],
+   "mechanic": "세 영령의 커맨드 카드 다섯 장에서 석 장을 골라 같은 색 체인을 잇고, 차오른 게이지로 보구를 해방한다",
+   "rule": {
+    "forms": {
+     "타이틀": "들어올 때 커맨드 카드 석 장을 고른다 — 같은 색 석 장이면 이 장 동안 피해 +1",
+     "중반": "아군 셋이 한 장씩 차례로 치면 브레이브 체인 — 마지막 아군이 한 번 더 친다",
+     "엔딩": "엔딩에 들 때 게이지가 다 찼으면 보구 해방 — 맞은편 모두에 피해 3"
+    },
+    "counter": "카드는 장마다 새로 뽑힌다 — 게이지가 차기 전에 한 자리를 쓰러뜨리면 체인이 끊긴다"
+   },
+   "forms": {
+    "타이틀": {
+     "look": "가슴에 검은 띠 둘을 두른 흰 제복 재킷과 검은 주름 치마, 검은 스타킹과 흰 부츠",
+     "role": "지원",
+     "pose": "한 손을 앞으로 뻗어 손등의 붉은 문양을 내보이는 자세",
+     "setting": "눈 덮인 산꼭대기 관측소의 관제실 — 한가운데 푸르게 빛나는 커다란 지구본",
+     "homage": "칼데아 마스터 제복 — 흰 재킷의 검은 띠와 손등의 영주",
+     "expr": "determined"
+    },
+    "중반": {
+     "look": "주황 선이 들어간 검은 전투복 재킷과 짧은 치마, 허벅지에 두른 가죽 띠와 긴 장갑",
+     "role": "공격",
+     "pose": "공중에 뜬 카드 석 장 앞에서 한 손가락으로 차례를 짚어 가는 자세",
+     "setting": "불타 무너진 도시의 폐허 — 붉은 하늘 아래 검게 그을린 빌딩과 갈라진 도로",
+     "homage": "일곱 클래스의 문양이 차례로 박힌 금빛 팔찌",
+     "expr": "focused"
+    },
+    "엔딩": {
+     "look": "금실로 수놓은 흰 예장 재킷과 길게 끌리는 어깨 망토, 금빛 사슬 장식",
+     "role": "버티기",
+     "pose": "두 손으로 금빛 잔을 가슴 앞에 받쳐 들고 고개를 든 자세",
+     "setting": "별이 가득한 하늘 아래 흰 신전의 옥좌 앞 — 하늘에 고리처럼 걸린 빛의 띠",
+     "homage": "일곱 특이점을 지난 마스터의 금 장식 예장과 성배",
+     "expr": "gentle"
+    }
+   },
+   "opens": {
+    "타이틀": {
+     "scene": "바닥의 둥근 진에서 푸른 빛의 고리 셋이 솟아 돌며 눈부신 빛기둥이 선다",
+     "one_figure": true,
+     "particles": "sparks"
+    },
+    "중반": {
+     "scene": "세 줄기 빛이 사슬처럼 이어지며 땅을 가르고 솟구친다",
+     "one_figure": true,
+     "particles": "embers"
+    },
+    "엔딩": {
+     "scene": "하늘을 두른 빛의 띠가 부서지며 수많은 별똥별이 한꺼번에 쏟아져 내린다",
+     "one_figure": true,
+     "particles": "stars"
+    }
+   },
+   "ethnicity": "Japanese",
+   "silhouette": {
+    "body": "slender",
+    "hair": "side_swept",
+    "garment": "tailored_suit",
+    "material": "mystic_code_twill",
+    "pose": "seal_raise",
+    "palette": "chaldea_white_orange",
+    "hair_color": "flame_orange"
+   },
+   "face": {
+    "face_shape": "heart",
+    "eyes": "almond_wide",
+    "brows": "soft_round",
+    "nose": "small_button",
+    "lips": "full_wide",
+    "eye_color": "gold"
+   },
+   "place": "a snowbound mountaintop observatory around a glowing blue globe, and ruined cities of lost eras under a sky ringed by a band of light",
+   "rights": "타입문 · 라센글(구 딜라이트웍스) · 애니플렉스 — 이름과 인물(서번트들 · 마슈 등)이 상표·저작물이다. 원작 인물의 얼굴과 일러스트를 따라 그리지 않는다",
+   "avoid": [
+    "원작 인물(마슈 · 아르토리아 · 잔 다르크 등 서번트들)의 얼굴",
+    "Fate/Grand Order 로고·타이틀 글자",
+    "커맨드 카드의 글자(버스터·아츠·퀵)·체력 바·뽑기 화면 UI"
+   ],
+   "costume": {
+    "who": "칼데아의 마스터(마술예장 칼데아 제복)",
+    "en": "the Chaldea Master's uniform look — a fitted white high-collar jacket crossed by two black chest belts, a short black pleated skirt, black tights and white boots, with a red three-stroke crest drawn on the back of one hand"
    }
   }
  ]
