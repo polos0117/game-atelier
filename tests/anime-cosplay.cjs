@@ -8,7 +8,7 @@ const clone = x => JSON.parse(JSON.stringify(x));
 
 assert.deepEqual(A.problems(d, G), [], '지금 목록은 통과');
 const modest = d.games.flatMap(w => w.characters).find(c => c.modest), plain = d.games.flatMap(w => w.characters).find(c => !c.modest);
-assert.deepEqual(A.cutsFor(d, modest), ['faithful', 'street', 'winter', 'festival', 'formal', 'sporty'], 'modest 는 덮는 재단 여섯만(2026-12-01 「중간정도 의상」)');
+assert.deepEqual(A.cutsFor(d, modest), ['faithful', 'street', 'winter', 'festival', 'formal', 'sporty', 'swim'], 'modest 는 덮는 재단 일곱만(2026-12-01 「중간정도 의상」 · 수영복 버전)');
 assert(!A.cutsFor(d, modest).some(k => ['bikini', 'lingerie', 'bodysuit', 'leotard', 'crop_set', 'mini_dress', 'one_piece', 'corset'].includes(k)), 'modest 엔 노출 재단 없음');
 assert.equal(A.cutsFor(d, plain).length, d.cuts.length); assert(A.cutsFor(d, plain).includes('faithful') && A.cutsFor(d, plain).includes('micro_bikini'), '성인 캐릭터는 모두(노출 열일곱 + 덮는 여섯, 2026-12-01 「성인케릭터는 더 풀어줘」)');
 assert(!A.cutsFor(d, modest).some(k => ['micro_bikini', 'sheer_robe', 'cutout_dress', 'backless', 'latex', 'bunny'].includes(k)), 'modest 엔 새 노출 재단도 없음');
