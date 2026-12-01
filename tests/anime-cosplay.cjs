@@ -1,0 +1,31 @@
+/* 애니 · 만화 코스프레 목록(2026-12-01) — tools/anime-cosplay.cjs 의 검사가 진짜로 막는지 */
+const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
+const A = require('../tools/anime-cosplay.cjs');
+const ROOT = path.join(__dirname, '..');
+const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/anime-cosplay.json'), 'utf8'));
+const G = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/game-cosplay.json'), 'utf8'));
+const clone = x => JSON.parse(JSON.stringify(x));
+
+assert.deepEqual(A.problems(d, G), [], '지금 목록은 통과');
+const modest = d.games.flatMap(w => w.characters).find(c => c.modest), plain = d.games.flatMap(w => w.characters).find(c => !c.modest);
+assert.deepEqual(A.cutsFor(d, modest), ['faithful'], 'modest 는 faithful 만');
+assert.equal(A.cutsFor(d, plain).length, 11); assert(!A.cutsFor(d, plain).includes('faithful'), '보통 캐릭터는 faithful 없이 열하나');
+
+let x = clone(d); x.cuts.pop(); assert(A.problems(x, G).length, 'faithful 이 빠지면 막는다');
+x = clone(d); x.cuts[11].modest_only = false; assert(A.problems(x, G).length, 'faithful 은 modest_only');
+x = clone(d); x.cuts[0].en = 'cut as something else'; assert(A.problems(x, G).length, '재단 열하나는 게임 목록과 같다');
+x = clone(d); x.games[0].characters.push(clone(x.games[0].characters[0])); x.games[0].roster++; assert(A.problems(x, G).length, '이름 겹침');
+x = clone(d); x.games[0].characters[0].ko = ''; assert(A.problems(x, G).length, 'ko 빠짐');
+x = clone(d); x.games[0].roster++; assert(A.problems(x, G).length, 'roster = 수');
+x = clone(d); x.games[0].key = G.games[0].key; assert(A.problems(x, G).length, '게임 열쇠와 겹침');
+x = clone(d); x.games[0].characters[0].modest = false; assert(A.problems(x, G).length, 'modest 는 true 이거나 없다');
+x = clone(d); x.modest_text = '한글'; assert(A.problems(x, G).length, 'modest_text 는 영어');
+
+/* 사용자 말 그대로 — 수위를 낮춘 캐릭터 · 어른 쪽 */
+const by = (k, n) => d.games.find(w => w.key === k).characters.find(c => c.name === n);
+for (const [k, n] of [['demon_slayer', 'Tanjiro Kamado'], ['demon_slayer', 'Nezuko Kamado'], ['demon_slayer', 'Zenitsu Agatsuma'], ['fullmetal_alchemist', 'Edward Elric'], ['fullmetal_alchemist', 'Alphonse Elric (the armor)'], ['frieren', 'Frieren'], ['violet_evergarden', 'Violet Evergarden'], ['evangelion', 'Rei Ayanami']]) assert.equal(by(k, n).modest, true, n + ' modest');
+for (const [k, n] of [['evangelion', 'Misato Katsuragi'], ['re_zero', 'Roswaal L. Mathers'], ['frieren', 'Übel'], ['violet_evergarden', 'Cattleya Baudelaire'], ['demon_slayer', 'Shinobu Kocho']]) assert(!by(k, n).modest, n + ' 는 modest 아님');
+assert(!d.games.find(w => w.key === 're_zero').characters.some(c => /Beatrice/.test(c.name)), '베아트리스 없음');
+assert(!d.games.find(w => w.key === 'marvel_endgame').characters.some(c => /Shuri/.test(c.name)), '슈리 없음');
+assert(/No Way Home/.test(d.games.find(w => w.key === 'marvel_endgame').characters.find(c => (c.aka || []).includes('Spider-Man')).name), '스파이더맨은 노 웨이 홈 어른');
+console.log('PASS 애니 · 만화 코스프레: 검사 막기 아홉 · modest 재단 · 사용자 말(수위 · 어른 · 뺀 캐릭터)');

@@ -12,6 +12,13 @@
 
 
 
+## 2026-12-01 · claude · 애니 · 만화 코스프레 목록
+- 사용자 — 일상컷 코스프레 한 칸을 게임 / 애니 · 만화가 번갈아(1안), 추천 목록을 고쳐 받음: 「귀칼 : 탄지로,네즈코, 젠이츠 강연 : 엘릭형제 , 에반게리온, 리제로, 소아온, 프리렌, 바이올렛 에버가든은 의상 수위를 조금 낮춰서 추가해줘. 나머지는 그대로 추천대로 추가해줘. 나루토같은 경우는 보루토 기준으로 나루토 등장인물들 넣음 될거 같은데 나루토,사스케, 가아라 등은」 · 더함 마블(엔드게임 모습) · DC(저스티스 리그 영화 모습), 스파이더맨은 「아니다. 지금 최근 영화 기준으로는 성인이야」 → 노 웨이 홈 마지막 슈트의 어른 피터 파커, 슈리는 뺌
+- data/anime-cosplay.json — 새 목록. 꼴은 game-cosplay.json 과 같다(목록 칸도 games — 계획기의 pickCosplay · cosplayTally 가 목록만 바꿔 읽게, 열쇠는 게임 열쇠와 안 겹침). 작품 35 · 캐릭터 203(여 125 · 남 78 — 남자는 크로스플레이), 다 어른(원피스 2년 뒤 · 나루토 보루토 시대 어른 · 진격 마지막 장 · 히로아카 프로 히어로만). modest 27 — 의상 자체를 설계 그대로 다 가려 입는다(열두째 재단 faithful 만, 노출 재단 · 유혹 자세 · 상황 노출 없음, 나이는 안 드러남 — 영어 줄 modest_text · 앞글 text.modest). 재단 열하나는 게임 목록 그대로 복사
+- tools/anime-cosplay.cjs — check(꼴 · 재단 열하나 = 게임 목록 + faithful · modest 는 faithful 만 · 이름 겹침 · ko · 열쇠 겹침) · sync(네 공방 data/ 에 — 계획기 연결 때 돌린다, 아직 안 돌림) · cutsFor
+- tests/anime-cosplay.cjs — 검사가 막는지 아홉 가지 · 사용자 말(수위 · 어른 · 뺀 캐릭터)
+- AGENTS.md — 애니 · 만화 코스프레 목록 한 줄
+
 ## 2026-12-01 · claude · Fate/Grand Order 추가 · 게임 코스프레 목록
 - 사용자 「게임공방에 fate grand order 게임을 추가해서 게임 코스튬 의상에 fate 관련 의상 등도 추가해줘」
 - data/game-design.json · data/wikidata/fate_grand_order.json — 페이트/그랜드 오더 한 편(RPG · 성장 · 요즘, 56편). 능력은 커맨드 카드 다섯 장에서 석 장을 고르는 체인과 보구 해방, 세 폼은 칼데아 제복(눈 덮인 관측소 관제실) · 전투복(불탄 도시) · 금 장식 예장(별하늘 신전), 머리 flame_orange · 눈 gold. 정한 말 셋(mystic_code_twill · seal_raise · chaldea_white_orange). 매체는 pc_online — 처음 판이 스마트폰 앱이라 맞는 말이 없어, 늘 서버에 붙는 서비스 게임 자리에 두었다. 사실 칸은 Q18339082(2015 · Lasengle · 애니플렉스 · iOS · 안드로이드) — 질의 서버가 「너무 잦다(429) — 1000초」 라 find 대신 영어 위키백과 「Fate/Grand Order」 문서 이름으로 항목을 집고(wbgetentities — 비디오 게임 · 2015-07-30 확인) pull --entity 로 받았다. 폼 지시문 충돌 0
