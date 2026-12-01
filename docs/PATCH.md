@@ -12,6 +12,12 @@
 
 
 
+## 2026-12-01 · claude · 코스프레 덮는 재단 여섯(중간 정도 의상)
+- 사용자 「그러면 노출재단말고 중간정도 의상 만들어서 적용하는건?」
+- data/game-cosplay.json · data/anime-cosplay.json — 재단 열일곱 = 노출 재단 열하나 + 덮는 재단 여섯(modest_ok: 원작 그대로 · 일상 · 겨울 · 축제 유카타 · 예복 · 트레이닝 버전 — 무릎 아래 길이, 배 · 반바지 · 깊은 목선 · 비침 · 몸에 붙는 옷 없음, 알아볼 상징 소품 · 무늬는 남김). modest_text 를 이 기준으로 다시 씀. modest 캐릭터는 덮는 재단 여섯에서만, 다른 캐릭터는 열일곱 모두
+- tools/anime-cosplay.cjs cutsFor · check, tools/game-cosplay.cjs check, tests/anime-cosplay.cjs — 새 꼴
+- 네 공방 sync 는 계획기 연결 때(아직 안 함)
+
 ## 2026-12-01 · claude · FGO 코스프레 — 토오사카 린 · 에미야(아처)
 - 사용자 「fate 쪽에 토오사카 린이랑 에미야 시로(아쳐 버전)도 넣어줘」
 - data/game-cosplay.json — 페이트/그랜드 오더에 토오사카 린(modest — 원작 십대라 애니 · 만화 목록과 같은 수위 낮춤), 이미 있던 아처 EMIYA 는 한글 「에미야(아처)」 · aka Emiya Shirou (Archer). 서번트 마흔하나. 열두째 재단 faithful(원작 그대로, modest_only) · text.modest · modest_text 를 애니 · 만화 목록에서 옮김

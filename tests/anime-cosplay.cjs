@@ -8,11 +8,12 @@ const clone = x => JSON.parse(JSON.stringify(x));
 
 assert.deepEqual(A.problems(d, G), [], '지금 목록은 통과');
 const modest = d.games.flatMap(w => w.characters).find(c => c.modest), plain = d.games.flatMap(w => w.characters).find(c => !c.modest);
-assert.deepEqual(A.cutsFor(d, modest), ['faithful'], 'modest 는 faithful 만');
-assert.equal(A.cutsFor(d, plain).length, 11); assert(!A.cutsFor(d, plain).includes('faithful'), '보통 캐릭터는 faithful 없이 열하나');
+assert.deepEqual(A.cutsFor(d, modest), ['faithful', 'street', 'winter', 'festival', 'formal', 'sporty'], 'modest 는 덮는 재단 여섯만(2026-12-01 「중간정도 의상」)');
+assert(!A.cutsFor(d, modest).some(k => ['bikini', 'lingerie', 'bodysuit', 'leotard', 'crop_set', 'mini_dress', 'one_piece', 'corset'].includes(k)), 'modest 엔 노출 재단 없음');
+assert.equal(A.cutsFor(d, plain).length, 17); assert(A.cutsFor(d, plain).includes('faithful'), '보통 캐릭터는 열일곱 모두(원작 그대로 포함)');
 
-let x = clone(d); x.cuts.pop(); assert(A.problems(x, G).length, 'faithful 이 빠지면 막는다');
-x = clone(d); x.cuts[11].modest_only = false; assert(A.problems(x, G).length, 'faithful 은 modest_only');
+let x = clone(d); x.cuts = x.cuts.filter(c => c.key !== 'faithful'); assert(A.problems(x, G).length, 'faithful 이 빠지면 막는다');
+x = clone(d); x.cuts[0].modest_ok = true; assert(A.problems(x, G).length, '노출 재단에 modest_ok 를 붙이면 막는다');
 x = clone(d); x.cuts[0].en = 'cut as something else'; assert(A.problems(x, G).length, '재단 열하나는 게임 목록과 같다');
 x = clone(d); x.games[0].characters.push(clone(x.games[0].characters[0])); x.games[0].roster++; assert(A.problems(x, G).length, '이름 겹침');
 x = clone(d); x.games[0].characters[0].ko = ''; assert(A.problems(x, G).length, 'ko 빠짐');
