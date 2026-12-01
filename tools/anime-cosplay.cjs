@@ -22,6 +22,7 @@ function problems(d, gameList) {
   const nExp = cuts.length - mods.length;
   if (nExp < EXPOSE_N || cuts.slice(0, nExp).some(c => c.modest_ok) || !mods.some(c => c.key === FAITHFUL)) bad.push('재단은 노출 재단(열하나 이상) 먼저 + 덮는 재단(modest_ok · faithful 포함)');
   for (const c of cuts) if (!c.key || !c.ko || !/^cut as /.test(c.en || '')) bad.push('재단 ' + c.key);
+  for (const c of cuts) if ('en_adult' in c && (!c.modest_ok || !/^cut as /.test(c.en_adult || ''))) bad.push('재단 ' + c.key + ' en_adult(덮는 재단만 · 「cut as …」)');   /* 성인 캐릭터용 글(2026-12-01) */
   for (const k of ['fixed', 'pick', 'again', 'none', 'assigned', 'modest']) if (!(d.text || {})[k]) bad.push('글 ' + k);
   if (!/\{modest\}/.test((d.text || {}).modest || '')) bad.push('text.modest 에 {modest} 자리');
   if (!String(d.modest_text || '').trim() || /[가-힣]/.test(d.modest_text || '')) bad.push('modest_text(영어 한 줄)');

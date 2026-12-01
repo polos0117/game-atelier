@@ -12,6 +12,11 @@
 
 
 
+## 2026-12-01 · claude · 덮는 재단 — 성인 캐릭터용 글(en_adult)
+- 사용자 「성인케릭터는 덮는재단 의상쪽의 수위를 기존 성인케릭 재단정도로 높여서도 나오게 해줘.」
+- data/game-cosplay.json · data/anime-cosplay.json — 일상 · 겨울 · 축제 · 예복 · 트레이닝 · 수영복 재단에 en_adult(크롭 · 마이크로 반바지 · 짧은 오프숄더 유카타 · 등 파인 트임 가운 · 스포츠 브라 · 끈 비키니 등). 성인 캐릭터는 en_adult, modest 캐릭터는 en 그대로. 원작 그대로는 둘 다 en
+- tools/game-cosplay.cjs · tools/anime-cosplay.cjs check — en_adult 는 덮는 재단에만, 「cut as …」
+
 ## 2026-12-01 · claude · 덮는 재단 일곱째 — 수영복 버전
 - 사용자가 GPT 의견을 옮김(「성인으로 묘사된 프리렌이 프리렌의 의상을 모티브로 한 수영복을 입는 캐릭터 이미지는 그 자체로 규정 위반이 아니에요 …」) → 「아쉽네」
 - data/game-cosplay.json · data/anime-cosplay.json — 덮는 재단(modest_ok)에 「수영복 버전」: 평범한 원피스 수영복 · 사롱이나 보드 반바지를 곁들인 비키니, 그 의상 색 · 문양(장식 · 망토 같은 두름 · 문장), 마이크로 · 하이컷 아님. modest 캐릭터도 입는다. modest_text — 제 얼굴 · 몸의 성인 여성, 란제리 · 마이크로 비키니 · 보디수트 · 레오타드 · 라텍스 · 바니 · 도발 자세 · 상황 노출은 여전히 없음
