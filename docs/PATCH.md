@@ -12,6 +12,11 @@
 
 
 
+## 2026-12-02 · claude · core v13 — 갈색 눈(노랗게 그리지 않게)
+- 사용자 「4개공방 눈 색에 노란색이 왜 이렇게 많은거 같아?」 → 「응 대전 먼저 올리고 눈 색 작업해줘」
+- lib/prompt-spec.js — style-atelier core v13 블록: dark_brown 「…, not amber or gold」, hazel 「green-brown, not yellow」(이 공방 표에 있는 열쇠만 덮는다 — 새 열쇠 chestnut_brown · black_brown · soft_brown · grey_brown 은 공방 표에 넣을 때 쓴다)
+- prompt.html — ?v=core13
+
 ## 2026-12-01 · claude · 덮는 재단 — 성인 캐릭터용 글(en_adult)
 - 사용자 「성인케릭터는 덮는재단 의상쪽의 수위를 기존 성인케릭 재단정도로 높여서도 나오게 해줘.」
 - data/game-cosplay.json · data/anime-cosplay.json — 일상 · 겨울 · 축제 · 예복 · 트레이닝 · 수영복 재단에 en_adult(크롭 · 마이크로 반바지 · 짧은 오프숄더 유카타 · 등 파인 트임 가운 · 스포츠 브라 · 끈 비키니 등). 성인 캐릭터는 en_adult, modest 캐릭터는 en 그대로. 원작 그대로는 둘 다 en
