@@ -25,8 +25,8 @@ x = clone(d); x.modest_text = '한글'; assert(A.problems(x, G).length, 'modest_
 
 /* 사용자 말 그대로 — 수위를 낮춘 캐릭터 · 어른 쪽 */
 const by = (k, n) => d.games.find(w => w.key === k).characters.find(c => c.name === n);
-for (const [k, n] of [['demon_slayer', 'Tanjiro Kamado'], ['demon_slayer', 'Nezuko Kamado'], ['demon_slayer', 'Zenitsu Agatsuma'], ['fullmetal_alchemist', 'Edward Elric'], ['fullmetal_alchemist', 'Alphonse Elric (the armor)'], ['frieren', 'Frieren'], ['violet_evergarden', 'Violet Evergarden'], ['evangelion', 'Rei Ayanami']]) assert.equal(by(k, n).modest, true, n + ' modest');
-for (const [k, n] of [['evangelion', 'Misato Katsuragi'], ['re_zero', 'Roswaal L. Mathers'], ['frieren', 'Übel'], ['violet_evergarden', 'Cattleya Baudelaire'], ['demon_slayer', 'Shinobu Kocho']]) assert(!by(k, n).modest, n + ' 는 modest 아님');
+for (const [k, n] of [['demon_slayer', 'Tanjiro Kamado'], ['demon_slayer', 'Nezuko Kamado'], ['demon_slayer', 'Zenitsu Agatsuma'], ['violet_evergarden', 'Violet Evergarden'], ['evangelion', 'Rei Ayanami']]) assert.equal(by(k, n).modest, true, n + ' modest');
+for (const [k, n] of [['fullmetal_alchemist', 'Edward Elric'], ['fullmetal_alchemist', 'Alphonse Elric (the armor)'], ['frieren', 'Frieren'], ['frieren', 'Fern'], ['frieren', 'Stark'], ['frieren', 'Himmel'], ['frieren', 'Flamme'], ['evangelion', 'Misato Katsuragi'], ['re_zero', 'Roswaal L. Mathers'], ['frieren', 'Übel'], ['violet_evergarden', 'Cattleya Baudelaire'], ['demon_slayer', 'Shinobu Kocho']]) assert(!by(k, n).modest, n + ' 는 modest 아님');
 assert(!d.games.find(w => w.key === 're_zero').characters.some(c => /Beatrice/.test(c.name)), '베아트리스 없음');
 assert(!d.games.find(w => w.key === 'marvel_endgame').characters.some(c => /Shuri/.test(c.name)), '슈리 없음');
 assert(/No Way Home/.test(d.games.find(w => w.key === 'marvel_endgame').characters.find(c => (c.aka || []).includes('Spider-Man')).name), '스파이더맨은 노 웨이 홈 어른');
