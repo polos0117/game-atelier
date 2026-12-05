@@ -12,6 +12,9 @@
 
 
 
+## 2026-12-05 · gpt · 이물공방 코스튬 목록 동기화
+- tools/anime-cosplay.cjs · tools/game-cosplay.cjs — 이물공방(bestiary-atelier)을 코스튬 목록 동기화 대상에 추가.
+
 ## 2026-12-02 · claude · core v13 — 갈색 눈(노랗게 그리지 않게)
 - 사용자 「4개공방 눈 색에 노란색이 왜 이렇게 많은거 같아?」 → 「응 대전 먼저 올리고 눈 색 작업해줘」
 - lib/prompt-spec.js — style-atelier core v13 블록: dark_brown 「…, not amber or gold」, hazel 「green-brown, not yellow」(이 공방 표에 있는 열쇠만 덮는다 — 새 열쇠 chestnut_brown · black_brown · soft_brown · grey_brown 은 공방 표에 넣을 때 쓴다)

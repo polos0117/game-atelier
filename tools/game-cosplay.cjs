@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* 게임 코스프레 목록(data/game-cosplay.json, 2026-11-15) — 원본은 이 저장소. 네 공방(pkm · 원소 · 삼국지 · 도시 — 도시는 2026-12-01 부터)의 data/game-cosplay.json 은 같은 사본.
+/* 게임 코스프레 목록(data/game-cosplay.json, 2026-11-15) — 원본은 이 저장소. 다섯 공방(pkm · 원소 · 삼국지 · 도시 · 이물)의 data/game-cosplay.json 은 같은 사본.
    node tools/game-cosplay.cjs check   목록 꼴(게임 열쇠가 설계표에 있다 · many 면 roster · 아니면 character · outfit · 한글 이름(ko · character_ko))
-   node tools/game-cosplay.cjs sync    옆 저장소 넷(../pkm-atelier · ../element-atelier · ../sam-atelier · ../city-atelier)에 그대로 쓴다(커밋은 그 저장소에서) */
+   node tools/game-cosplay.cjs sync    옆 저장소 다섯(../pkm-atelier · ../element-atelier · ../sam-atelier · ../city-atelier · ../bestiary-atelier)에 그대로 쓴다(커밋은 그 저장소에서) */
 'use strict';
 const fs = require('node:fs'), path = require('node:path'), ROOT = path.join(__dirname, '..');
-const SRC = path.join(ROOT, 'data/game-cosplay.json'), SIB = ['pkm-atelier', 'element-atelier', 'sam-atelier', 'city-atelier'];
+const SRC = path.join(ROOT, 'data/game-cosplay.json'), SIB = ['pkm-atelier', 'element-atelier', 'sam-atelier', 'city-atelier', 'bestiary-atelier'];
 function check() {
   const d = JSON.parse(fs.readFileSync(SRC, 'utf8')), G = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/game-design.json'), 'utf8'));
   const keys = new Set((G.games || G.cards).map(g => g.key)), bad = [];

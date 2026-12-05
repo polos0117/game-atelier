@@ -2,11 +2,11 @@
 /* 애니 · 만화 코스프레 목록(data/anime-cosplay.json, 2026-12-01) — 원본은 이 저장소. 꼴은 data/game-cosplay.json 과 같다(목록 칸도 games — 작품 하나가 게임 하나 자리).
    일상컷 코스프레 한 칸을 게임 / 애니 · 만화가 번갈아 맡는다(1안). 계획기 연결은 나중 — 그때 cutsFor 로 modest 캐릭터는 덮는 재단(modest_ok)만 입힌다.
    node tools/anime-cosplay.cjs check   꼴(재단 열하나 = 게임 목록과 같음 + faithful · modest 는 덮는 재단만 · 이름 겹침 없음 · ko · roster = 수 · 열쇠가 게임 목록과 안 겹침)
-   node tools/anime-cosplay.cjs sync    옆 저장소 넷(../pkm-atelier · ../element-atelier · ../sam-atelier · ../city-atelier)의 data/ 에 그대로 쓴다(커밋은 그 저장소에서 — 계획기 연결 때) */
+   node tools/anime-cosplay.cjs sync    옆 저장소 다섯(../pkm-atelier · ../element-atelier · ../sam-atelier · ../city-atelier · ../bestiary-atelier)의 data/ 에 그대로 쓴다(커밋은 그 저장소에서 — 계획기 연결 때) */
 'use strict';
 const fs = require('node:fs'), path = require('node:path'), ROOT = path.join(__dirname, '..');
 const SRC = path.join(ROOT, 'data/anime-cosplay.json'), GAME = path.join(ROOT, 'data/game-cosplay.json');
-const SIB = ['pkm-atelier', 'element-atelier', 'sam-atelier', 'city-atelier'];
+const SIB = ['pkm-atelier', 'element-atelier', 'sam-atelier', 'city-atelier', 'bestiary-atelier'];
 const FAITHFUL = 'faithful';
 /* 한 캐릭터가 입을 수 있는 재단 — modest 는 덮는 재단(modest_ok — 원작 그대로 · 일상 · 겨울 · 축제 · 예복 · 트레이닝)만, 아니면 모두(2026-12-01 「중간정도 의상」) */
 const EXPOSE_N = 11;
