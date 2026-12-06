@@ -12,6 +12,10 @@
 
 
 
+## 2026-12-06 · claude · core v14 — 나이 nineteen(열아홉 성인)
+- 사용자 「성인 나이 지시에 nineteen years old adult 도 만들어줘」
+- lib/prompt-spec.js — style-atelier core v14 블록(나이 nineteen — 이 공방 나이 표엔 열쇠가 없어 글은 그대로), prompt.html ?v=core14
+
 ## 2026-12-05 · gpt · 이물공방 코스튬 목록 동기화
 - tools/anime-cosplay.cjs · tools/game-cosplay.cjs — 이물공방(bestiary-atelier)을 코스튬 목록 동기화 대상에 추가.
 
