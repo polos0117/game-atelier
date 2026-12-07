@@ -6,6 +6,7 @@
 const fs = require('node:fs'), path = require('node:path'), ROOT = path.join(__dirname, '..');
 const SRC = path.join(ROOT, 'data/game-cosplay.json'), SIB = ['pkm-atelier', 'element-atelier', 'sam-atelier', 'city-atelier', 'bestiary-atelier'];
 function check() {
+  if (JSON.parse(fs.readFileSync(SRC, 'utf8')).outfit_version) require('./cosplay-outfits.cjs').check();
   const d = JSON.parse(fs.readFileSync(SRC, 'utf8')), G = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/game-design.json'), 'utf8'));
   const keys = new Set((G.games || G.cards).map(g => g.key)), bad = [];
   /* 재단 열하나 + 열두째 faithful(원작 그대로 — modest 캐릭터만, 2026-12-01 토오사카 린) */
@@ -40,9 +41,10 @@ function check() {
     if (!String(why || '').trim()) bad.push('excluded.' + k + ' 까닭이 비었다');
   }
   if (bad.length) { console.log(bad.join('\n')); process.exit(1); }
-  console.log('PASS 게임 코스프레 목록: 게임 ' + d.games.length + '(등장인물 많음 ' + d.games.filter(g => g.many).length + ') · 뺌 ' + Object.keys(d.excluded || {}).length + ' · 설계표 ' + keys.size + ' 다 정함 · 재단 ' + d.cuts.length);
+  console.log('PASS 게임 코스프레 목록: 게임 ' + d.games.length + '(등장인물 많음 ' + d.games.filter(g => g.many).length + ') · 뺌 ' + Object.keys(d.excluded || {}).length + ' · 설계표 ' + keys.size + ' 다 정함 · 활성 재단 ' + d.cuts.filter(c => !c.legacy).length + ' · 기록 호환 재단 ' + d.cuts.filter(c => c.legacy).length);
 }
 function sync() {
+  if (JSON.parse(fs.readFileSync(SRC, 'utf8')).outfit_version) { require('./cosplay-outfits.cjs').sync(); return; }
   const t = fs.readFileSync(SRC, 'utf8');
   for (const s of SIB) { const dir = path.join(ROOT, '..', s, 'data'); if (!fs.existsSync(dir)) { console.log('없음 ' + s); continue; } fs.writeFileSync(path.join(dir, 'game-cosplay.json'), t); console.log('→ ' + s + '/data/game-cosplay.json'); }
 }

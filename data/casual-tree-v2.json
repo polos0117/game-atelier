@@ -4732,7 +4732,7 @@
   }
  ],
  "outfit_features": {
-  "note": "손 자세가 옷에 기대는 것 — pocket(주머니에 손) · strap(끈 잡기) · collar(옷깃 잡기). 계열 기본값(defaults)에 옷마다 더하기(add)·빼기(remove). 없는 옷에 그 손 자세는 걸러진다 · glasses(안경)는 옷이 아니라 장면의 「안경」 표시로만",
+  "note": "2026-12-07: 원소·삼국지·도시·이물 공방의 공통 의상 특징에서 게임공방 v2가 지원하는 pocket · strap · collar · glasses만 반영. 계열 기본값(defaults)에 의상별 add/remove 적용. 게임 고유 hero_costume은 유지. 새로운 사건·자세 기능은 이 변경에 포함하지 않는다.",
   "defaults": {
    "everyday": [
     "pocket"
@@ -4759,6 +4759,28 @@
    "bridal": [],
    "retro": [],
    "halloween": [],
+   "dongtan": [],
+   "adventure": [
+    "pocket"
+   ],
+   "drape": [],
+   "resort": [],
+   "workwear": [
+    "pocket"
+   ],
+   "streetwear": [
+    "pocket"
+   ],
+   "office": [
+    "pocket",
+    "collar"
+   ],
+   "outdoor": [
+    "pocket"
+   ],
+   "party": [],
+   "winter_knit": [],
+   "gothic": [],
    "hero_costume": []
   },
   "add": {
@@ -4898,6 +4920,243 @@
    "nineties_windbreaker_track": [
     "pocket",
     "collar"
+   ],
+   "sundress_backless": [
+    "strap"
+   ],
+   "sarong_set": [
+    "strap"
+   ],
+   "linen_shirt_shorts": [
+    "collar"
+   ],
+   "aloha_knot": [
+    "collar"
+   ],
+   "palazzo_bandeau": [
+    "pocket"
+   ],
+   "dungaree_bandeau": [
+    "pocket",
+    "strap"
+   ],
+   "painter_dungaree": [
+    "pocket",
+    "strap"
+   ],
+   "lab_coat_crop": [
+    "pocket",
+    "collar"
+   ],
+   "gardener_set": [
+    "pocket",
+    "collar"
+   ],
+   "sw_hoodie_cargo": [
+    "strap"
+   ],
+   "sw_windbreaker": [
+    "collar"
+   ],
+   "sw_techwear_shell": [
+    "collar",
+    "strap"
+   ],
+   "sw_bomber_mini": [
+    "collar"
+   ],
+   "sw_track_jacket": [
+    "collar"
+   ],
+   "sw_overall_shorts": [
+    "strap"
+   ],
+   "sw_harness_shirt": [
+    "collar",
+    "strap"
+   ],
+   "sw_skate_set": [
+    "collar"
+   ],
+   "sw_anorak": [
+    "collar"
+   ],
+   "sw_tech_skirt": [
+    "strap"
+   ],
+   "sw_varsity": [
+    "collar"
+   ],
+   "of_pinafore": [
+    "strap"
+   ],
+   "of_cropped_blazer": [
+    "strap"
+   ],
+   "od_fleece_shorts": [
+    "collar"
+   ],
+   "od_rain_shell": [
+    "collar"
+   ],
+   "od_flannel_vest": [
+    "collar"
+   ],
+   "od_bib_overall": [
+    "strap"
+   ],
+   "od_camp_set": [
+    "collar"
+   ],
+   "od_softshell": [
+    "collar"
+   ],
+   "od_shacket": [
+    "collar"
+   ],
+   "od_fishing_vest": [
+    "collar"
+   ],
+   "pt_slip_fur": [
+    "strap"
+   ],
+   "pt_metallic_halter": [
+    "strap"
+   ],
+   "pt_tuxedo_mini": [
+    "collar"
+   ],
+   "pt_disco_jumpsuit": [
+    "strap"
+   ],
+   "wk_long_padding": [
+    "pocket"
+   ],
+   "wk_wool_coat": [
+    "pocket",
+    "collar"
+   ],
+   "wk_shearling": [
+    "collar"
+   ],
+   "wk_duffle": [
+    "pocket",
+    "collar"
+   ],
+   "wk_puffer_mini": [
+    "pocket"
+   ],
+   "wk_cape_coat": [
+    "collar"
+   ],
+   "wk_teddy_coat": [
+    "pocket",
+    "collar"
+   ],
+   "wk_mohair": [
+    "strap"
+   ],
+   "wk_ski_layer": [
+    "pocket"
+   ],
+   "wk_peacoat": [
+    "pocket",
+    "collar"
+   ],
+   "wk_quilted_coat": [
+    "pocket",
+    "collar"
+   ],
+   "gt_corset_skirt": [
+    "collar"
+   ],
+   "gt_victorian_blouse": [
+    "collar"
+   ],
+   "gt_leather_corset": [
+    "strap"
+   ],
+   "gt_poet_shirt": [
+    "collar"
+   ],
+   "gt_slip_cardigan": [
+    "strap"
+   ],
+   "gt_tailcoat": [
+    "collar"
+   ],
+   "gt_harness_mini": [
+    "strap"
+   ],
+   "gt_velvet_suit": [
+    "collar"
+   ],
+   "hw_knit_shorts": [
+    "strap"
+   ],
+   "hw_flannel_pj": [
+    "collar"
+   ],
+   "ac_cycling_set": [
+    "collar"
+   ],
+   "ac_running_singlet": [
+    "strap"
+   ],
+   "ac_climb_set": [
+    "strap"
+   ],
+   "ev_tuxedo_jumpsuit": [
+    "collar"
+   ],
+   "sc_grunge": [
+    "strap"
+   ],
+   "sc_harajuku": [
+    "strap"
+   ],
+   "sc_rockabilly": [
+    "collar"
+   ],
+   "sc_mod": [
+    "collar"
+   ],
+   "ed_cape_suit": [
+    "collar"
+   ],
+   "rt_eighties": [
+    "collar"
+   ],
+   "rt_sixties_shift": [
+    "collar"
+   ],
+   "ad_desert": [
+    "collar"
+   ],
+   "ad_sky_pirate": [
+    "collar"
+   ],
+   "ad_treasure": [
+    "strap",
+    "collar"
+   ],
+   "rs_linen_set": [
+    "collar"
+   ],
+   "rs_halter_romper": [
+    "strap"
+   ],
+   "ww_coverall": [
+    "strap"
+   ],
+   "ww_canvas_apron": [
+    "collar"
+   ],
+   "ww_chore_jacket": [
+    "collar"
+   ],
+   "ww_tool_belt": [
+    "collar"
    ]
   },
   "remove": {
@@ -4963,6 +5222,15 @@
    ],
    "vinyl_stage": [
     "collar"
+   ],
+   "of_cardigan_set": [
+    "collar"
+   ],
+   "of_turtleneck_trousers": [
+    "collar"
+   ],
+   "od_hiking_dress": [
+    "pocket"
    ]
   }
  },

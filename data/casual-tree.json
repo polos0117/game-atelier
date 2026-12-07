@@ -21,7 +21,18 @@
     "retro",
     "costume",
     "halloween",
-    "hero_costume"
+    "hero_costume",
+    "dongtan",
+    "adventure",
+    "drape",
+    "resort",
+    "workwear",
+    "streetwear",
+    "office",
+    "outdoor",
+    "party",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -74,7 +85,12 @@
     "subculture",
     "roleplay",
     "halloween",
-    "hero_costume"
+    "hero_costume",
+    "adventure",
+    "drape",
+    "resort",
+    "party",
+    "gothic"
    ]
   }
  ],
@@ -149,7 +165,10 @@
     "lingerie",
     "everyday",
     "evening",
-    "hero_costume"
+    "hero_costume",
+    "dongtan",
+    "office",
+    "winter_knit"
    ]
   },
   {
@@ -178,7 +197,10 @@
    ],
    "outfits": [
     "homewear",
-    "everyday"
+    "everyday",
+    "dongtan",
+    "office",
+    "winter_knit"
    ]
   },
   {
@@ -196,7 +218,11 @@
     "everyday",
     "active",
     "halloween",
-    "hero_costume"
+    "hero_costume",
+    "dongtan",
+    "office",
+    "party",
+    "winter_knit"
    ],
    "screens": true
   },
@@ -212,7 +238,9 @@
    "outfits": [
     "homewear",
     "everyday",
-    "evening"
+    "evening",
+    "dongtan",
+    "winter_knit"
    ]
   },
   {
@@ -227,7 +255,10 @@
    "outfits": [
     "everyday",
     "homewear",
-    "evening"
+    "evening",
+    "dongtan",
+    "office",
+    "winter_knit"
    ]
   },
   {
@@ -243,7 +274,11 @@
     "everyday",
     "subculture",
     "traditional",
-    "retro"
+    "retro",
+    "dongtan",
+    "streetwear",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -259,7 +294,11 @@
     "everyday",
     "subculture",
     "traditional",
-    "retro"
+    "retro",
+    "dongtan",
+    "streetwear",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -275,7 +314,12 @@
     "everyday",
     "subculture",
     "traditional",
-    "retro"
+    "retro",
+    "dongtan",
+    "streetwear",
+    "office",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -291,7 +335,12 @@
     "everyday",
     "subculture",
     "traditional",
-    "retro"
+    "retro",
+    "dongtan",
+    "streetwear",
+    "office",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -306,7 +355,12 @@
    "outfits": [
     "everyday",
     "subculture",
-    "traditional"
+    "traditional",
+    "dongtan",
+    "streetwear",
+    "office",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -321,7 +375,12 @@
    "outfits": [
     "everyday",
     "homewear",
-    "subculture"
+    "subculture",
+    "dongtan",
+    "streetwear",
+    "office",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -336,7 +395,12 @@
    "outfits": [
     "everyday",
     "subculture",
-    "homewear"
+    "homewear",
+    "dongtan",
+    "streetwear",
+    "party",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -352,7 +416,12 @@
     "everyday",
     "subculture",
     "traditional",
-    "active"
+    "active",
+    "dongtan",
+    "streetwear",
+    "outdoor",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -369,7 +438,12 @@
     "subculture",
     "retro",
     "roleplay",
-    "hero_costume"
+    "hero_costume",
+    "streetwear",
+    "office",
+    "party",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -496,7 +570,10 @@
    ],
    "outfits": [
     "everyday",
-    "homewear"
+    "homewear",
+    "dongtan",
+    "office",
+    "workwear"
    ]
   },
   {
@@ -510,7 +587,9 @@
    ],
    "outfits": [
     "everyday",
-    "subculture"
+    "subculture",
+    "dongtan",
+    "office"
    ]
   },
   {
@@ -556,7 +635,9 @@
     "active",
     "everyday",
     "retro",
-    "bridal"
+    "bridal",
+    "dongtan",
+    "resort"
    ]
   },
   {
@@ -571,7 +652,8 @@
    "outfits": [
     "swimwear",
     "active",
-    "everyday"
+    "everyday",
+    "dongtan"
    ]
   },
   {
@@ -585,7 +667,10 @@
    ],
    "outfits": [
     "swimwear",
-    "everyday"
+    "everyday",
+    "dongtan",
+    "drape",
+    "resort"
    ]
   },
   {
@@ -600,7 +685,10 @@
    "outfits": [
     "swimwear",
     "everyday",
-    "evening"
+    "evening",
+    "dongtan",
+    "party",
+    "resort"
    ]
   },
   {
@@ -627,7 +715,8 @@
    ],
    "outfits": [
     "swimwear",
-    "evening"
+    "evening",
+    "drape"
    ],
    "since": 2000
   },
@@ -727,7 +816,8 @@
    "outfits": [
     "everyday",
     "traditional",
-    "bath"
+    "bath",
+    "dongtan"
    ]
   },
   {
@@ -809,7 +899,8 @@
    "outfits": [
     "active",
     "retro",
-    "subculture"
+    "subculture",
+    "streetwear"
    ]
   },
   {
@@ -826,7 +917,12 @@
     "subculture",
     "everyday",
     "retro",
-    "halloween"
+    "halloween",
+    "dongtan",
+    "streetwear",
+    "party",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -845,7 +941,12 @@
     "retro",
     "costume",
     "halloween",
-    "hero_costume"
+    "hero_costume",
+    "dongtan",
+    "streetwear",
+    "party",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -861,7 +962,12 @@
     "evening",
     "subculture",
     "everyday",
-    "retro"
+    "retro",
+    "dongtan",
+    "streetwear",
+    "party",
+    "winter_knit",
+    "gothic"
    ],
    "since": 1991
   },
@@ -876,7 +982,9 @@
    ],
    "outfits": [
     "evening",
-    "retro"
+    "retro",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -892,7 +1000,12 @@
     "evening",
     "subculture",
     "everyday",
-    "retro"
+    "retro",
+    "dongtan",
+    "streetwear",
+    "party",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -909,7 +1022,12 @@
     "subculture",
     "everyday",
     "retro",
-    "halloween"
+    "halloween",
+    "dongtan",
+    "streetwear",
+    "party",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -923,7 +1041,10 @@
    ],
    "outfits": [
     "evening",
-    "subculture"
+    "subculture",
+    "streetwear",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -941,7 +1062,11 @@
     "roleplay",
     "retro",
     "subculture",
-    "halloween"
+    "halloween",
+    "dongtan",
+    "streetwear",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -955,7 +1080,10 @@
    ],
    "outfits": [
     "everyday",
-    "traditional"
+    "traditional",
+    "dongtan",
+    "streetwear",
+    "party"
    ]
   },
   {
@@ -989,7 +1117,9 @@
     "evening",
     "traditional",
     "costume",
-    "halloween"
+    "halloween",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -1002,7 +1132,9 @@
     "release"
    ],
    "outfits": [
-    "evening"
+    "evening",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -1016,7 +1148,9 @@
    ],
    "outfits": [
     "bridal",
-    "evening"
+    "evening",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -1032,7 +1166,8 @@
     "roleplay",
     "costume",
     "halloween",
-    "hero_costume"
+    "hero_costume",
+    "gothic"
    ]
   },
   {
@@ -1049,7 +1184,10 @@
     "subculture",
     "costume",
     "halloween",
-    "hero_costume"
+    "hero_costume",
+    "streetwear",
+    "party",
+    "gothic"
    ],
    "since": 1990
   },
@@ -1068,7 +1206,11 @@
     "traditional",
     "homewear",
     "retro",
-    "everyday"
+    "everyday",
+    "dongtan",
+    "office",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -1083,7 +1225,9 @@
    "outfits": [
     "evening",
     "lingerie",
-    "traditional"
+    "traditional",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -1098,7 +1242,9 @@
    "outfits": [
     "evening",
     "traditional",
-    "retro"
+    "retro",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -1112,7 +1258,10 @@
    ],
    "outfits": [
     "evening",
-    "traditional"
+    "traditional",
+    "drape",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -1125,7 +1274,9 @@
     "release"
    ],
    "outfits": [
-    "evening"
+    "evening",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -1140,7 +1291,12 @@
    "outfits": [
     "everyday",
     "active",
-    "traditional"
+    "traditional",
+    "dongtan",
+    "adventure",
+    "streetwear",
+    "outdoor",
+    "winter_knit"
    ]
   },
   {
@@ -1155,7 +1311,11 @@
    "outfits": [
     "everyday",
     "active",
-    "traditional"
+    "traditional",
+    "dongtan",
+    "streetwear",
+    "outdoor",
+    "winter_knit"
    ]
   },
   {
@@ -1170,7 +1330,11 @@
    "outfits": [
     "everyday",
     "active",
-    "traditional"
+    "traditional",
+    "dongtan",
+    "streetwear",
+    "outdoor",
+    "winter_knit"
    ]
   },
   {
@@ -1184,7 +1348,12 @@
    ],
    "outfits": [
     "everyday",
-    "active"
+    "active",
+    "dongtan",
+    "adventure",
+    "streetwear",
+    "outdoor",
+    "winter_knit"
    ]
   },
   {
@@ -1199,7 +1368,10 @@
    "outfits": [
     "everyday",
     "active",
-    "swimwear"
+    "swimwear",
+    "dongtan",
+    "streetwear",
+    "outdoor"
    ]
   },
   {
@@ -1214,7 +1386,12 @@
    "outfits": [
     "everyday",
     "active",
-    "traditional"
+    "traditional",
+    "dongtan",
+    "adventure",
+    "streetwear",
+    "outdoor",
+    "winter_knit"
    ]
   },
   {
@@ -1229,7 +1406,11 @@
    "outfits": [
     "everyday",
     "homewear",
-    "traditional"
+    "traditional",
+    "dongtan",
+    "streetwear",
+    "office",
+    "winter_knit"
    ]
   },
   {
@@ -1243,7 +1424,11 @@
    ],
    "outfits": [
     "everyday",
-    "traditional"
+    "traditional",
+    "dongtan",
+    "streetwear",
+    "office",
+    "winter_knit"
    ]
   },
   {
@@ -1257,7 +1442,12 @@
    ],
    "outfits": [
     "everyday",
-    "traditional"
+    "traditional",
+    "dongtan",
+    "adventure",
+    "streetwear",
+    "outdoor",
+    "winter_knit"
    ]
   },
   {
@@ -1273,7 +1463,11 @@
     "everyday",
     "swimwear",
     "active",
-    "bridal"
+    "bridal",
+    "dongtan",
+    "streetwear",
+    "outdoor",
+    "resort"
    ]
   },
   {
@@ -1387,7 +1581,10 @@
     "swimwear",
     "evening",
     "halloween",
-    "hero_costume"
+    "hero_costume",
+    "adventure",
+    "drape",
+    "gothic"
    ]
   },
   {
@@ -1401,7 +1598,9 @@
    "outfits": [
     "editorial",
     "evening",
-    "bridal"
+    "bridal",
+    "drape",
+    "gothic"
    ]
   },
   {
@@ -1416,7 +1615,9 @@
     "costume",
     "evening",
     "retro",
-    "halloween"
+    "halloween",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -1431,7 +1632,8 @@
     "costume",
     "editorial",
     "halloween",
-    "hero_costume"
+    "hero_costume",
+    "gothic"
    ]
   },
   {
@@ -1446,7 +1648,8 @@
     "costume",
     "bridal",
     "traditional",
-    "halloween"
+    "halloween",
+    "gothic"
    ]
   },
   {
@@ -1474,7 +1677,8 @@
     "costume",
     "editorial",
     "evening",
-    "halloween"
+    "halloween",
+    "gothic"
    ]
   },
   {
@@ -1488,7 +1692,8 @@
    "outfits": [
     "costume",
     "roleplay",
-    "halloween"
+    "halloween",
+    "gothic"
    ]
   },
   {
@@ -1504,7 +1709,8 @@
     "evening",
     "bridal",
     "retro",
-    "halloween"
+    "halloween",
+    "gothic"
    ]
   },
   {
@@ -1519,7 +1725,8 @@
     "costume",
     "subculture",
     "bridal",
-    "halloween"
+    "halloween",
+    "gothic"
    ]
   },
   {
@@ -1534,7 +1741,12 @@
    "outfits": [
     "everyday",
     "homewear",
-    "subculture"
+    "subculture",
+    "dongtan",
+    "streetwear",
+    "office",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -1549,7 +1761,12 @@
    "outfits": [
     "everyday",
     "subculture",
-    "retro"
+    "retro",
+    "dongtan",
+    "streetwear",
+    "office",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -1564,7 +1781,12 @@
    "outfits": [
     "subculture",
     "everyday",
-    "retro"
+    "retro",
+    "dongtan",
+    "streetwear",
+    "party",
+    "winter_knit",
+    "gothic"
    ]
   },
   {
@@ -1578,7 +1800,10 @@
    ],
    "outfits": [
     "everyday",
-    "traditional"
+    "traditional",
+    "dongtan",
+    "streetwear",
+    "party"
    ]
   },
   {
@@ -1592,7 +1817,12 @@
    ],
    "outfits": [
     "evening",
-    "everyday"
+    "everyday",
+    "dongtan",
+    "streetwear",
+    "office",
+    "party",
+    "gothic"
    ]
   },
   {
@@ -1620,7 +1850,8 @@
     "editorial",
     "retro",
     "costume",
-    "halloween"
+    "halloween",
+    "gothic"
    ]
   }
  ],
@@ -4316,6 +4547,55 @@
      "key": "turtleneck_quilted_vest",
      "ko": "터틀넥 + 퀼팅 조끼 + 바지",
      "en": "a fine knit turtleneck under a quilted vest with straight trousers"
+    },
+    {
+     "key": "knit_dress_longboots",
+     "ko": "니트 원피스 + 롱부츠",
+     "en": "a fitted knit dress with knee-high suede boots",
+     "low": true
+    },
+    {
+     "key": "fur_coat_mini",
+     "ko": "퍼 코트 + 미니 원피스",
+     "en": "a short faux-fur coat open over a fitted mini dress"
+    },
+    {
+     "key": "sheer_blouse_skirt",
+     "ko": "시스루 블라우스 + 하이웨이스트 스커트",
+     "en": "a sheer chiffon blouse over a lace camisole, tucked into a high-waisted skirt"
+    },
+    {
+     "key": "amuse_date",
+     "ko": "놀이공원 데이트룩 — 크롭 가디건 + 멜빵 스커트",
+     "en": "a cropped knit cardigan over a fitted tee with a short suspender skirt, knee socks and chunky sneakers",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "cheer_crop_jersey",
+     "ko": "응원 크롭 저지 + 데님 쇼츠",
+     "en": "a cropped oversized baseball-style jersey in made-up team colours with no crest or lettering, tied at the waist over denim shorts",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "apres_ski_set",
+     "ko": "애프터 스키 — 케이블 니트 + 스키 팬츠 + 퍼 부츠",
+     "en": "a snug cable-knit après-ski sweater with fitted stretch ski trousers and fluffy fur-trimmed boots",
+     "start_median": true
+    },
+    {
+     "key": "campus_varsity",
+     "ko": "캠퍼스룩 — 바시티 가디건 + 플리츠 미니",
+     "en": "a varsity-style knit cardigan with no lettering over a fitted tee, a pleated mini skirt and loafers",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "cinema_date",
+     "ko": "영화관 데이트룩 — 오프숄더 니트 + 새틴 스커트",
+     "en": "a soft off-shoulder knit top with a satin slip midi skirt and ankle boots",
+     "start_median": true
     }
    ],
    "en": "everyday clothes that suit the place and activity"
@@ -4417,6 +4697,42 @@
      "key": "fleece_joggers",
      "ko": "플리스 상의 + 조거 팬츠",
      "en": "a soft fleece pullover with relaxed jogger pants"
+    },
+    {
+     "key": "glamping_knit",
+     "ko": "글램핑 니트 세트",
+     "en": "a chunky knit cardigan over a matching ribbed knit bralette top and soft knit shorts, with wool socks",
+     "start_median": true
+    },
+    {
+     "key": "hw_waffle_set",
+     "ko": "와플 라운지 셋",
+     "en": "a waffle-knit lounge top with matching wide lounge trousers",
+     "start_median": true
+    },
+    {
+     "key": "hw_hoodie_dress",
+     "ko": "후디 원피스 + 수면 양말",
+     "en": "a soft oversized hoodie dress with fluffy bed socks",
+     "start_median": true
+    },
+    {
+     "key": "hw_knit_shorts",
+     "ko": "니트 캐미 + 니트 쇼츠",
+     "en": "a fine-knit cami and knit shorts set under an open cardigan",
+     "start_median": true
+    },
+    {
+     "key": "hw_flannel_pj",
+     "ko": "플란넬 파자마",
+     "en": "button-up flannel pyjamas with piped edges",
+     "start_median": true
+    },
+    {
+     "key": "hw_house_kaftan",
+     "ko": "코튼 홈 카프탄",
+     "en": "a light cotton house kaftan with wide sleeves",
+     "start_median": true
     }
    ],
    "en": "soft homewear or loungewear"
@@ -4430,152 +4746,483 @@
      "key": "lace_set",
      "ko": "레이스 세트",
      "en": "a black lace lingerie set with a longline top, high-waisted bottoms and geometric lace trim",
-     "low": true
+     "low": true,
+     "cls": "bralette"
     },
     {
      "key": "satin_set",
      "ko": "새틴 세트",
      "en": "a satin lingerie set with a smooth bias-cut top and matching bottoms in a single deep colour",
-     "low": true
+     "low": true,
+     "cls": "bralette"
     },
     {
      "key": "bralette_highwaist",
      "ko": "브라렛 + 하이웨이스트",
      "en": "a soft-cup bralette with wide straps and matching high-waisted bottoms",
-     "low": true
+     "low": true,
+     "cls": "bralette"
     },
     {
      "key": "bustier_inspired",
      "ko": "뷔스티에풍",
-     "en": "a bustier-inspired satin top with a long structured bodice and vertical seams"
+     "en": "a bustier-inspired satin top with a long structured bodice and vertical seams",
+     "cls": "corset"
     },
     {
      "key": "bodysuit",
      "ko": "보디수트",
-     "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels"
+     "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+     "cls": "bodysuit"
     },
     {
      "key": "garter_set",
      "ko": "가터풍",
      "en": "a lingerie set with decorative garter straps",
-     "low": true
+     "low": true,
+     "cls": "garter"
     },
     {
      "key": "corset_lingerie",
      "ko": "코르셋풍",
      "en": "a corset-inspired bodice with visible boning seams and a matching high-waisted piece",
-     "low": true
+     "low": true,
+     "cls": "corset"
     },
     {
      "key": "open_shirt_lingerie",
      "ko": "란제리 위 오픈 셔츠",
-     "en": "a tailored oversized shirt worn open over a matching satin lingerie set"
+     "en": "a tailored oversized shirt worn open over a matching satin lingerie set",
+     "cls": "robe"
     },
     {
      "key": "night_robe",
      "ko": "나이트 로브 + 란제리",
-     "en": "a lingerie set under an open silk night robe with a tied sash"
+     "en": "a lingerie set under an open silk night robe with a tied sash",
+     "cls": "robe"
     },
     {
      "key": "back_strap",
      "ko": "백스트랩",
-     "en": "a lingerie set with a decorative strap arrangement across the upper back"
+     "en": "a lingerie set with a decorative strap arrangement across the upper back",
+     "cls": "harness"
     },
     {
      "key": "asymmetric_lingerie",
      "ko": "비대칭 세트",
-     "en": "an asymmetric lingerie set with one shoulder strap and a diagonal neckline"
+     "en": "an asymmetric lingerie set with one shoulder strap and a diagonal neckline",
+     "cls": "bralette"
     },
     {
      "key": "slip_lingerie",
      "ko": "란제리 슬립",
      "en": "a bias-cut satin slip with narrow straps and a straight hem",
-     "low": true
+     "low": true,
+     "cls": "slip"
     },
     {
      "key": "babydoll",
      "ko": "베이비돌",
      "en": "a babydoll slip with narrow straps, an empire waist and a softly flared hem",
-     "low": true
+     "low": true,
+     "cls": "slip"
     },
     {
      "key": "longline_bra",
      "ko": "롱라인 브라 세트",
      "en": "a longline bra set with a wide underband and matching high-waisted bottoms",
-     "low": true
+     "low": true,
+     "cls": "bralette"
     },
     {
      "key": "knit_lingerie",
      "ko": "니트 혼방 세트",
-     "en": "a soft ribbed-jersey lingerie set with a relaxed cropped top"
+     "en": "a soft ribbed-jersey lingerie set with a relaxed cropped top",
+     "cls": "minimal"
     },
     {
      "key": "cotton_set",
      "ko": "코튼 세트",
-     "en": "a simple cotton lingerie set with plain wide bands"
+     "en": "a simple cotton lingerie set with plain wide bands",
+     "cls": "minimal"
     },
     {
      "key": "juban_inspired",
      "ko": "나가주반 응용",
-     "en": "a juban-inspired silk underlayer with a wrapped front and a narrow sash"
+     "en": "a juban-inspired silk underlayer with a wrapped front and a narrow sash",
+     "cls": "robe"
     },
     {
      "key": "hanbok_slip",
      "ko": "속적삼·속치마 응용",
      "en": "a hanbok-underlayer-inspired set with a short wrapped top and a full high-waisted skirt",
-     "low": true
+     "low": true,
+     "cls": "slip"
     },
     {
      "key": "qipao_silk_set",
      "ko": "치파오 응용 실크",
-     "en": "a qipao-inspired silk set with a mandarin collar and frog-button closures"
+     "en": "a qipao-inspired silk set with a mandarin collar and frog-button closures",
+     "cls": "slip"
     },
     {
      "key": "embroidered_corset",
      "ko": "민속 자수 코르셋",
-     "en": "a folk-embroidered corset with colourful thread work over a matching piece"
+     "en": "a folk-embroidered corset with colourful thread work over a matching piece",
+     "cls": "corset"
     },
     {
      "key": "kebaya_lace",
      "ko": "크바야 응용 레이스",
-     "en": "a kebaya-inspired sheer lace top with floral embroidery over a fitted camisole"
+     "en": "a kebaya-inspired sheer lace top with floral embroidery over a fitted camisole",
+     "cls": "sheer"
     },
     {
      "key": "sari_blouse_set",
      "ko": "사리 블라우스 응용",
-     "en": "a sari-blouse-inspired set with a short fitted top and a draped lower piece"
+     "en": "a sari-blouse-inspired set with a short fitted top and a draped lower piece",
+     "cls": "bralette"
     },
     {
      "key": "satin_teddy",
      "ko": "새틴 테디",
      "en": "a satin teddy, one smooth piece from neckline to hip",
-     "low": true
+     "low": true,
+     "cls": "bodysuit"
     },
     {
      "key": "velvet_set",
      "ko": "벨벳 세트",
      "en": "a deep-coloured velvet bralette and high-waisted bottoms",
-     "low": true
+     "low": true,
+     "cls": "bralette"
     },
     {
      "key": "cage_back",
      "ko": "스트랩 등판",
-     "en": "a lingerie set whose bralette back is crossed by geometric straps"
+     "en": "a lingerie set whose bralette back is crossed by geometric straps",
+     "cls": "harness"
     },
     {
      "key": "chemise_silk",
      "ko": "실크 슈미즈",
      "en": "a knee-skimming silk chemise with a lace hem and an opaque lining",
-     "low": true
+     "low": true,
+     "cls": "slip"
     },
     {
      "key": "front_lace_corset",
      "ko": "앞 끈 코르셋",
      "en": "a front-lacing corset over matching high-waisted bottoms",
-     "low": true
+     "low": true,
+     "cls": "corset"
+    },
+    {
+     "key": "negligee_silk",
+     "ko": "네글리제",
+     "en": "a long silk negligee with a lace bodice, thin straps and a side slit",
+     "cls": "slip"
+    },
+    {
+     "key": "silk_pajama",
+     "ko": "실크 파자마 세트",
+     "en": "a silk pajama set — a short satin camisole with lace trim and matching tap shorts, the long-sleeved pajama shirt worn open over it",
+     "cls": "minimal"
+    },
+    {
+     "key": "lg_tri_bralette",
+     "ko": "삼각 브라렛 세트",
+     "en": "a lingerie set with a soft triangle bralette and matching mid-rise briefs",
+     "low": false,
+     "cls": "bralette"
+    },
+    {
+     "key": "lg_halter_bralette",
+     "ko": "홀터 브라렛 세트",
+     "en": "a lingerie set with a halter-neck lace bralette and matching high-leg briefs",
+     "low": false,
+     "cls": "bralette"
+    },
+    {
+     "key": "lg_waist_cincher",
+     "ko": "웨이스트 신처",
+     "en": "a satin waist cincher corset worn over a soft bra and matching briefs",
+     "low": false,
+     "cls": "corset"
+    },
+    {
+     "key": "lg_overbust_corset",
+     "ko": "오버버스트 코르셋",
+     "en": "an overbust corset with a sweetheart top edge and matching high-waisted lingerie briefs",
+     "low": false,
+     "cls": "corset"
+    },
+    {
+     "key": "lg_highneck_bodysuit",
+     "ko": "하이넥 레이스 보디수트",
+     "en": "a high-neck long-sleeve lace bodysuit with an opaque lined bust and a high-cut leg",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "lg_plunge_teddy",
+     "ko": "플런지 테디",
+     "en": "a plunging satin teddy with lace insets at the waist and narrow straps",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "lg_bias_chemise",
+     "ko": "바이어스 슈미즈",
+     "en": "a bias-cut satin chemise slip with a cowl neckline falling to mid-thigh",
+     "low": false,
+     "cls": "slip"
+    },
+    {
+     "key": "lg_tiered_babydoll",
+     "ko": "층진 베이비돌",
+     "en": "a babydoll slip with tiered chiffon frills from an empire waist",
+     "low": false,
+     "cls": "slip"
+    },
+    {
+     "key": "lg_suspender_set",
+     "ko": "서스펜더 세트",
+     "en": "a lingerie set with a wide lace suspender belt and matching briefs",
+     "low": true,
+     "cls": "garter"
+    },
+    {
+     "key": "lg_garter_highwaist",
+     "ko": "하이웨이스트 가터",
+     "en": "a high-waisted garter lingerie set with a satin waistband and four suspender straps",
+     "low": true,
+     "cls": "garter"
+    },
+    {
+     "key": "lg_kimono_robe",
+     "ko": "기모노형 로브 겹침",
+     "en": "a lingerie set under a short kimono-style robe with wide sleeves left open",
+     "low": false,
+     "cls": "robe"
+    },
+    {
+     "key": "lg_feather_robe",
+     "ko": "깃털 트림 로브",
+     "en": "a lingerie set under a sheer long robe trimmed with soft feathers at the cuffs",
+     "low": false,
+     "cls": "robe"
+    },
+    {
+     "key": "lg_out_blazer",
+     "ko": "코르셋 + 테일러드 재킷",
+     "en": "a satin corset worn as outerwear under a sharply tailored open blazer with matching wide-leg trousers",
+     "low": false,
+     "cls": "outerwear"
+    },
+    {
+     "key": "lg_out_bustier_skirt",
+     "ko": "뷔스티에 + 펜슬 치마",
+     "en": "a structured bustier worn as a top with a high-waisted pencil skirt",
+     "low": false,
+     "cls": "outerwear"
+    },
+    {
+     "key": "lg_out_bralette_suit",
+     "ko": "브라렛 + 슈트",
+     "en": "a lace bralette under an open double-breasted jacket with matching tailored shorts",
+     "low": false,
+     "cls": "outerwear"
+    },
+    {
+     "key": "lg_out_slip_coat",
+     "ko": "슬립 + 롱코트",
+     "en": "a silk slip dress worn as eveningwear under a long open trench coat",
+     "low": false,
+     "cls": "outerwear"
+    },
+    {
+     "key": "lg_harness_set",
+     "ko": "하네스 란제리 세트",
+     "en": "a lingerie set with an elastic strap harness across the chest and waist",
+     "low": false,
+     "cls": "harness"
+    },
+    {
+     "key": "lg_harness_body",
+     "ko": "하네스 보디수트",
+     "en": "a lined bodysuit overlaid with a geometric harness of narrow straps",
+     "low": false,
+     "cls": "harness"
+    },
+    {
+     "key": "lg_harness_garter",
+     "ko": "하네스 가터",
+     "en": "a bralette lingerie set with strap harnesses running from the waist to the thighs",
+     "low": true,
+     "cls": "harness"
+    },
+    {
+     "key": "lg_sheer_organza",
+     "ko": "오건자 겹치마",
+     "en": "a lingerie set under a translucent organza overskirt open at the front",
+     "low": true,
+     "cls": "sheer"
+    },
+    {
+     "key": "lg_sheer_tulle_cape",
+     "ko": "튤 망토",
+     "en": "a lingerie set under a short sheer tulle cape tied at the throat",
+     "low": false,
+     "cls": "sheer"
+    },
+    {
+     "key": "lg_sheer_mesh_dress",
+     "ko": "망사 겹 드레스",
+     "en": "a lingerie set under a fine sheer mesh slip dress, the set fully opaque beneath",
+     "low": false,
+     "cls": "sheer"
+    },
+    {
+     "key": "lg_couture_peplum",
+     "ko": "페플럼 코르셋",
+     "en": "a couture corset with a sculpted peplum flaring from the waist over matching briefs",
+     "low": false,
+     "cls": "couture"
+    },
+    {
+     "key": "lg_couture_cupsculpt",
+     "ko": "조형 컵 코르셋",
+     "en": "a couture corset with sculpted moulded cups and visible boning in a contrasting colour",
+     "low": false,
+     "cls": "couture"
+    },
+    {
+     "key": "lg_couture_drape",
+     "ko": "드레이프 뷔스티에",
+     "en": "a draped satin bustier gathered into a large knot at the bust over matching briefs",
+     "low": false,
+     "cls": "couture"
+    },
+    {
+     "key": "lg_boudoir_knicker",
+     "ko": "하이웨이스트 니커",
+     "en": "a vintage boudoir lingerie set with a soft-cup bra and high-waisted silk knickers",
+     "low": false,
+     "cls": "boudoir"
+    },
+    {
+     "key": "lg_boudoir_marabou",
+     "ko": "마라부 트림 세트",
+     "en": "a vintage boudoir lingerie set with a sheer marabou-trimmed bed jacket",
+     "low": false,
+     "cls": "boudoir"
+    },
+    {
+     "key": "lg_boudoir_tap",
+     "ko": "탭 쇼츠 세트",
+     "en": "a 1930s-style lingerie set with a bias-cut camisole and loose tap shorts",
+     "low": false,
+     "cls": "boudoir"
+    },
+    {
+     "key": "lg_min_seamless",
+     "ko": "무봉제 레이저컷",
+     "en": "a minimal seamless lingerie set with laser-cut edges in a single flat colour",
+     "low": false,
+     "cls": "minimal"
+    },
+    {
+     "key": "lg_min_scoop",
+     "ko": "스쿱 브라렛 셋",
+     "en": "a minimal lingerie set with a scoop-neck bralette and clean high-rise briefs",
+     "low": false,
+     "cls": "minimal"
+    },
+    {
+     "key": "lg_min_monochrome_body",
+     "ko": "모노크롬 보디수트",
+     "en": "a minimal monochrome bodysuit with a square neckline and no trim",
+     "low": false,
+     "cls": "minimal"
+    },
+    {
+     "key": "lg_jewel_chain",
+     "ko": "진주 체인 세트",
+     "en": "a lingerie set strung with fine pearl chains draped from the bralette across the waist",
+     "low": false,
+     "cls": "jewel"
+    },
+    {
+     "key": "lg_jewel_crystal",
+     "ko": "크리스털 브라렛",
+     "en": "a lingerie set with a crystal-embroidered bralette and matching briefs",
+     "low": false,
+     "cls": "jewel"
+    },
+    {
+     "key": "lg_jewel_bodychain",
+     "ko": "보디 체인 테디",
+     "en": "a satin teddy layered with a delicate jewelled body chain at the neck and waist",
+     "low": false,
+     "cls": "jewel"
     }
    ],
-   "en": "tasteful lingerie-inspired fashion, fully opaque and securely fitted, with full intimate coverage"
+   "en": "tasteful lingerie-inspired fashion, fully opaque and securely fitted, with full intimate coverage",
+   "classes": [
+    {
+     "key": "bralette",
+     "ko": "브라렛 세트"
+    },
+    {
+     "key": "corset",
+     "ko": "코르셋 · 뷔스티에"
+    },
+    {
+     "key": "bodysuit",
+     "ko": "보디수트 · 테디"
+    },
+    {
+     "key": "slip",
+     "ko": "슬립 · 슈미즈 · 베이비돌"
+    },
+    {
+     "key": "garter",
+     "ko": "가터"
+    },
+    {
+     "key": "robe",
+     "ko": "로브 겹침"
+    },
+    {
+     "key": "outerwear",
+     "ko": "겉옷처럼 입는 란제리"
+    },
+    {
+     "key": "harness",
+     "ko": "하네스 구조"
+    },
+    {
+     "key": "sheer",
+     "ko": "시스루 겹침"
+    },
+    {
+     "key": "couture",
+     "ko": "쿠튀르 코르셋"
+    },
+    {
+     "key": "boudoir",
+     "ko": "빈티지 부두아르"
+    },
+    {
+     "key": "minimal",
+     "ko": "미니멀 모노크롬"
+    },
+    {
+     "key": "jewel",
+     "ko": "주얼 부두아르"
+    }
+   ]
   },
   {
    "key": "swimwear",
@@ -4586,134 +5233,478 @@
      "key": "classic_bikini",
      "ko": "클래식 비키니",
      "en": "a high-waisted bikini with a supportive halter top",
-     "low": true
+     "low": true,
+     "cls": "retro"
     },
     {
      "key": "sport_onepiece",
      "ko": "스포티 원피스",
-     "en": "a sporty one-piece swimsuit with a racerback and a high neckline"
+     "en": "a sporty one-piece swimsuit with a racerback and a high neckline",
+     "cls": "sporty"
     },
     {
      "key": "highleg_onepiece",
      "ko": "하이레그 원피스",
      "en": "a high-leg one-piece swimsuit with a high neckline",
-     "low": true
+     "low": true,
+     "cls": "onepiece"
     },
     {
      "key": "monokini",
      "ko": "모노키니",
      "en": "a sculptural monokini with asymmetric side cut-outs joined by a solid central panel",
-     "low": true
+     "low": true,
+     "cls": "cutout"
     },
     {
      "key": "triangle_bikini",
      "ko": "트라이앵글 비키니",
      "en": "a triangle bikini with slider cups and tie-side bottoms",
-     "low": true
+     "low": true,
+     "cls": "bikini"
     },
     {
      "key": "bandeau_bikini",
      "ko": "반두 비키니",
-     "en": "a bandeau bikini with a straight strapless top"
+     "en": "a bandeau bikini with a straight strapless top",
+     "cls": "bikini"
     },
     {
      "key": "halter_bikini",
      "ko": "홀터 비키니",
-     "en": "a halter bikini with a neck tie and an underbust band"
+     "en": "a halter bikini with a neck tie and an underbust band",
+     "cls": "bikini"
     },
     {
      "key": "asymmetric_swim",
      "ko": "원숄더 수영복",
-     "en": "an asymmetric one-shoulder swimsuit with a clean diagonal neckline"
+     "en": "an asymmetric one-shoulder swimsuit with a clean diagonal neckline",
+     "cls": "onepiece"
     },
     {
      "key": "crossstrap_swim",
      "ko": "크로스 스트랩",
-     "en": "a swimsuit with crossed back straps and a scooped front"
+     "en": "a swimsuit with crossed back straps and a scooped front",
+     "cls": "onepiece"
     },
     {
      "key": "boyshort_swim",
      "ko": "보이쇼트",
      "en": "a swimsuit set with a fitted top and square-cut boyshort bottoms",
-     "low": true
+     "low": true,
+     "cls": "sporty"
     },
     {
      "key": "rashguard_set",
      "ko": "래시가드 세트",
      "en": "a long-sleeve zip rashguard over matching swim bottoms",
-     "low": true
+     "low": true,
+     "cls": "sporty"
     },
     {
      "key": "wrap_swim",
      "ko": "랩 프론트",
      "en": "a wrap-front swimsuit with a crossed bodice tied at the waist",
-     "low": true
+     "low": true,
+     "cls": "onepiece"
     },
     {
      "key": "swim_coverup",
      "ko": "수영복 + 커버업",
      "en": "swimwear under an open gauzy cover-up tied loosely at the hip",
-     "low": true
+     "low": true,
+     "cls": "coverup"
     },
     {
      "key": "burkini_modest",
      "ko": "부르키니",
      "en": "a modest full-cover swimsuit with long sleeves, full legs and a fitted hood",
-     "low": true
+     "low": true,
+     "cls": "sporty"
     },
     {
      "key": "sarong_wrap",
      "ko": "사롱 두른 수영복",
      "en": "swimwear with a printed sarong knotted at the hip",
-     "low": true
+     "low": true,
+     "cls": "coverup"
     },
     {
      "key": "yukata_over",
      "ko": "수영복 위 유카타",
-     "en": "swimwear with a light yukata worn open over it"
+     "en": "swimwear with a light yukata worn open over it",
+     "cls": "coverup"
     },
     {
      "key": "heritage_pattern_swim",
      "ko": "전통 문양 수영복",
-     "en": "a swimsuit in a heritage textile pattern with matching trim"
+     "en": "a swimsuit in a heritage textile pattern with matching trim",
+     "cls": "retro"
     },
     {
      "key": "hanbok_coverup",
      "ko": "한복 선 커버업",
      "en": "swimwear under a hanbok-line cover-up with a high waist and wide skirt",
-     "low": true
+     "low": true,
+     "cls": "coverup"
     },
     {
      "key": "cutout_onepiece",
      "ko": "컷아웃 원피스",
      "en": "a fully lined one-piece swimsuit with large cut-outs at the sides of the waist",
-     "low": true
+     "low": true,
+     "cls": "cutout"
     },
     {
      "key": "plunge_onepiece",
      "ko": "딥 플런지 원피스",
      "en": "a one-piece swimsuit with a deep plunging V and a secure wide waistband",
-     "low": true
+     "low": true,
+     "cls": "onepiece"
     },
     {
      "key": "oring_bikini",
      "ko": "링 장식 비키니",
      "en": "a bikini joined at the centre and hips by polished metal rings",
-     "low": true
+     "low": true,
+     "cls": "hardware"
     },
     {
      "key": "crochet_bikini",
      "ko": "크로셰 비키니",
-     "en": "a fully lined crochet-knit bikini in a sunny resort colour"
+     "en": "a fully lined crochet-knit bikini in a sunny resort colour",
+     "cls": "bikini"
     },
     {
      "key": "sport_bikini",
      "ko": "스포티 비키니",
      "en": "a sporty bikini with a crop top and boy-cut bottoms",
-     "low": true
+     "low": true,
+     "cls": "sporty"
+    },
+    {
+     "key": "sw_balconette_bikini",
+     "ko": "발코넷 비키니",
+     "en": "an underwire balconette bikini top with a straight neckline over classic mid-rise bikini bottoms",
+     "low": false,
+     "cls": "bikini"
+    },
+    {
+     "key": "sw_tiefront_bikini",
+     "ko": "앞 매듭 비키니",
+     "en": "a tie-front bikini top knotted at the centre with side-tie string bikini bottoms",
+     "low": false,
+     "cls": "bikini"
+    },
+    {
+     "key": "sw_scoopback_onepiece",
+     "ko": "등 깊은 원피스",
+     "en": "a scoop-neck one-piece swimsuit with a deep open back and a clean high-cut leg",
+     "low": false,
+     "cls": "onepiece"
+    },
+    {
+     "key": "sw_squareneck_onepiece",
+     "ko": "스퀘어넥 원피스",
+     "en": "a square-neck one-piece swimsuit with wide straps and a ruched front seam",
+     "low": false,
+     "cls": "onepiece"
+    },
+    {
+     "key": "sw_keyhole_monokini",
+     "ko": "키홀 모노키니",
+     "en": "a monokini with a keyhole cut-out at the centre and curved side panels joining the top to the bottoms",
+     "low": false,
+     "cls": "cutout"
+    },
+    {
+     "key": "sw_sideribbon_cutout",
+     "ko": "옆 리본 컷아웃 원피스",
+     "en": "a one-piece swimsuit with a cut-out waist laced across by a single ribbon at each side",
+     "low": false,
+     "cls": "cutout"
+    },
+    {
+     "key": "sw_zipfront_sport",
+     "ko": "지퍼 앞 스포츠 원피스",
+     "en": "a short-sleeve zip-front sporty swimsuit with contrast panels down the sides",
+     "low": false,
+     "cls": "sporty"
+    },
+    {
+     "key": "sw_racer_crop_bikini",
+     "ko": "레이서백 크롭 비키니",
+     "en": "a racerback crop bikini top with banded high-leg bikini bottoms",
+     "low": false,
+     "cls": "sporty"
+    },
+    {
+     "key": "sw_skirted_pinup",
+     "ko": "치마 달린 핀업 수영복",
+     "en": "a 1950s pin-up swimsuit with a sweetheart neckline, a boned bodice and a short flared swim skirt",
+     "low": true,
+     "cls": "retro"
+    },
+    {
+     "key": "sw_polka_highwaist",
+     "ko": "물방울 하이웨이스트 비키니",
+     "en": "a polka-dot halter bikini with ruched high-waisted bikini bottoms and a bow at the bust",
+     "low": false,
+     "cls": "retro"
+    },
+    {
+     "key": "sw_sarong_maxi",
+     "ko": "긴 사롱 덮개",
+     "en": "a bandeau bikini under a long sheer sarong tied high at one hip, falling to the ankles",
+     "low": true,
+     "cls": "coverup"
+    },
+    {
+     "key": "sw_kaftan_short",
+     "ko": "짧은 카프탄 덮개",
+     "en": "a one-piece swimsuit under a short open-front embroidered beach kaftan",
+     "low": false,
+     "cls": "coverup"
+    },
+    {
+     "key": "sw_sculpt_wireframe",
+     "ko": "와이어 프레임 원피스",
+     "en": "a sculptural one-piece swimsuit whose neckline is held by a curved wire frame standing slightly away from the body",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "sw_sculpt_panel",
+     "ko": "비대칭 패널 원피스",
+     "en": "an architectural one-piece swimsuit built from asymmetric overlapping panels with one bare shoulder",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "sw_sculpt_shell",
+     "ko": "조개 컵 비키니",
+     "en": "a bikini with moulded shell-shaped cups and sculpted high-cut bikini bottoms",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "sw_sculpt_ruffle_wave",
+     "ko": "물결 러플 원피스",
+     "en": "a one-piece swimsuit with one large sculpted ruffle sweeping diagonally from shoulder to hip",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "sw_drape_twist",
+     "ko": "트위스트 드레이프 원피스",
+     "en": "a draped one-piece swimsuit twisted at the bust and gathered into soft folds across the waist",
+     "low": false,
+     "cls": "drape"
+    },
+    {
+     "key": "sw_drape_grecian",
+     "ko": "그리스풍 드레이프 원피스",
+     "en": "a Grecian-draped one-shoulder swimsuit with fine pleats running from shoulder to hip",
+     "low": false,
+     "cls": "drape"
+    },
+    {
+     "key": "sw_drape_knot_bikini",
+     "ko": "매듭 드레이프 비키니",
+     "en": "a bikini with draped cups knotted at the centre and draped bikini bottoms gathered at the hips",
+     "low": false,
+     "cls": "drape"
+    },
+    {
+     "key": "sw_drape_wrap_long",
+     "ko": "긴 끈 감싸기 수영복",
+     "en": "a one-piece swimsuit with long fabric ties wrapped twice around the waist and knotted at the back",
+     "low": false,
+     "cls": "drape"
+    },
+    {
+     "key": "sw_strappy_cage",
+     "ko": "끈 케이지 원피스",
+     "en": "a strappy one-piece swimsuit with a cage of thin straps crossing the back and the open sides",
+     "low": false,
+     "cls": "strappy"
+    },
+    {
+     "key": "sw_strappy_criss",
+     "ko": "끈 엇갈림 비키니",
+     "en": "a criss-cross strappy bikini whose thin straps wrap twice around the ribcage and hips",
+     "low": false,
+     "cls": "strappy"
+    },
+    {
+     "key": "sw_strappy_lattice",
+     "ko": "격자 끈 원피스",
+     "en": "a one-piece swimsuit with a lattice of straps across the neckline and a solid lined body",
+     "low": false,
+     "cls": "strappy"
+    },
+    {
+     "key": "sw_hw_chain",
+     "ko": "체인 어깨끈 수영복",
+     "en": "a one-piece swimsuit with fine metal chain shoulder straps and a chain detail at the hips",
+     "low": false,
+     "cls": "hardware"
+    },
+    {
+     "key": "sw_hw_buckle",
+     "ko": "버클 비키니",
+     "en": "a bikini fastened with polished metal buckles at the centre front and the hips",
+     "low": false,
+     "cls": "hardware"
+    },
+    {
+     "key": "sw_hw_ring_onepiece",
+     "ko": "링 원피스",
+     "en": "a one-piece swimsuit with a large metal ring at the bust joining two angled panels",
+     "low": false,
+     "cls": "hardware"
+    },
+    {
+     "key": "sw_dive_longsleeve",
+     "ko": "긴소매 하이넥 다이브",
+     "en": "a long-sleeve high-neck dive swimsuit with a large oval cut-out across the back",
+     "low": false,
+     "cls": "divehigh"
+    },
+    {
+     "key": "sw_dive_mock",
+     "ko": "모크넥 컷아웃 수영복",
+     "en": "a mock-neck swimsuit with long sleeves and a sculpted cut-out at the waist",
+     "low": false,
+     "cls": "divehigh"
+    },
+    {
+     "key": "sw_dive_zip_high",
+     "ko": "하이넥 지퍼 수영복",
+     "en": "a sleek high-neck sleeveless swimsuit with a front zip and a high-cut leg",
+     "low": false,
+     "cls": "divehigh"
+    },
+    {
+     "key": "sw_couture_pearl",
+     "ko": "진주 장식 수영복",
+     "en": "a couture one-piece swimsuit edged with rows of small pearls along the neckline and straps",
+     "low": false,
+     "cls": "couture"
+    },
+    {
+     "key": "sw_couture_crystal",
+     "ko": "크리스털 비키니",
+     "en": "a bikini whose cups and straps are embroidered with clusters of small crystals",
+     "low": false,
+     "cls": "couture"
+    },
+    {
+     "key": "sw_couture_fringe",
+     "ko": "프린지 원피스",
+     "en": "a one-piece swimsuit with a fall of fine fringe from a beaded neckline",
+     "low": false,
+     "cls": "couture"
+    },
+    {
+     "key": "sw_couture_feather",
+     "ko": "깃털 트림 수영복",
+     "en": "a strapless swimsuit trimmed along the top edge with soft feathers",
+     "low": false,
+     "cls": "couture"
+    },
+    {
+     "key": "sw_resort_shirtdress",
+     "ko": "시스루 롱셔츠 드레스",
+     "en": "a bikini under a long sheer button-up shirt dress worn open and loose to the calves",
+     "low": true,
+     "cls": "resortrunway"
+    },
+    {
+     "key": "sw_resort_widepants",
+     "ko": "수영복 + 와이드 팬츠",
+     "en": "a one-piece swimsuit worn with flowing wide-leg beach trousers in light silk",
+     "low": true,
+     "cls": "resortrunway"
+    },
+    {
+     "key": "sw_resort_cape",
+     "ko": "가벼운 케이프",
+     "en": "a one-piece swimsuit under a long light chiffon cape fastened at the neck",
+     "low": true,
+     "cls": "resortrunway"
+    },
+    {
+     "key": "sw_resort_pareo_set",
+     "ko": "파레오 셋업",
+     "en": "a bandeau bikini under a matching long pareo skirt slit high at the front",
+     "low": true,
+     "cls": "resortrunway"
+    },
+    {
+     "key": "sw_rash_bikini",
+     "ko": "래시가드 + 스포티 비키니",
+     "en": "a cropped zip-front rash guard worn open over a sporty bikini with board-short bottoms",
+     "low": false,
+     "cls": "sporty",
+     "start_median": true
     }
    ],
-   "en": "modern swimwear, fully lined and secure during movement"
+   "en": "modern swimwear, fully lined and secure during movement",
+   "classes": [
+    {
+     "key": "bikini",
+     "ko": "비키니"
+    },
+    {
+     "key": "onepiece",
+     "ko": "원피스"
+    },
+    {
+     "key": "cutout",
+     "ko": "컷아웃 · 모노키니"
+    },
+    {
+     "key": "sporty",
+     "ko": "스포티"
+    },
+    {
+     "key": "retro",
+     "ko": "레트로 핀업"
+    },
+    {
+     "key": "coverup",
+     "ko": "덮개 겹침"
+    },
+    {
+     "key": "sculpt",
+     "ko": "조형"
+    },
+    {
+     "key": "drape",
+     "ko": "드레이프"
+    },
+    {
+     "key": "strappy",
+     "ko": "스트래피 케이지"
+    },
+    {
+     "key": "hardware",
+     "ko": "하드웨어"
+    },
+    {
+     "key": "divehigh",
+     "ko": "다이브 하이넥"
+    },
+    {
+     "key": "couture",
+     "ko": "쿠튀르 장식"
+    },
+    {
+     "key": "resortrunway",
+     "ko": "리조트 런웨이"
+    }
+   ]
   },
   {
    "key": "bath",
@@ -4749,6 +5740,37 @@
      "key": "bath_yukata",
      "ko": "목욕 유카타",
      "en": "a light cotton bath yukata with a soft sash"
+    },
+    {
+     "key": "ba_waffle_robe",
+     "ko": "와플 스파 가운",
+     "en": "a waffle-weave spa robe belted at the waist",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "ba_towel_dress",
+     "ko": "수건 원피스",
+     "en": "a terry-cloth towel dress with a drawstring top, covering from chest to knee",
+     "start_median": true
+    },
+    {
+     "key": "ba_bath_poncho",
+     "ko": "후드 목욕 판초",
+     "en": "a hooded terry bath poncho over a matching wrap",
+     "start_median": true
+    },
+    {
+     "key": "ba_hammam_set",
+     "ko": "하맘 랩 세트",
+     "en": "a linen hammam wrap tied at the hip over a matching fully covering bandeau top",
+     "start_median": true
+    },
+    {
+     "key": "ba_onsen_haori",
+     "ko": "온천 가운 + 하오리",
+     "en": "a light cotton onsen robe with a short padded haori over it",
+     "start_median": true
     }
    ],
    "en": "a bath-time wrap, robe or bathhouse loungewear that stays fully covering at chest and hips"
@@ -4861,6 +5883,66 @@
      "key": "ski_set",
      "ko": "스키 재킷 + 스키 팬츠",
      "en": "a fitted ski jacket and padded ski pants"
+    },
+    {
+     "key": "golf_wear",
+     "ko": "골프웨어 — 폴로 + 플리츠 미니스커트",
+     "en": "a fitted golf polo with a pleated mini skirt and a visor",
+     "low": true
+    },
+    {
+     "key": "ski_suit",
+     "ko": "스키웨어 — 몸에 붙는 스키 수트",
+     "en": "a sleek fitted one-piece ski suit with goggles pushed up on her head"
+    },
+    {
+     "key": "ballet_practice",
+     "ko": "발레 연습복 — 레오타드 + 랩스커트",
+     "en": "a ballet leotard with a short wrap skirt, tights and leg warmers",
+     "low": true
+    },
+    {
+     "key": "golf_skort",
+     "ko": "골프 스코트 세트",
+     "en": "a sleeveless golf polo with a pleated skort, a visor and a glove on one hand",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "figure_skate_practice",
+     "ko": "피겨 연습복 — 몸에 붙는 스케이팅 원피스",
+     "en": "a fitted long-sleeve figure-skating practice dress with a short flared skirt over skin-tone tights",
+     "start_median": true
+    },
+    {
+     "key": "ac_tennis_dress",
+     "ko": "플리츠 테니스 원피스",
+     "en": "a pleated tennis dress with a racerback and sport socks",
+     "start_median": true
+    },
+    {
+     "key": "ac_cycling_set",
+     "ko": "사이클 저지 + 패드 쇼츠",
+     "en": "a fitted cycling jersey with padded bike shorts",
+     "start_median": true
+    },
+    {
+     "key": "ac_dance_set",
+     "ko": "랩 톱 + 댄스 레깅스",
+     "en": "a cropped wrap top over high-waisted dance leggings with leg warmers",
+     "start_median": true
+    },
+    {
+     "key": "ac_running_singlet",
+     "ko": "러닝 싱글렛 + 러닝 쇼츠",
+     "en": "a lightweight running singlet with split running shorts",
+     "start_median": true
+    },
+    {
+     "key": "ac_climb_set",
+     "ko": "클라이밍 탱크 + 초크백",
+     "en": "a fitted climbing tank and stretchy climbing trousers with a chalk bag at the hip",
+     "start_median": true
     }
    ],
    "en": "activewear made for the activity"
@@ -4944,6 +6026,36 @@
      "key": "tuxedo_cami_trousers",
      "ko": "턱시도 재킷 + 캐미솔 + 정장 바지",
      "en": "a sharp tuxedo jacket over a silk camisole with tailored trousers"
+    },
+    {
+     "key": "ev_one_shoulder",
+     "ko": "원숄더 새틴 가운",
+     "en": "a one-shoulder satin gown with a draped waist",
+     "start_median": true
+    },
+    {
+     "key": "ev_cape_gown",
+     "ko": "케이프 칼럼 가운",
+     "en": "a column gown with a floor-length chiffon cape",
+     "start_median": true
+    },
+    {
+     "key": "ev_tuxedo_jumpsuit",
+     "ko": "턱시도 점프수트",
+     "en": "a satin-lapel tuxedo jumpsuit with wide legs",
+     "start_median": true
+    },
+    {
+     "key": "ev_beaded_cocktail",
+     "ko": "비즈 칵테일 드레스",
+     "en": "a beaded cocktail dress with a fitted bodice and a flared hem",
+     "start_median": true
+    },
+    {
+     "key": "ev_corset_gown",
+     "ko": "스트랩리스 코르셋 가운",
+     "en": "a strapless corset gown with a full tulle skirt",
+     "start_median": true
     }
    ],
    "en": "an evening dress or night-out outfit"
@@ -5080,6 +6192,22 @@
      "key": "caftan_evening",
      "ko": "모로코 카프탄",
      "en": "a Moroccan evening caftan — a long embroidered robe with a decorated belt"
+    },
+    {
+     "key": "xinzhongshi_crop_mamian",
+     "ko": "신중식 — 한푸 깃 크롭 상의 + 슬릿 마면치마",
+     "en": "a new-Chinese-style street outfit: a cropped top with a crossed hanfu collar and a pleated horse-face skirt with a high slit"
+    },
+    {
+     "key": "xinzhongshi_knot_dress",
+     "ko": "신중식 — 매듭단추 바디 원피스",
+     "en": "a fitted modern dress with frog-knot buttons and a mandarin collar in hanfu-inspired silk"
+    },
+    {
+     "key": "xinzhongshi_jacket_mini",
+     "ko": "신중식 — 자수 한푸 재킷 + 미니스커트",
+     "en": "a short embroidered hanfu-style jacket with wide sleeves over a camisole and a mini skirt",
+     "low": true
     }
    ],
    "en": "a traditional dress that suits her, worn naturally"
@@ -5092,155 +6220,801 @@
     {
      "key": "event_staff",
      "ko": "이벤트 스태프",
-     "en": "an event staff costume with a fitted vest, name-tag ribbon and lanyard"
+     "en": "an event staff costume with a fitted vest, name-tag ribbon and lanyard",
+     "cls": "tailored"
     },
     {
      "key": "uniform_inspired",
      "ko": "유니폼풍",
-     "en": "a stylised uniform-inspired costume with crisp lapels and decorative epaulettes, no real insignia"
+     "en": "a stylised uniform-inspired costume with crisp lapels and decorative epaulettes, no real insignia",
+     "cls": "mini_dress"
     },
     {
      "key": "adult_police",
      "ko": "경찰 코스튬",
-     "en": "a fitted navy police-style party costume with a short-brimmed cap and a short-sleeved button shirt, no real insignia"
+     "en": "a fitted navy police-style party costume with a short-brimmed cap and a short-sleeved button shirt, no real insignia",
+     "cls": "mini_dress"
     },
     {
      "key": "adult_nurse",
      "ko": "간호사 코스튬",
-     "en": "a retro nurse-style party costume — a fitted white button-front dress with short puffed sleeves and a folded cap"
+     "en": "a retro nurse-style party costume — a fitted white button-front dress with short puffed sleeves and a folded cap",
+     "cls": "mini_dress"
     },
     {
      "key": "adult_maid",
      "ko": "메이드 코스튬",
-     "en": "a black-and-white maid costume with a structured bodice, puffed sleeves and a full apron"
+     "en": "a black-and-white maid costume with a structured bodice, puffed sleeves and a full apron",
+     "cls": "corset"
     },
     {
      "key": "adult_secretary",
      "ko": "비서 코스튬",
      "en": "a retro secretary-inspired costume with a fitted blazer, pencil skirt and decorative eyewear",
-     "low": true
+     "low": true,
+     "cls": "tailored"
     },
     {
      "key": "bunny",
      "ko": "바니 코스튬",
-     "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband"
+     "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+     "cls": "bodysuit"
     },
     {
      "key": "flight_attendant",
      "ko": "승무원풍",
-     "en": "a retro flight-attendant-inspired costume with a fitted jacket, scarf and original airline-style trim"
+     "en": "a retro flight-attendant-inspired costume with a fitted jacket, scarf and original airline-style trim",
+     "cls": "tailored"
     },
     {
      "key": "casino_dealer",
      "ko": "카지노 딜러",
      "en": "a casino dealer costume with a fitted waistcoat, bow tie and cuffs",
-     "low": true
+     "low": true,
+     "cls": "tailored"
     },
     {
      "key": "lab_roleplay",
      "ko": "연구실 역할극",
-     "en": "a laboratory-themed costume with a crisp white coat over a fitted dress"
+     "en": "a laboratory-themed costume with a crisp white coat over a fitted dress",
+     "cls": "mini_dress"
     },
     {
      "key": "ceremonial_instructor",
      "ko": "의전 교관",
-     "en": "a ceremonial instructor costume with a belted jacket, gloves and a decorative sash"
+     "en": "a ceremonial instructor costume with a belted jacket, gloves and a decorative sash",
+     "cls": "tailored"
     },
     {
      "key": "retro_racer",
      "ko": "레트로 레이서",
      "en": "a retro racing grid costume with a cropped team jacket, shorts and boots",
-     "low": true
+     "low": true,
+     "cls": "tailored"
     },
     {
      "key": "vinyl_stage",
      "ko": "비닐 무대 의상",
-     "en": "a vinyl stage costume with a glossy fitted jacket and boots"
+     "en": "a vinyl stage costume with a glossy fitted jacket and boots",
+     "cls": "tailored"
     },
     {
      "key": "masquerade_costume",
      "ko": "가면무도회 의상",
      "en": "a masquerade costume with a feathered eye mask, a structured bodice and a full skirt",
-     "low": true
+     "low": true,
+     "cls": "corset"
     },
     {
      "key": "adult_teacher",
      "ko": "교사 코스튬",
      "en": "a teacher-inspired costume with a fitted blazer, pleated skirt and reading glasses",
-     "low": true
+     "low": true,
+     "cls": "tailored"
     },
     {
      "key": "adult_librarian",
      "ko": "사서 스타일",
      "en": "a librarian-inspired costume with a fitted cardigan, pencil skirt and glasses",
-     "low": true
+     "low": true,
+     "cls": "mini_dress"
     },
     {
      "key": "cheer_costume",
      "ko": "치어 코스튬",
      "en": "a varsity cheer costume with a pleated skirt and a striped fitted top",
-     "low": true
+     "low": true,
+     "cls": "mini_dress"
     },
     {
      "key": "cabin_crew_retro",
      "ko": "레트로 객실승무원",
-     "en": "a retro cabin crew costume with a fitted jacket, pillbox hat and neck scarf"
+     "en": "a retro cabin crew costume with a fitted jacket, pillbox hat and neck scarf",
+     "cls": "tailored"
     },
     {
      "key": "ringmaster",
      "ko": "링마스터",
-     "en": "a circus ringmaster costume with a tailcoat, high boots and a top hat"
+     "en": "a circus ringmaster costume with a tailcoat, high boots and a top hat",
+     "cls": "tailored"
     },
     {
      "key": "witch_party",
      "ko": "핼러윈 마녀",
-     "en": "a Halloween witch party costume — a tall pointed hat, a lace-up bodice short dress and striped stockings"
+     "en": "a Halloween witch party costume — a tall pointed hat, a lace-up bodice short dress and striped stockings",
+     "cls": "corset"
     },
     {
      "key": "majorette",
      "ko": "마조렛",
      "en": "a marching majorette costume — a plumed shako, a braided short jacket and a pleated mini skirt",
-     "low": true
+     "low": true,
+     "cls": "tailored"
     },
     {
      "key": "sailor_stage",
      "ko": "세일러 무대 의상",
      "en": "a sailor stage costume — a sailor-collar cropped top, a pleated mini skirt and a small cap",
-     "low": true
+     "low": true,
+     "cls": "crop_set"
     },
     {
      "key": "lifeguard_event",
      "ko": "라이프가드 이벤트",
-     "en": "a lifeguard event costume — a red one-piece-style costume with a whistle on a cord"
+     "en": "a lifeguard event costume — a red one-piece-style costume with a whistle on a cord",
+     "cls": "bodysuit"
     },
     {
      "key": "cat_cafe",
      "ko": "고양이 카페 의상",
-     "en": "a cat cafe event costume — a cat-ear headband, a bow choker and a frilled apron dress"
+     "en": "a cat cafe event costume — a cat-ear headband, a bow choker and a frilled apron dress",
+     "cls": "mini_dress"
     },
     {
      "key": "santa_party",
      "ko": "크리스마스 파티",
      "en": "a Christmas party costume — a fur-trimmed red velvet mini dress, a Santa hat and boots",
-     "low": true
+     "low": true,
+     "cls": "mini_dress"
     },
     {
      "key": "baker_jacket_apron",
      "ko": "제빵사 재킷 + 허리 앞치마",
-     "en": "a white double-breasted baker's jacket with a short waist apron"
+     "en": "a white double-breasted baker's jacket with a short waist apron",
+     "cls": "tailored"
     },
     {
      "key": "florist_apron",
      "ko": "셔츠 + 플로리스트 앞치마",
-     "en": "a rolled-sleeve shirt under a canvas florist work apron"
+     "en": "a rolled-sleeve shirt under a canvas florist work apron",
+     "cls": "mini_dress"
     },
     {
      "key": "mechanic_jumpsuit",
      "ko": "정비용 점프수트",
-     "en": "a fitted mechanic's work jumpsuit with rolled sleeves and no real logos"
+     "en": "a fitted mechanic's work jumpsuit with rolled sleeves and no real logos",
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "race_model",
+     "ko": "서킷 레이싱 모델",
+     "en": "a modern circuit race-queen outfit — a glossy fitted crop top and hot pants in team colours with a sponsor-free racing jacket over one shoulder, knee-high boots and a team umbrella",
+     "cls": "tailored"
+    },
+    {
+     "key": "expo_model",
+     "ko": "박람회 · 게임쇼 모델",
+     "en": "a game-show booth model outfit — a sleek bodycon mini dress with glowing trim and a fitted cropped jacket, thigh-high boots",
+     "cls": "tailored"
+    },
+    {
+     "key": "idol_stage",
+     "ko": "K-팝 아이돌 무대 의상",
+     "en": "a K-pop idol stage outfit — a sparkling cropped corset top, high-waisted hot pants with a sheer side panel and glossy knee-high boots",
+     "cls": "corset"
+    },
+    {
+     "key": "dance_crew",
+     "ko": "댄스 크루 무대",
+     "en": "a dance-crew stage outfit — a cropped tank top, a cargo mini skirt with chains and fingerless gloves",
+     "cls": "crop_set"
+    },
+    {
+     "key": "cabaret_dancer",
+     "ko": "카바레 댄서",
+     "en": "a cabaret dancer costume — a fitted sequined bodysuit with a sheer flowing overskirt open at the front and long satin gloves",
+     "cls": "bodysuit"
+    },
+    {
+     "key": "bartender",
+     "ko": "바텐더",
+     "en": "a bartender costume — a fitted satin waistcoat over a shirt with rolled sleeves and the top buttons open, a bow tie and a high-waisted pencil mini skirt",
+     "cls": "tailored"
+    },
+    {
+     "key": "diner_waitress",
+     "ko": "다이너 웨이트리스",
+     "en": "a retro diner waitress costume — a fitted short-sleeved dress with a short flared skirt, a frilled half apron and a little paper cap",
+     "cls": "mini_dress"
+    },
+    {
+     "key": "office_look",
+     "ko": "오피스룩",
+     "en": "an office-look costume — a fitted silk blouse with the top buttons open, a high-waisted tight pencil skirt with a back slit, sheer tights and heels",
+     "cls": "mini_dress"
+    },
+    {
+     "key": "rp_event_staff_leotard",
+     "ko": "이벤트 스태프 · 레오타드",
+     "en": "an event staff costume cut as a stage leotard with sheer tights — a name-tag ribbon and a lanyard",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "rp_event_staff_gown",
+     "ko": "이벤트 스태프 · 슬릿 가운",
+     "en": "an event staff costume cut as a floor-length gown with a high side slit — a name-tag ribbon and a lanyard",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "rp_uniform_inspired_cape_layer",
+     "ko": "유니폼풍 · 케이프 겹침",
+     "en": "a stylised uniform costume cut as a short fitted dress under a dramatic cape — crisp lapels and decorative epaulettes, no real insignia",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "rp_uniform_inspired_sculpt",
+     "ko": "유니폼풍 · 조형 보디스",
+     "en": "a stylised uniform costume cut as a sculptural structured bodice with a flared peplum and a short skirt — crisp lapels and decorative epaulettes, no real insignia",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "rp_police_leotard",
+     "ko": "경찰 코스튬 · 레오타드",
+     "en": "a police-style party costume cut as a stage leotard with sheer tights — navy blue, a short-brimmed cap and silver buttons, no real insignia",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "rp_police_gown",
+     "ko": "경찰 코스튬 · 슬릿 가운",
+     "en": "a police-style party costume cut as a floor-length gown with a high side slit — navy blue, a short-brimmed cap and silver buttons, no real insignia",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "rp_nurse_jumpsuit",
+     "ko": "간호사 코스튬 · 점프수트",
+     "en": "a retro nurse-style party costume cut as a fitted jumpsuit — white with soft pink piping and a small folded cap",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "rp_nurse_cape_layer",
+     "ko": "간호사 코스튬 · 케이프 겹침",
+     "en": "a retro nurse-style party costume cut as a short fitted dress under a dramatic cape — white with soft pink piping and a small folded cap",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "rp_maid_sculpt",
+     "ko": "메이드 코스튬 · 조형 보디스",
+     "en": "a maid costume cut as a sculptural structured bodice with a flared peplum and a short skirt — black and white, a frilled apron and a lace headpiece",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "rp_maid_crop_set",
+     "ko": "메이드 코스튬 · 크롭 투피스",
+     "en": "a maid costume cut as a cropped top with a short skirt or hot pants — black and white, a frilled apron and a lace headpiece",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "rp_secretary_leotard",
+     "ko": "비서 코스튬 · 레오타드",
+     "en": "a retro secretary costume cut as a stage leotard with sheer tights — decorative eyewear and a slim neck tie",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "rp_secretary_gown",
+     "ko": "비서 코스튬 · 슬릿 가운",
+     "en": "a retro secretary costume cut as a floor-length gown with a high side slit — decorative eyewear and a slim neck tie",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "rp_bunny_jumpsuit",
+     "ko": "바니 코스튬 · 점프수트",
+     "en": "a retro casino bunny costume cut as a fitted jumpsuit — a rabbit-ear headband, white cuffs and a bow-tie collar",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "rp_bunny_cape_layer",
+     "ko": "바니 코스튬 · 케이프 겹침",
+     "en": "a retro casino bunny costume cut as a short fitted dress under a dramatic cape — a rabbit-ear headband, white cuffs and a bow-tie collar",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "rp_flight_attendant_sculpt",
+     "ko": "승무원풍 · 조형 보디스",
+     "en": "a retro flight-attendant costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a neck scarf, a pillbox hat and airline-style piping, no real logos",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "rp_flight_attendant_bodysuit",
+     "ko": "승무원풍 · 보디수트",
+     "en": "a retro flight-attendant costume cut as a high-cut bodysuit with sheer tights — a neck scarf, a pillbox hat and airline-style piping, no real logos",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "rp_casino_dealer_crop_set",
+     "ko": "카지노 딜러 · 크롭 투피스",
+     "en": "a casino dealer costume cut as a cropped top with a short skirt or hot pants — a bow tie, white cuffs and card-suit trim",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "rp_casino_dealer_leotard",
+     "ko": "카지노 딜러 · 레오타드",
+     "en": "a casino dealer costume cut as a stage leotard with sheer tights — a bow tie, white cuffs and card-suit trim",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "rp_lab_roleplay_gown",
+     "ko": "연구실 역할극 · 슬릿 가운",
+     "en": "a laboratory-themed costume cut as a floor-length gown with a high side slit — crisp white lab-coat lapels and a clipped badge without text",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "rp_lab_roleplay_jumpsuit",
+     "ko": "연구실 역할극 · 점프수트",
+     "en": "a laboratory-themed costume cut as a fitted jumpsuit — crisp white lab-coat lapels and a clipped badge without text",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "rp_ceremonial_instructor_cape_layer",
+     "ko": "의전 교관 · 케이프 겹침",
+     "en": "a ceremonial instructor costume cut as a short fitted dress under a dramatic cape — a decorative sash, white gloves and braided trim",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "rp_ceremonial_instructor_sculpt",
+     "ko": "의전 교관 · 조형 보디스",
+     "en": "a ceremonial instructor costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a decorative sash, white gloves and braided trim",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "rp_retro_racer_bodysuit",
+     "ko": "레트로 레이서 · 보디수트",
+     "en": "a retro racing grid costume cut as a high-cut bodysuit with sheer tights — team colours, racing stripes and boots, no sponsors",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "rp_retro_racer_crop_set",
+     "ko": "레트로 레이서 · 크롭 투피스",
+     "en": "a retro racing grid costume cut as a cropped top with a short skirt or hot pants — team colours, racing stripes and boots, no sponsors",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "rp_vinyl_stage_corset",
+     "ko": "비닐 무대 의상 · 코르셋",
+     "en": "a vinyl stage costume cut as a laced corset bustier with a short flared skirt — glossy vinyl and high boots",
+     "low": false,
+     "cls": "corset"
+    },
+    {
+     "key": "rp_vinyl_stage_leotard",
+     "ko": "비닐 무대 의상 · 레오타드",
+     "en": "a vinyl stage costume cut as a stage leotard with sheer tights — glossy vinyl and high boots",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "rp_masquerade_costume_gown",
+     "ko": "가면무도회 의상 · 슬릿 가운",
+     "en": "a masquerade costume cut as a floor-length gown with a high side slit — a feathered eye mask and baroque trim",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "rp_masquerade_costume_jumpsuit",
+     "ko": "가면무도회 의상 · 점프수트",
+     "en": "a masquerade costume cut as a fitted jumpsuit — a feathered eye mask and baroque trim",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "rp_teacher_cape_layer",
+     "ko": "교사 코스튬 · 케이프 겹침",
+     "en": "a teacher-inspired costume cut as a short fitted dress under a dramatic cape — reading glasses, a pleated detail and a book prop",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "rp_teacher_sculpt",
+     "ko": "교사 코스튬 · 조형 보디스",
+     "en": "a teacher-inspired costume cut as a sculptural structured bodice with a flared peplum and a short skirt — reading glasses, a pleated detail and a book prop",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "rp_librarian_bodysuit",
+     "ko": "사서 스타일 · 보디수트",
+     "en": "a librarian costume cut as a high-cut bodysuit with sheer tights — glasses, knit trim and a neat hair bun",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "rp_librarian_crop_set",
+     "ko": "사서 스타일 · 크롭 투피스",
+     "en": "a librarian costume cut as a cropped top with a short skirt or hot pants — glasses, knit trim and a neat hair bun",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "rp_cheer_costume_corset",
+     "ko": "치어 코스튬 · 코르셋",
+     "en": "a varsity cheer costume cut as a laced corset bustier with a short flared skirt — bold school-style stripes and pom-pom props, no real school name",
+     "low": false,
+     "cls": "corset"
+    },
+    {
+     "key": "rp_cheer_costume_leotard",
+     "ko": "치어 코스튬 · 레오타드",
+     "en": "a varsity cheer costume cut as a stage leotard with sheer tights — bold school-style stripes and pom-pom props, no real school name",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "rp_cabin_crew_retro_gown",
+     "ko": "레트로 객실승무원 · 슬릿 가운",
+     "en": "a retro cabin crew costume cut as a floor-length gown with a high side slit — a pillbox hat and a knotted neck scarf",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "rp_cabin_crew_retro_jumpsuit",
+     "ko": "레트로 객실승무원 · 점프수트",
+     "en": "a retro cabin crew costume cut as a fitted jumpsuit — a pillbox hat and a knotted neck scarf",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "rp_ringmaster_cape_layer",
+     "ko": "링마스터 · 케이프 겹침",
+     "en": "a circus ringmaster costume cut as a short fitted dress under a dramatic cape — a top hat, gold frogging and a slim baton",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "rp_ringmaster_sculpt",
+     "ko": "링마스터 · 조형 보디스",
+     "en": "a circus ringmaster costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a top hat, gold frogging and a slim baton",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "rp_witch_party_bodysuit",
+     "ko": "핼러윈 마녀 · 보디수트",
+     "en": "a Halloween witch party costume cut as a high-cut bodysuit with sheer tights — a tall pointed hat and striped stockings",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "rp_witch_party_crop_set",
+     "ko": "핼러윈 마녀 · 크롭 투피스",
+     "en": "a Halloween witch party costume cut as a cropped top with a short skirt or hot pants — a tall pointed hat and striped stockings",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "rp_majorette_corset",
+     "ko": "마조렛 · 코르셋",
+     "en": "a marching majorette costume cut as a laced corset bustier with a short flared skirt — a plumed shako, braided frogging and a baton",
+     "low": false,
+     "cls": "corset"
+    },
+    {
+     "key": "rp_majorette_leotard",
+     "ko": "마조렛 · 레오타드",
+     "en": "a marching majorette costume cut as a stage leotard with sheer tights — a plumed shako, braided frogging and a baton",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "rp_sailor_stage_gown",
+     "ko": "세일러 무대 의상 · 슬릿 가운",
+     "en": "a sailor stage costume cut as a floor-length gown with a high side slit — a sailor collar, a neck tie and a small cap",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "rp_sailor_stage_jumpsuit",
+     "ko": "세일러 무대 의상 · 점프수트",
+     "en": "a sailor stage costume cut as a fitted jumpsuit — a sailor collar, a neck tie and a small cap",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "rp_lifeguard_event_cape_layer",
+     "ko": "라이프가드 이벤트 · 케이프 겹침",
+     "en": "a lifeguard event costume cut as a short fitted dress under a dramatic cape — lifeguard red with white piping and a whistle on a cord",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "rp_lifeguard_event_sculpt",
+     "ko": "라이프가드 이벤트 · 조형 보디스",
+     "en": "a lifeguard event costume cut as a sculptural structured bodice with a flared peplum and a short skirt — lifeguard red with white piping and a whistle on a cord",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "rp_cat_cafe_bodysuit",
+     "ko": "고양이 카페 의상 · 보디수트",
+     "en": "a cat cafe event costume cut as a high-cut bodysuit with sheer tights — a cat-ear headband, a bow choker and a frilled apron",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "rp_cat_cafe_crop_set",
+     "ko": "고양이 카페 의상 · 크롭 투피스",
+     "en": "a cat cafe event costume cut as a cropped top with a short skirt or hot pants — a cat-ear headband, a bow choker and a frilled apron",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "rp_santa_party_corset",
+     "ko": "크리스마스 파티 · 코르셋",
+     "en": "a Christmas party costume cut as a laced corset bustier with a short flared skirt — red velvet, white fur trim and a Santa hat",
+     "low": false,
+     "cls": "corset"
+    },
+    {
+     "key": "rp_santa_party_leotard",
+     "ko": "크리스마스 파티 · 레오타드",
+     "en": "a Christmas party costume cut as a stage leotard with sheer tights — red velvet, white fur trim and a Santa hat",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "rp_baker_jacket_apron_gown",
+     "ko": "제빵사 재킷 + 허리 앞치마 · 슬릿 가운",
+     "en": "a baker costume cut as a floor-length gown with a high side slit — a double-breasted baker's front and a short waist apron",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "rp_baker_jacket_apron_jumpsuit",
+     "ko": "제빵사 재킷 + 허리 앞치마 · 점프수트",
+     "en": "a baker costume cut as a fitted jumpsuit — a double-breasted baker's front and a short waist apron",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "rp_florist_apron_cape_layer",
+     "ko": "셔츠 + 플로리스트 앞치마 · 케이프 겹침",
+     "en": "a florist costume cut as a short fitted dress under a dramatic cape — a canvas florist apron with a flower in the pocket",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "rp_florist_apron_sculpt",
+     "ko": "셔츠 + 플로리스트 앞치마 · 조형 보디스",
+     "en": "a florist costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a canvas florist apron with a flower in the pocket",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "rp_mechanic_jumpsuit_bodysuit",
+     "ko": "정비용 점프수트 · 보디수트",
+     "en": "a mechanic costume cut as a high-cut bodysuit with sheer tights — utility pockets, a tool belt and rolled cuffs, no logos",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "rp_mechanic_jumpsuit_crop_set",
+     "ko": "정비용 점프수트 · 크롭 투피스",
+     "en": "a mechanic costume cut as a cropped top with a short skirt or hot pants — utility pockets, a tool belt and rolled cuffs, no logos",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "rp_race_model_corset",
+     "ko": "서킷 레이싱 모델 · 코르셋",
+     "en": "a circuit race-queen outfit cut as a laced corset bustier with a short flared skirt — glossy team colours and an umbrella prop, no sponsors",
+     "low": false,
+     "cls": "corset"
+    },
+    {
+     "key": "rp_race_model_leotard",
+     "ko": "서킷 레이싱 모델 · 레오타드",
+     "en": "a circuit race-queen outfit cut as a stage leotard with sheer tights — glossy team colours and an umbrella prop, no sponsors",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "rp_expo_model_gown",
+     "ko": "박람회 · 슬릿 가운",
+     "en": "a game-show booth model outfit cut as a floor-length gown with a high side slit — glowing trim lines",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "rp_expo_model_jumpsuit",
+     "ko": "박람회 · 점프수트",
+     "en": "a game-show booth model outfit cut as a fitted jumpsuit — glowing trim lines",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "rp_idol_stage_cape_layer",
+     "ko": "K-팝 아이돌 무대 의상 · 케이프 겹침",
+     "en": "a K-pop idol stage outfit cut as a short fitted dress under a dramatic cape — sparkle, sheer side panels and a small headset microphone",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "rp_idol_stage_sculpt",
+     "ko": "K-팝 아이돌 무대 의상 · 조형 보디스",
+     "en": "a K-pop idol stage outfit cut as a sculptural structured bodice with a flared peplum and a short skirt — sparkle, sheer side panels and a small headset microphone",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "rp_dance_crew_bodysuit",
+     "ko": "댄스 크루 무대 · 보디수트",
+     "en": "a dance-crew stage outfit cut as a high-cut bodysuit with sheer tights — chains, cargo pockets and fingerless gloves",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "rp_dance_crew_corset",
+     "ko": "댄스 크루 무대 · 코르셋",
+     "en": "a dance-crew stage outfit cut as a laced corset bustier with a short flared skirt — chains, cargo pockets and fingerless gloves",
+     "low": false,
+     "cls": "corset"
+    },
+    {
+     "key": "rp_cabaret_dancer_crop_set",
+     "ko": "카바레 댄서 · 크롭 투피스",
+     "en": "a cabaret dancer costume cut as a cropped top with a short skirt or hot pants — sequins, long gloves and a sheer flowing overskirt",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "rp_cabaret_dancer_leotard",
+     "ko": "카바레 댄서 · 레오타드",
+     "en": "a cabaret dancer costume cut as a stage leotard with sheer tights — sequins, long gloves and a sheer flowing overskirt",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "rp_bartender_gown",
+     "ko": "바텐더 · 슬릿 가운",
+     "en": "a bartender costume cut as a floor-length gown with a high side slit — a satin waistcoat front, a bow tie and rolled sleeves",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "rp_bartender_jumpsuit",
+     "ko": "바텐더 · 점프수트",
+     "en": "a bartender costume cut as a fitted jumpsuit — a satin waistcoat front, a bow tie and rolled sleeves",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "rp_diner_waitress_cape_layer",
+     "ko": "다이너 웨이트리스 · 케이프 겹침",
+     "en": "a retro diner waitress costume cut as a short fitted dress under a dramatic cape — a frilled half apron and a small paper cap",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "rp_diner_waitress_sculpt",
+     "ko": "다이너 웨이트리스 · 조형 보디스",
+     "en": "a retro diner waitress costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a frilled half apron and a small paper cap",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "rp_office_look_bodysuit",
+     "ko": "오피스룩 · 보디수트",
+     "en": "an office-look costume cut as a high-cut bodysuit with sheer tights — a silk blouse front with the top buttons open and a slim belt",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "rp_office_look_crop_set",
+     "ko": "오피스룩 · 크롭 투피스",
+     "en": "an office-look costume cut as a cropped top with a short skirt or hot pants — a silk blouse front with the top buttons open and a slim belt",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "cinema_usher",
+     "ko": "영화관 안내원",
+     "en": "a cinema usher costume cut as a short fitted dress — a little pillbox hat, a bow tie and gold-piped trim",
+     "low": false,
+     "cls": "mini_dress",
+     "start_median": true
+    },
+    {
+     "key": "game_master",
+     "ko": "방탈출 진행자",
+     "en": "an escape-room game master costume cut as a tailored waistcoat set with a short skirt — a pocket-watch chain and a ring of brass keys at the hip",
+     "low": false,
+     "cls": "tailored",
+     "start_median": true
+    },
+    {
+     "key": "hair_stylist",
+     "ko": "헤어 스타일리스트",
+     "en": "a hair stylist costume cut as a fitted jumpsuit — a slim tool belt of combs and clips at the waist and a cropped cape-apron",
+     "low": false,
+     "cls": "jumpsuit",
+     "start_median": true
     }
    ],
-   "en": "a playful adult event costume inspired by an occupation or role — clearly a costume, not a real uniform, no real insignia"
+   "en": "a playful adult event costume inspired by an occupation or role — clearly a costume, not a real uniform, no real insignia",
+   "classes": [
+    {
+     "key": "mini_dress",
+     "ko": "미니 드레스"
+    },
+    {
+     "key": "bodysuit",
+     "ko": "보디수트"
+    },
+    {
+     "key": "crop_set",
+     "ko": "크롭 투피스"
+    },
+    {
+     "key": "corset",
+     "ko": "코르셋"
+    },
+    {
+     "key": "leotard",
+     "ko": "레오타드"
+    },
+    {
+     "key": "gown",
+     "ko": "슬릿 가운"
+    },
+    {
+     "key": "tailored",
+     "ko": "테일러드 셋업"
+    },
+    {
+     "key": "jumpsuit",
+     "ko": "점프수트"
+    },
+    {
+     "key": "cape_layer",
+     "ko": "케이프 겹침"
+    },
+    {
+     "key": "sculpt",
+     "ko": "조형 보디스"
+    }
+   ]
   },
   {
    "key": "subculture",
@@ -5345,6 +7119,36 @@
      "key": "visual_kei",
      "ko": "비주얼계",
      "en": "visual kei — a dramatic black-and-silver layered stage outfit with lace cuffs"
+    },
+    {
+     "key": "sc_grunge",
+     "ko": "그런지",
+     "en": "a slouchy knit cardigan over a slip dress with combat boots",
+     "start_median": true
+    },
+    {
+     "key": "sc_harajuku",
+     "ko": "하라주쿠 데코",
+     "en": "a layered Harajuku-style look — a frilled pinafore over a fitted top, clip-on bows and platform shoes",
+     "start_median": true
+    },
+    {
+     "key": "sc_rockabilly",
+     "ko": "로커빌리",
+     "en": "a swing skirt with a fitted knotted blouse and a neck scarf",
+     "start_median": true
+    },
+    {
+     "key": "sc_cyber_y2k",
+     "ko": "사이버 Y2K",
+     "en": "a metallic cropped top with a low-rise cargo skirt and chunky platform sneakers",
+     "start_median": true
+    },
+    {
+     "key": "sc_mod",
+     "ko": "모드 룩",
+     "en": "a shift mini dress with a bold collar and go-go boots",
+     "start_median": true
     }
    ],
    "en": "a subculture street look"
@@ -5356,109 +7160,444 @@
     {
      "key": "elf_costume",
      "ko": "엘프",
-     "en": "an elf costume — a leaf-trimmed short dress, a hooded half-cape and pointed ear tips"
+     "en": "an elf costume — a leaf-trimmed short dress, a hooded half-cape and pointed ear tips",
+     "cls": "cape_layer"
     },
     {
      "key": "fairy_wings",
      "ko": "요정",
      "en": "a fairy costume — a petal-layered mini dress with glittering wing props",
-     "low": true
+     "low": true,
+     "cls": "mini_dress"
     },
     {
      "key": "angel_devil",
      "ko": "천사·악마",
      "en": "an angel-and-devil party costume — a red satin mini dress with a small horn headband and a tail prop",
-     "low": true
+     "low": true,
+     "cls": "mini_dress"
     },
     {
      "key": "sorceress_robe",
      "ko": "마법사",
-     "en": "a sorceress costume — an off-shoulder velvet robe gown with a jewelled belt and a crystal staff prop"
+     "en": "a sorceress costume — an off-shoulder velvet robe gown with a jewelled belt and a crystal staff prop",
+     "cls": "gown"
     },
     {
      "key": "forest_spirit",
      "ko": "숲의 정령",
-     "en": "a forest spirit costume — a moss-green draped gown with a flower crown and trailing ivy"
+     "en": "a forest spirit costume — a moss-green draped gown with a flower crown and trailing ivy",
+     "cls": "gown"
     },
     {
      "key": "star_goddess",
      "ko": "별의 여신",
-     "en": "a star goddess costume — a midnight-blue gown scattered with crystal stars and a crescent headpiece"
+     "en": "a star goddess costume — a midnight-blue gown scattered with crystal stars and a crescent headpiece",
+     "cls": "gown"
     },
     {
      "key": "fae_ball",
      "ko": "요정 무도회",
      "en": "a fae ball costume — a backless gown with a wing-shaped satin cape and a leaf mask",
-     "low": true
+     "low": true,
+     "cls": "cape_layer"
     },
     {
      "key": "moon_priestess",
      "ko": "달의 무녀",
-     "en": "a moon priestess costume — a white draped one-shoulder gown with silver bangles and a moonstone circlet"
+     "en": "a moon priestess costume — a white draped one-shoulder gown with silver bangles and a moonstone circlet",
+     "cls": "gown"
     },
     {
      "key": "vampire_gala",
      "ko": "뱀파이어 백작 부인",
      "en": "a vampire countess costume — a high-collared velvet cape over a fitted gown with a cinched waist",
-     "low": true
+     "low": true,
+     "cls": "cape_layer"
     },
     {
      "key": "flamenco",
      "ko": "플라멩코",
-     "en": "a flamenco dress with a ruffled train and a fitted bodice"
+     "en": "a flamenco dress with a ruffled train and a fitted bodice",
+     "cls": "gown"
     },
     {
      "key": "belly_dance",
      "ko": "벨리댄스",
      "en": "a belly dance costume with a coin-trimmed bra top and a low-slung chiffon skirt",
-     "low": true
+     "low": true,
+     "cls": "crop_set"
     },
     {
      "key": "jazz_leotard",
      "ko": "재즈 무대",
      "en": "a sequined jazz dance leotard with a short flared skirt",
-     "low": true
+     "low": true,
+     "cls": "leotard"
     },
     {
      "key": "hula",
      "ko": "훌라",
      "en": "a hula costume with a flower lei, a bandeau top and a grass-style skirt over shorts",
-     "low": true
+     "low": true,
+     "cls": "crop_set"
     },
     {
      "key": "ballroom_gown",
      "ko": "볼룸 가운",
-     "en": "a flowing ballroom gown with a fitted bodice"
+     "en": "a flowing ballroom gown with a fitted bodice",
+     "cls": "gown"
     },
     {
      "key": "mermaid_show",
      "ko": "인어 쇼",
      "en": "a mermaid show costume — a scale-sequined bodice and a flowing chiffon wrap skirt",
-     "low": true
+     "low": true,
+     "cls": "corset"
     },
     {
      "key": "ballet_tutu",
      "ko": "발레",
-     "en": "a ballet stage costume — a fitted bodice, a short stiff tutu and satin pointe shoes"
+     "en": "a ballet stage costume — a fitted bodice, a short stiff tutu and satin pointe shoes",
+     "cls": "corset"
     },
     {
      "key": "showgirl",
      "ko": "카바레 쇼걸",
-     "en": "a cabaret showgirl costume — a sparkling structured bodice, a feathered headpiece and a large feather fan"
+     "en": "a cabaret showgirl costume — a sparkling structured bodice, a feathered headpiece and a large feather fan",
+     "cls": "corset"
     },
     {
      "key": "tango_dress",
      "ko": "탱고 드레스",
      "en": "a backless high-slit tango dress",
-     "low": true
+     "low": true,
+     "cls": "gown"
     },
     {
      "key": "salsa_fringe",
      "ko": "살사 드레스",
-     "en": "a fringed salsa dress"
+     "en": "a fringed salsa dress",
+     "cls": "mini_dress"
+    },
+    {
+     "key": "cs_elf_costume_bodysuit",
+     "ko": "엘프 · 보디수트",
+     "en": "an elf costume cut as a high-cut bodysuit with sheer tights — leaf trim, a hooded half-cape and pointed ear tips",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "cs_elf_costume_tailored",
+     "ko": "엘프 · 테일러드 셋업",
+     "en": "an elf costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — leaf trim, a hooded half-cape and pointed ear tips",
+     "low": false,
+     "cls": "tailored"
+    },
+    {
+     "key": "cs_fairy_wings_jumpsuit",
+     "ko": "요정 · 점프수트",
+     "en": "a fairy costume cut as a fitted jumpsuit — petal layers and glittering wing props",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "cs_fairy_wings_sculpt",
+     "ko": "요정 · 조형 보디스",
+     "en": "a fairy costume cut as a sculptural structured bodice with a flared peplum and a short skirt — petal layers and glittering wing props",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "cs_angel_devil_bodysuit",
+     "ko": "천사·악마 · 보디수트",
+     "en": "an angel-and-devil party costume cut as a high-cut bodysuit with sheer tights — a small horn headband, a halo and a tail prop",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "cs_angel_devil_leotard",
+     "ko": "천사·악마 · 레오타드",
+     "en": "an angel-and-devil party costume cut as a stage leotard with sheer tights — a small horn headband, a halo and a tail prop",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "cs_sorceress_robe_tailored",
+     "ko": "마법사 · 테일러드 셋업",
+     "en": "a sorceress costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — deep velvet, a jewelled belt and a crystal staff prop",
+     "low": false,
+     "cls": "tailored"
+    },
+    {
+     "key": "cs_sorceress_robe_jumpsuit",
+     "ko": "마법사 · 점프수트",
+     "en": "a sorceress costume cut as a fitted jumpsuit — deep velvet, a jewelled belt and a crystal staff prop",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "cs_forest_spirit_sculpt",
+     "ko": "숲의 정령 · 조형 보디스",
+     "en": "a forest spirit costume cut as a sculptural structured bodice with a flared peplum and a short skirt — moss green, a flower crown and trailing ivy",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "cs_forest_spirit_bodysuit",
+     "ko": "숲의 정령 · 보디수트",
+     "en": "a forest spirit costume cut as a high-cut bodysuit with sheer tights — moss green, a flower crown and trailing ivy",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "cs_star_goddess_crop_set",
+     "ko": "별의 여신 · 크롭 투피스",
+     "en": "a star goddess costume cut as a cropped top with a short skirt or hot pants — midnight blue, crystal stars and a crescent headpiece",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "cs_star_goddess_leotard",
+     "ko": "별의 여신 · 레오타드",
+     "en": "a star goddess costume cut as a stage leotard with sheer tights — midnight blue, crystal stars and a crescent headpiece",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "cs_fae_ball_tailored",
+     "ko": "요정 무도회 · 테일러드 셋업",
+     "en": "a fae ball costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — a wing-shaped satin trim and a leaf mask",
+     "low": false,
+     "cls": "tailored"
+    },
+    {
+     "key": "cs_fae_ball_jumpsuit",
+     "ko": "요정 무도회 · 점프수트",
+     "en": "a fae ball costume cut as a fitted jumpsuit — a wing-shaped satin trim and a leaf mask",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "cs_moon_priestess_sculpt",
+     "ko": "달의 무녀 · 조형 보디스",
+     "en": "a moon priestess costume cut as a sculptural structured bodice with a flared peplum and a short skirt — white and silver, silver bangles and a moonstone circlet",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "cs_moon_priestess_mini_dress",
+     "ko": "달의 무녀 · 미니 드레스",
+     "en": "a moon priestess costume cut as a fitted mini dress — white and silver, silver bangles and a moonstone circlet",
+     "low": false,
+     "cls": "mini_dress"
+    },
+    {
+     "key": "cs_vampire_gala_bodysuit",
+     "ko": "뱀파이어 백작 부인 · 보디수트",
+     "en": "a vampire countess costume cut as a high-cut bodysuit with sheer tights — deep velvet, a high collar and a cinched waist",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "cs_vampire_gala_crop_set",
+     "ko": "뱀파이어 백작 부인 · 크롭 투피스",
+     "en": "a vampire countess costume cut as a cropped top with a short skirt or hot pants — deep velvet, a high collar and a cinched waist",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "cs_flamenco_corset",
+     "ko": "플라멩코 · 코르셋",
+     "en": "a flamenco costume cut as a laced corset bustier with a short flared skirt — tiered ruffles and a flower in the hair",
+     "low": false,
+     "cls": "corset"
+    },
+    {
+     "key": "cs_flamenco_leotard",
+     "ko": "플라멩코 · 레오타드",
+     "en": "a flamenco costume cut as a stage leotard with sheer tights — tiered ruffles and a flower in the hair",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "cs_belly_dance_tailored",
+     "ko": "벨리댄스 · 테일러드 셋업",
+     "en": "a belly dance costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — coin trim and floating chiffon",
+     "low": false,
+     "cls": "tailored"
+    },
+    {
+     "key": "cs_belly_dance_jumpsuit",
+     "ko": "벨리댄스 · 점프수트",
+     "en": "a belly dance costume cut as a fitted jumpsuit — coin trim and floating chiffon",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "cs_jazz_leotard_cape_layer",
+     "ko": "재즈 무대 · 케이프 겹침",
+     "en": "a jazz dance costume cut as a short fitted dress under a dramatic cape — sequins and a short flared hem",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "cs_jazz_leotard_sculpt",
+     "ko": "재즈 무대 · 조형 보디스",
+     "en": "a jazz dance costume cut as a sculptural structured bodice with a flared peplum and a short skirt — sequins and a short flared hem",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "cs_hula_mini_dress",
+     "ko": "훌라 · 미니 드레스",
+     "en": "a hula costume cut as a fitted mini dress — a flower lei and a grass-style fringe",
+     "low": false,
+     "cls": "mini_dress"
+    },
+    {
+     "key": "cs_hula_bodysuit",
+     "ko": "훌라 · 보디수트",
+     "en": "a hula costume cut as a high-cut bodysuit with sheer tights — a flower lei and a grass-style fringe",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "cs_ballroom_gown_crop_set",
+     "ko": "볼룸 가운 · 크롭 투피스",
+     "en": "a ballroom dance costume cut as a cropped top with a short skirt or hot pants — a fitted bodice and flowing chiffon",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "cs_ballroom_gown_corset",
+     "ko": "볼룸 가운 · 코르셋",
+     "en": "a ballroom dance costume cut as a laced corset bustier with a short flared skirt — a fitted bodice and flowing chiffon",
+     "low": false,
+     "cls": "corset"
+    },
+    {
+     "key": "cs_mermaid_show_leotard",
+     "ko": "인어 쇼 · 레오타드",
+     "en": "a mermaid show costume cut as a stage leotard with sheer tights — scale sequins and a flowing chiffon wrap",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "cs_mermaid_show_tailored",
+     "ko": "인어 쇼 · 테일러드 셋업",
+     "en": "a mermaid show costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — scale sequins and a flowing chiffon wrap",
+     "low": false,
+     "cls": "tailored"
+    },
+    {
+     "key": "cs_ballet_tutu_jumpsuit",
+     "ko": "발레 · 점프수트",
+     "en": "a ballet stage costume cut as a fitted jumpsuit — a stiff tulle layer and satin pointe shoes",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "cs_ballet_tutu_cape_layer",
+     "ko": "발레 · 케이프 겹침",
+     "en": "a ballet stage costume cut as a short fitted dress under a dramatic cape — a stiff tulle layer and satin pointe shoes",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "cs_showgirl_sculpt",
+     "ko": "카바레 쇼걸 · 조형 보디스",
+     "en": "a cabaret showgirl costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a feathered headpiece and a large feather fan",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "cs_showgirl_mini_dress",
+     "ko": "카바레 쇼걸 · 미니 드레스",
+     "en": "a cabaret showgirl costume cut as a fitted mini dress — a feathered headpiece and a large feather fan",
+     "low": false,
+     "cls": "mini_dress"
+    },
+    {
+     "key": "cs_tango_dress_bodysuit",
+     "ko": "탱고 드레스 · 보디수트",
+     "en": "a tango costume cut as a high-cut bodysuit with sheer tights — a backless line and dark red satin",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "cs_tango_dress_crop_set",
+     "ko": "탱고 드레스 · 크롭 투피스",
+     "en": "a tango costume cut as a cropped top with a short skirt or hot pants — a backless line and dark red satin",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "cs_salsa_fringe_corset",
+     "ko": "살사 드레스 · 코르셋",
+     "en": "a salsa costume cut as a laced corset bustier with a short flared skirt — swinging fringe",
+     "low": false,
+     "cls": "corset"
+    },
+    {
+     "key": "cs_salsa_fringe_leotard",
+     "ko": "살사 드레스 · 레오타드",
+     "en": "a salsa costume cut as a stage leotard with sheer tights — swinging fringe",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "figure_skate_show",
+     "ko": "피겨 갈라 의상",
+     "en": "a figure-skating show dress — a crystal-dotted fitted bodice, sheer sleeves and a short flared skirt over skin-tone tights",
+     "low": false,
+     "cls": "mini_dress",
+     "start_median": true
     }
    ],
-   "en": "a stage or fantasy costume"
+   "en": "a stage or fantasy costume",
+   "classes": [
+    {
+     "key": "mini_dress",
+     "ko": "미니 드레스"
+    },
+    {
+     "key": "bodysuit",
+     "ko": "보디수트"
+    },
+    {
+     "key": "crop_set",
+     "ko": "크롭 투피스"
+    },
+    {
+     "key": "corset",
+     "ko": "코르셋"
+    },
+    {
+     "key": "leotard",
+     "ko": "레오타드"
+    },
+    {
+     "key": "gown",
+     "ko": "슬릿 가운"
+    },
+    {
+     "key": "tailored",
+     "ko": "테일러드 셋업"
+    },
+    {
+     "key": "jumpsuit",
+     "ko": "점프수트"
+    },
+    {
+     "key": "cape_layer",
+     "ko": "케이프 겹침"
+    },
+    {
+     "key": "sculpt",
+     "ko": "조형 보디스"
+    }
+   ]
   },
   {
    "key": "halloween",
@@ -5468,82 +7607,364 @@
     {
      "key": "hw_witch",
      "ko": "마녀",
-     "en": "a dark witch costume — a plunging black velvet bodysuit under a sheer black chiffon cape, a crooked wide-brimmed pointed hat and sheer thigh-high stockings"
+     "en": "a dark witch costume — a plunging black velvet bodysuit under a sheer black chiffon cape, a crooked wide-brimmed pointed hat and sheer thigh-high stockings",
+     "cls": "bodysuit"
     },
     {
      "key": "hw_vampire",
      "ko": "뱀파이어",
-     "en": "a vampire costume — a plunging blood-red satin corset dress with a thigh-high slit under a high-collared black cape"
+     "en": "a vampire costume — a plunging blood-red satin corset dress with a thigh-high slit under a high-collared black cape",
+     "cls": "cape_layer"
     },
     {
      "key": "hw_black_cat",
      "ko": "검은 고양이",
-     "en": "a black cat costume — a glossy black strapless bodysuit, sheer black tights, a cat-ear headband, a curling tail and a bell choker"
+     "en": "a black cat costume — a glossy black strapless bodysuit, sheer black tights, a cat-ear headband, a curling tail and a bell choker",
+     "cls": "bodysuit"
     },
     {
      "key": "hw_devil",
      "ko": "악마",
-     "en": "a she-devil costume — a glossy red corset mini dress with a sweetheart neckline, small curved horns and a pointed tail"
+     "en": "a she-devil costume — a glossy red corset mini dress with a sweetheart neckline, small curved horns and a pointed tail",
+     "cls": "corset"
     },
     {
      "key": "hw_succubus",
      "ko": "서큐버스",
-     "en": "a succubus costume — a black strappy bralette and a high-waisted lace mini skirt with garter straps, small bat wings and curled horns"
+     "en": "a succubus costume — a black strappy bralette and a high-waisted lace mini skirt with garter straps, small bat wings and curled horns",
+     "cls": "mini_dress"
     },
     {
      "key": "hw_mummy",
      "ko": "미라",
-     "en": "a mummy costume — a fitted bandage-wrap mini dress of layered cream gauze strips, bare shoulders and loose trailing wrap ends"
+     "en": "a mummy costume — a fitted bandage-wrap mini dress of layered cream gauze strips, bare shoulders and loose trailing wrap ends",
+     "cls": "mini_dress"
     },
     {
      "key": "hw_ghost_bride",
      "ko": "유령 신부",
-     "en": "a ghost bride costume — a tattered off-shoulder white lace mini dress with a torn trailing veil and a wilted bouquet corsage"
+     "en": "a ghost bride costume — a tattered off-shoulder white lace mini dress with a torn trailing veil and a wilted bouquet corsage",
+     "cls": "mini_dress"
     },
     {
      "key": "hw_skeleton",
      "ko": "해골",
-     "en": "a skeleton costume — a black stretch catsuit printed with white bones, worn with a red-rose flower crown"
+     "en": "a skeleton costume — a black stretch catsuit printed with white bones, worn with a red-rose flower crown",
+     "cls": "bodysuit"
     },
     {
      "key": "hw_pumpkin",
      "ko": "호박",
-     "en": "a pumpkin costume — an orange satin corset with a puffed tulle mini skirt, black-and-orange striped thigh-high stockings and a tiny green stem headband"
+     "en": "a pumpkin costume — an orange satin corset with a puffed tulle mini skirt, black-and-orange striped thigh-high stockings and a tiny green stem headband",
+     "cls": "corset"
     },
     {
      "key": "hw_wolf",
      "ko": "늑대",
-     "en": "a she-wolf costume — a grey faux-fur crop top and mini skirt, a wolf-ear headband, a fluffy tail and fingerless gloves"
+     "en": "a she-wolf costume — a grey faux-fur crop top and mini skirt, a wolf-ear headband, a fluffy tail and fingerless gloves",
+     "cls": "crop_set"
     },
     {
      "key": "hw_pirate",
      "ko": "해적",
-     "en": "a pirate costume — a laced black corset over an off-shoulder white blouse, a ragged mini skirt, thigh-high boots and a tricorn hat"
+     "en": "a pirate costume — a laced black corset over an off-shoulder white blouse, a ragged mini skirt, thigh-high boots and a tricorn hat",
+     "cls": "corset"
     },
     {
      "key": "hw_spider",
      "ko": "거미 여왕",
-     "en": "a black widow costume — a sheer-sleeved black mini dress with a web-patterned lace overlay and a spiked spider-leg collar"
+     "en": "a black widow costume — a sheer-sleeved black mini dress with a web-patterned lace overlay and a spiked spider-leg collar",
+     "cls": "mini_dress"
     },
     {
      "key": "hw_dark_angel",
      "ko": "타락 천사",
-     "en": "a dark angel costume — a black feather-trimmed corset mini dress with large black feathered wings"
+     "en": "a dark angel costume — a black feather-trimmed corset mini dress with large black feathered wings",
+     "cls": "corset"
     },
     {
      "key": "hw_bat",
      "ko": "박쥐",
-     "en": "a bat costume — a black satin bustier mini dress with scalloped bat-wing sleeves and a small bat-ear headband"
+     "en": "a bat costume — a black satin bustier mini dress with scalloped bat-wing sleeves and a small bat-ear headband",
+     "cls": "corset"
     },
     {
      "key": "hw_sheer_ghost",
      "ko": "시스루 유령",
-     "en": "a sheer ghost costume — layers of translucent white chiffon draped over a short white satin slip"
+     "en": "a sheer ghost costume — layers of translucent white chiffon draped over a short white satin slip",
+     "cls": "mini_dress"
     },
     {
      "key": "hw_medusa",
      "ko": "메두사",
-     "en": "a Medusa costume — a gold-trimmed emerald one-shoulder draped mini dress, a coiled-serpent headpiece and snake arm cuffs"
+     "en": "a Medusa costume — a gold-trimmed emerald one-shoulder draped mini dress, a coiled-serpent headpiece and snake arm cuffs",
+     "cls": "mini_dress"
+    },
+    {
+     "key": "hw2_witch_leotard",
+     "ko": "마녀 · 레오타드",
+     "en": "a dark witch costume cut as a stage leotard with sheer tights — a crooked wide-brimmed hat and sheer black chiffon",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "hw2_witch_gown",
+     "ko": "마녀 · 슬릿 가운",
+     "en": "a dark witch costume cut as a floor-length gown with a high side slit — a crooked wide-brimmed hat and sheer black chiffon",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "hw2_vampire_tailored",
+     "ko": "뱀파이어 · 테일러드 셋업",
+     "en": "a vampire costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — blood red and black with a high-collared cape",
+     "low": false,
+     "cls": "tailored"
+    },
+    {
+     "key": "hw2_vampire_jumpsuit",
+     "ko": "뱀파이어 · 점프수트",
+     "en": "a vampire costume cut as a fitted jumpsuit — blood red and black with a high-collared cape",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "hw2_black_cat_sculpt",
+     "ko": "검은 고양이 · 조형 보디스",
+     "en": "a black cat costume cut as a sculptural structured bodice with a flared peplum and a short skirt — a cat-ear headband, a curling tail and a bell collar",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "hw2_black_cat_crop_set",
+     "ko": "검은 고양이 · 크롭 투피스",
+     "en": "a black cat costume cut as a cropped top with a short skirt or hot pants — a cat-ear headband, a curling tail and a bell collar",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "hw2_devil_leotard",
+     "ko": "악마 · 레오타드",
+     "en": "a she-devil costume cut as a stage leotard with sheer tights — glossy red, small curved horns and a pointed tail",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "hw2_devil_gown",
+     "ko": "악마 · 슬릿 가운",
+     "en": "a she-devil costume cut as a floor-length gown with a high side slit — glossy red, small curved horns and a pointed tail",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "hw2_succubus_tailored",
+     "ko": "서큐버스 · 테일러드 셋업",
+     "en": "a succubus costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — small bat wings, little horns and garter straps",
+     "low": false,
+     "cls": "tailored"
+    },
+    {
+     "key": "hw2_succubus_jumpsuit",
+     "ko": "서큐버스 · 점프수트",
+     "en": "a succubus costume cut as a fitted jumpsuit — small bat wings, little horns and garter straps",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "hw2_mummy_cape_layer",
+     "ko": "미라 · 케이프 겹침",
+     "en": "a mummy costume cut as a short fitted dress under a dramatic cape — layered cream gauze bandage strips",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "hw2_mummy_sculpt",
+     "ko": "미라 · 조형 보디스",
+     "en": "a mummy costume cut as a sculptural structured bodice with a flared peplum and a short skirt — layered cream gauze bandage strips",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "hw2_ghost_bride_crop_set",
+     "ko": "유령 신부 · 크롭 투피스",
+     "en": "a ghost bride costume cut as a cropped top with a short skirt or hot pants — tattered white lace and a torn trailing veil",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "hw2_ghost_bride_leotard",
+     "ko": "유령 신부 · 레오타드",
+     "en": "a ghost bride costume cut as a stage leotard with sheer tights — tattered white lace and a torn trailing veil",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "hw2_skeleton_gown",
+     "ko": "해골 · 슬릿 가운",
+     "en": "a skeleton costume cut as a floor-length gown with a high side slit — white bone print on black and a red-rose crown",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "hw2_skeleton_tailored",
+     "ko": "해골 · 테일러드 셋업",
+     "en": "a skeleton costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — white bone print on black and a red-rose crown",
+     "low": false,
+     "cls": "tailored"
+    },
+    {
+     "key": "hw2_pumpkin_jumpsuit",
+     "ko": "호박 · 점프수트",
+     "en": "a pumpkin costume cut as a fitted jumpsuit — orange satin, puffed tulle and striped stockings",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "hw2_pumpkin_cape_layer",
+     "ko": "호박 · 케이프 겹침",
+     "en": "a pumpkin costume cut as a short fitted dress under a dramatic cape — orange satin, puffed tulle and striped stockings",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "hw2_wolf_sculpt",
+     "ko": "늑대 · 조형 보디스",
+     "en": "a she-wolf costume cut as a sculptural structured bodice with a flared peplum and a short skirt — grey faux fur, wolf ears and a fluffy tail",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "hw2_wolf_bodysuit",
+     "ko": "늑대 · 보디수트",
+     "en": "a she-wolf costume cut as a high-cut bodysuit with sheer tights — grey faux fur, wolf ears and a fluffy tail",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "hw2_pirate_crop_set",
+     "ko": "해적 · 크롭 투피스",
+     "en": "a pirate costume cut as a cropped top with a short skirt or hot pants — a laced corset front, a sash and a tricorn hat",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "hw2_pirate_leotard",
+     "ko": "해적 · 레오타드",
+     "en": "a pirate costume cut as a stage leotard with sheer tights — a laced corset front, a sash and a tricorn hat",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "hw2_spider_gown",
+     "ko": "거미 여왕 · 슬릿 가운",
+     "en": "a black widow costume cut as a floor-length gown with a high side slit — web-patterned lace and a spider hair clip",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "hw2_spider_tailored",
+     "ko": "거미 여왕 · 테일러드 셋업",
+     "en": "a black widow costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — web-patterned lace and a spider hair clip",
+     "low": false,
+     "cls": "tailored"
+    },
+    {
+     "key": "hw2_dark_angel_jumpsuit",
+     "ko": "타락 천사 · 점프수트",
+     "en": "a dark angel costume cut as a fitted jumpsuit — large black feathered wings",
+     "low": false,
+     "cls": "jumpsuit"
+    },
+    {
+     "key": "hw2_dark_angel_cape_layer",
+     "ko": "타락 천사 · 케이프 겹침",
+     "en": "a dark angel costume cut as a short fitted dress under a dramatic cape — large black feathered wings",
+     "low": false,
+     "cls": "cape_layer"
+    },
+    {
+     "key": "hw2_bat_sculpt",
+     "ko": "박쥐 · 조형 보디스",
+     "en": "a bat costume cut as a sculptural structured bodice with a flared peplum and a short skirt — scalloped bat-wing edges and bat ears",
+     "low": false,
+     "cls": "sculpt"
+    },
+    {
+     "key": "hw2_bat_bodysuit",
+     "ko": "박쥐 · 보디수트",
+     "en": "a bat costume cut as a high-cut bodysuit with sheer tights — scalloped bat-wing edges and bat ears",
+     "low": false,
+     "cls": "bodysuit"
+    },
+    {
+     "key": "hw2_sheer_ghost_crop_set",
+     "ko": "시스루 유령 · 크롭 투피스",
+     "en": "a sheer ghost costume cut as a cropped top with a short skirt or hot pants — layers of translucent white chiffon",
+     "low": false,
+     "cls": "crop_set"
+    },
+    {
+     "key": "hw2_sheer_ghost_leotard",
+     "ko": "시스루 유령 · 레오타드",
+     "en": "a sheer ghost costume cut as a stage leotard with sheer tights — layers of translucent white chiffon",
+     "low": false,
+     "cls": "leotard"
+    },
+    {
+     "key": "hw2_medusa_gown",
+     "ko": "메두사 · 슬릿 가운",
+     "en": "a Medusa costume cut as a floor-length gown with a high side slit — emerald and gold with a coiled-serpent headpiece",
+     "low": false,
+     "cls": "gown"
+    },
+    {
+     "key": "hw2_medusa_tailored",
+     "ko": "메두사 · 테일러드 셋업",
+     "en": "a Medusa costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — emerald and gold with a coiled-serpent headpiece",
+     "low": false,
+     "cls": "tailored"
+    }
+   ],
+   "classes": [
+    {
+     "key": "mini_dress",
+     "ko": "미니 드레스"
+    },
+    {
+     "key": "bodysuit",
+     "ko": "보디수트"
+    },
+    {
+     "key": "crop_set",
+     "ko": "크롭 투피스"
+    },
+    {
+     "key": "corset",
+     "ko": "코르셋"
+    },
+    {
+     "key": "leotard",
+     "ko": "레오타드"
+    },
+    {
+     "key": "gown",
+     "ko": "슬릿 가운"
+    },
+    {
+     "key": "tailored",
+     "ko": "테일러드 셋업"
+    },
+    {
+     "key": "jumpsuit",
+     "ko": "점프수트"
+    },
+    {
+     "key": "cape_layer",
+     "ko": "케이프 겹침"
+    },
+    {
+     "key": "sculpt",
+     "ko": "조형 보디스"
     }
    ]
   },
@@ -5673,6 +8094,36 @@
      "key": "retro_jumpsuit",
      "ko": "레트로 퓨처 점프수트",
      "en": "a sleek retro-futurist jumpsuit with vintage trim"
+    },
+    {
+     "key": "ed_balloon_sleeve",
+     "ko": "벌룬 소매 조형 드레스",
+     "en": "a sculpted dress with exaggerated balloon sleeves and a cinched waist",
+     "start_median": true
+    },
+    {
+     "key": "ed_asym_drape",
+     "ko": "비대칭 드레이프",
+     "en": "an asymmetric draped dress that wraps one shoulder and spirals down to the hem",
+     "start_median": true
+    },
+    {
+     "key": "ed_pleat_column",
+     "ko": "마이크로 플리츠 칼럼",
+     "en": "a micro-pleated column dress that ripples with each step",
+     "start_median": true
+    },
+    {
+     "key": "ed_cape_suit",
+     "ko": "케이프 블레이저 수트",
+     "en": "a tailored cape blazer over a fitted bodysuit and wide trousers",
+     "start_median": true
+    },
+    {
+     "key": "ed_origami_top",
+     "ko": "오리가미 톱 + 펜슬 스커트",
+     "en": "an origami-folded structured top with a long pencil skirt",
+     "start_median": true
     }
    ],
    "en": "an editorial couture look whose cut and tailoring read clearly"
@@ -5723,6 +8174,42 @@
      "key": "bridal_lace",
      "ko": "브라이덜 레이스",
      "en": "a white lace bridal lingerie set with a short veil"
+    },
+    {
+     "key": "bridal_prep_robe",
+     "ko": "신부 준비 새틴 가운",
+     "en": "a white satin bridal-prep robe with lace trim, tied at the waist over a fitted slip",
+     "start_median": true
+    },
+    {
+     "key": "br_mermaid",
+     "ko": "머메이드 웨딩",
+     "en": "a mermaid wedding gown fitted to the knee with a long cathedral train",
+     "start_median": true
+    },
+    {
+     "key": "br_tea_length",
+     "ko": "티 렝스 웨딩",
+     "en": "a tea-length wedding dress with a full skirt and a short veil",
+     "start_median": true
+    },
+    {
+     "key": "br_jumpsuit",
+     "ko": "웨딩 점프수트",
+     "en": "a bridal crepe jumpsuit with a long sheer overskirt",
+     "start_median": true
+    },
+    {
+     "key": "br_boho",
+     "ko": "보헤미안 웨딩",
+     "en": "a flowing bohemian wedding dress with flutter sleeves and a flower crown",
+     "start_median": true
+    },
+    {
+     "key": "br_cape_veil",
+     "ko": "케이프 베일 웨딩",
+     "en": "a clean column wedding gown with a beaded cape veil",
+     "start_median": true
     }
    ],
    "en": "bridal wear"
@@ -5838,9 +8325,1074 @@
      "key": "nineties_windbreaker_track",
      "ko": "90년대 윈드브레이커 + 트랙 팬츠",
      "en": "a color-blocked 1990s windbreaker with matching track pants"
+    },
+    {
+     "key": "bowling_shirt_dress",
+     "ko": "레트로 볼링 셔츠 원피스",
+     "en": "a 1950s-style bowling shirt dress with contrast panels and a camp collar, cinched with a belt",
+     "start_median": true
+    },
+    {
+     "key": "rt_flapper",
+     "ko": "1920 플래퍼",
+     "en": "a 1920s fringed flapper dress with a beaded headband",
+     "start_median": true
+    },
+    {
+     "key": "rt_seventies",
+     "ko": "70년대 나팔바지",
+     "en": "a 1970s ribbed knit top with high-waisted flared trousers and platform shoes",
+     "start_median": true
+    },
+    {
+     "key": "rt_eighties",
+     "ko": "80년대 파워숄더",
+     "en": "an 1980s power-shoulder blazer dress with a wide belt",
+     "start_median": true
+    },
+    {
+     "key": "rt_fifties_swing",
+     "ko": "50년대 스윙 원피스",
+     "en": "a 1950s swing dress with a full petticoat and a narrow belt",
+     "start_median": true
+    },
+    {
+     "key": "rt_sixties_shift",
+     "ko": "60년대 시프트",
+     "en": "a 1960s shift dress with a rounded collar and low-heeled boots",
+     "start_median": true
     }
    ],
    "en": "a period look from a past decade"
+  },
+  {
+   "key": "dongtan",
+   "ko": "동탄룩",
+   "en": "a body-hugging, curve-tracing going-out outfit in the Korean 'Dongtan look' style",
+   "items": [
+    {
+     "key": "dongtan_knit_mini",
+     "ko": "몸에 붙는 니트 미니 원피스",
+     "en": "a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels",
+     "low": true
+    },
+    {
+     "key": "dongtan_crop_skirt",
+     "ko": "크롭 니트 + 타이트 미니스커트",
+     "en": "a tight cropped knit top baring the waist and a snug bodycon mini skirt, with high heels",
+     "low": true
+    },
+    {
+     "key": "dongtan_offshoulder",
+     "ko": "오프숄더 바디콘 원피스",
+     "en": "a fitted off-shoulder bodycon dress hugging the bust, waist and hips, ending above the knee"
+    },
+    {
+     "key": "dongtan_turtleneck_pencil",
+     "ko": "터틀넥 + 슬릿 펜슬 스커트",
+     "en": "a thin fitted turtleneck knit tucked into a tight high-waisted pencil skirt with a side slit, and heels",
+     "low": true
+    },
+    {
+     "key": "dongtan_tube_leggings",
+     "ko": "튜브탑 + 하이웨이스트 레깅스",
+     "en": "a tight tube top under an open cropped cardigan with glossy high-waisted leggings that outline the hips and legs"
+    },
+    {
+     "key": "club_mesh",
+     "ko": "클럽 — 시스루 메시 탑 + 레더 미니",
+     "en": "a club outfit — a sheer mesh long-sleeve top over a bandeau and a glossy leather mini skirt, strappy heels"
+    },
+    {
+     "key": "club_metallic",
+     "ko": "클럽 — 메탈릭 슬립 미니",
+     "en": "a club outfit — a liquid-metallic cowl-neck slip mini dress with thin straps and strappy heels"
+    },
+    {
+     "key": "club_cutout",
+     "ko": "클럽 — 컷아웃 바디콘",
+     "en": "a club outfit — a body-hugging bodycon dress with geometric cut-outs at the waist and a low back"
+    },
+    {
+     "key": "festival_chain",
+     "ko": "페스티벌 — 바디체인 + 크롭 + 데님 숏츠",
+     "en": "a music-festival outfit — a crochet crop top with a delicate body chain, frayed denim micro shorts and ankle boots"
+    },
+    {
+     "key": "dt_ribbed_maxi",
+     "ko": "골지 맥시 슬릿",
+     "en": "a body-hugging ribbed maxi dress with a high slit",
+     "start_median": true
+    },
+    {
+     "key": "dt_square_neck",
+     "ko": "스퀘어넥 긴소매 미니",
+     "en": "a fitted square-neck mini dress with long sleeves",
+     "start_median": true
+    },
+    {
+     "key": "dt_corset_jeans",
+     "ko": "레이스업 코르셋 톱 + 스키니",
+     "en": "a lace-up corset top with skinny high-waisted jeans",
+     "start_median": true
+    },
+    {
+     "key": "dt_knit_bodycon",
+     "ko": "니트 바디콘 미디",
+     "en": "a fine-knit bodycon midi dress with a cut-out back",
+     "start_median": true
+    },
+    {
+     "key": "dt_wrap_crop",
+     "ko": "랩 크롭 + 미디 스커트",
+     "en": "a wrap crop top tied at the side with a figure-hugging midi skirt",
+     "start_median": true
+    }
+   ]
+  },
+  {
+   "key": "adventure",
+   "ko": "모험가",
+   "en": "an adventurer's outfit — a rugged ranch, explorer or pirate look, practical pieces worn short and fitted",
+   "items": [
+    {
+     "key": "cowgirl",
+     "ko": "카우걸",
+     "en": "a cowgirl look — a cropped plaid shirt knotted under the bust, frayed denim shorts, a leather belt with a big buckle, cowboy boots and a cowboy hat"
+    },
+    {
+     "key": "ranch_vest",
+     "ko": "프린지 조끼",
+     "en": "a ranch look — a fringed suede vest over a cropped tank top, low-rise flared jeans and ankle boots"
+    },
+    {
+     "key": "pirate_corset",
+     "ko": "해적 코르셋",
+     "en": "a pirate look — a loose shirt open at the neck under a laced leather corset, a long sash at the hip, short breeches and tall cuffed boots"
+    },
+    {
+     "key": "pirate_captain",
+     "ko": "해적 선장",
+     "en": "a pirate-captain look — a long brocade coat worn open over a cropped bustier top, a wide buckled belt, hot pants and thigh-high boots"
+    },
+    {
+     "key": "jungle_explorer",
+     "ko": "정글 탐험가",
+     "en": "a jungle-explorer look — a khaki shirt knotted under the bust with rolled sleeves, cargo shorts, a canvas utility belt and lace-up boots"
+    },
+    {
+     "key": "desert_nomad",
+     "ko": "사막 탐험가",
+     "en": "a desert-explorer look — a light linen scarf loose over the shoulders, a cropped linen top, low-slung loose linen trousers and leather sandals"
+    },
+    {
+     "key": "treasure_hunter",
+     "ko": "보물 사냥꾼",
+     "en": "a treasure-hunter look — a fitted tank top, a leather strap harness with small pouches, slim cargo pants and fingerless gloves"
+    },
+    {
+     "key": "safari_dress",
+     "ko": "사파리 원피스",
+     "en": "a safari look — a belted khaki shirt dress with a short hem, a wide-brim hat and tall lace-up boots"
+    },
+    {
+     "key": "aviatrix",
+     "ko": "비행사",
+     "en": "a vintage aviatrix look — a cropped leather flight jacket over a fitted top, high-waisted jodhpurs, goggles pushed up on her head and tall boots"
+    },
+    {
+     "key": "ad_desert",
+     "ko": "사막 탐험가",
+     "en": "a linen safari shirt knotted at the waist with utility shorts and lace-up boots",
+     "start_median": true
+    },
+    {
+     "key": "ad_sky_pirate",
+     "ko": "하늘 해적",
+     "en": "a cropped leather flight jacket over a corset vest with tall buckled boots",
+     "start_median": true
+    },
+    {
+     "key": "ad_jungle",
+     "ko": "정글 탐험",
+     "en": "a sleeveless cargo jumpsuit cinched with a utility belt and canvas gaiters",
+     "start_median": true
+    },
+    {
+     "key": "ad_treasure",
+     "ko": "보물 사냥꾼",
+     "en": "a weathered waistcoat over a loose shirt, fitted trousers and a satchel strap across the chest",
+     "start_median": true
+    },
+    {
+     "key": "ad_mountain",
+     "ko": "산악 안내인",
+     "en": "a fitted wool sweater with rope-belted climbing trousers and leather boots",
+     "start_median": true
+    }
+   ]
+  },
+  {
+   "key": "drape",
+   "ko": "신화 드레이프",
+   "en": "a goddess-like draped look inspired by myth — flowing fabric wrapped, knotted and pinned on the body",
+   "items": [
+    {
+     "key": "greek_chiton",
+     "ko": "그리스 키톤",
+     "en": "a Greek chiton — a long draped dress pinned at both shoulders with gold brooches, a high side slit, a gold cord crossed under the bust and gold arm cuffs"
+    },
+    {
+     "key": "one_shoulder_goddess",
+     "ko": "한쪽 어깨 여신",
+     "en": "a one-shoulder goddess gown of flowing chiffon gathered at one shoulder with a gold brooch, the other shoulder and arm bare, a thigh-high slit"
+    },
+    {
+     "key": "peplos_mini",
+     "ko": "짧은 페플로스",
+     "en": "a short draped peplos mini dress belted with a fine gold chain, laurel-leaf hair pins and laced gladiator sandals"
+    },
+    {
+     "key": "arabian_nights",
+     "ko": "아라비안 나이트",
+     "en": "an Arabian-nights look — a jewelled cropped top, a sheer veil scarf over the shoulders, low-slung flowing chiffon trousers and gold coin anklets"
+    },
+    {
+     "key": "roman_stola",
+     "ko": "로마 스톨라",
+     "en": "a Roman-style draped stola in a jewel tone, wrapped low across the back and pinned at one shoulder, with a gold collar necklace"
+    },
+    {
+     "key": "egyptian_linen",
+     "ko": "이집트 리넨",
+     "en": "an Egyptian-inspired look — a sheer pleated linen sheath over an opaque inner slip dress, a broad jewelled collar and gold arm bands"
+    },
+    {
+     "key": "sea_nymph",
+     "ko": "바다 님프",
+     "en": "a sea-nymph drape — iridescent chiffon wrapped around the body and knotted at the hip, with shell and pearl jewellery"
+    },
+    {
+     "key": "toga_mini",
+     "ko": "토가 미니",
+     "en": "a modern toga mini dress — one-shoulder draped jersey in a short wrap, a gold cuff on the upper arm and strappy sandals"
+    },
+    {
+     "key": "dr_toga_one",
+     "ko": "원숄더 토가",
+     "en": "a one-shoulder toga drape pinned with a gold clasp and a cord belt",
+     "start_median": true
+    },
+    {
+     "key": "dr_peplos",
+     "ko": "페플로스",
+     "en": "a pleated peplos tied under the bust and at the waist",
+     "start_median": true
+    },
+    {
+     "key": "dr_moon_drape",
+     "ko": "달빛 드레이프",
+     "en": "a silvery chiffon drape knotted at the hip with a long trailing panel",
+     "start_median": true
+    },
+    {
+     "key": "dr_wrap_cape",
+     "ko": "드레이프 케이프 가운",
+     "en": "a draped gown with a cape falling from both shoulders, held by a jewelled brooch",
+     "start_median": true
+    },
+    {
+     "key": "dr_spiral",
+     "ko": "나선 드레이프",
+     "en": "a long fabric drape spiralling around the body from shoulder to ankle, pinned at the waist",
+     "start_median": true
+    }
+   ]
+  },
+  {
+   "key": "resort",
+   "ko": "휴양지 차림",
+   "en": "a resort look — light holiday clothes for sun and sea air, worn loose over bare skin",
+   "items": [
+    {
+     "key": "kaftan_open",
+     "ko": "열어 입은 카프탄",
+     "en": "a long printed kaftan worn open over a bandeau top and tailored shorts, flat sandals"
+    },
+    {
+     "key": "sarong_set",
+     "ko": "사롱 세트",
+     "en": "a knotted sarong skirt with a matching halter crop top and a shell anklet"
+    },
+    {
+     "key": "linen_shirt_shorts",
+     "ko": "린넨 셔츠와 반바지",
+     "en": "an oversized linen shirt half-buttoned over a bralette top with linen shorts"
+    },
+    {
+     "key": "crochet_set",
+     "ko": "크로셰 투피스",
+     "en": "a fully lined crochet two-piece — a short-sleeved crochet crop top and a matching mini skirt"
+    },
+    {
+     "key": "sundress_backless",
+     "ko": "등 파인 선드레스",
+     "en": "a backless halter sundress with a short flared hem and espadrilles"
+    },
+    {
+     "key": "palazzo_bandeau",
+     "ko": "와이드 팬츠와 밴도",
+     "en": "wide-leg palazzo trousers with a bandeau top and a wide-brimmed straw hat"
+    },
+    {
+     "key": "romper_wrap",
+     "ko": "랩 점프슈트(짧은)",
+     "en": "a wrap-front holiday romper with a deep V neckline and a tie belt"
+    },
+    {
+     "key": "aloha_knot",
+     "ko": "묶어 입은 알로하 셔츠",
+     "en": "a tropical-print shirt knotted at the waist over a bikini-style top with denim cut-offs"
+    },
+    {
+     "key": "rs_crochet_cover",
+     "ko": "크로셰 커버업",
+     "en": "an open-weave crochet cover-up dress over a fully lined slip",
+     "start_median": true
+    },
+    {
+     "key": "rs_linen_set",
+     "ko": "크롭 린넨 셔츠 + 와이드 린넨 팬츠",
+     "en": "a cropped linen shirt with matching wide linen trousers",
+     "start_median": true
+    },
+    {
+     "key": "rs_tiered_maxi",
+     "ko": "티어드 맥시 + 매듭 밴도",
+     "en": "a tiered cotton maxi skirt with a knotted bandeau top",
+     "start_median": true
+    },
+    {
+     "key": "rs_short_kaftan",
+     "ko": "숏 자수 카프탄",
+     "en": "a short embroidered kaftan with a tasselled neckline",
+     "start_median": true
+    },
+    {
+     "key": "rs_halter_romper",
+     "ko": "홀터 롬퍼",
+     "en": "a halter-neck romper with a tie waist and woven sandals",
+     "start_median": true
+    }
+   ]
+  },
+  {
+   "key": "workwear",
+   "ko": "작업복·현장 차림",
+   "en": "a workwear look — practical work clothes worn fitted and short, sleeves rolled, one layer opened or tied",
+   "items": [
+    {
+     "key": "coverall_tied",
+     "ko": "허리에 묶은 작업복",
+     "en": "a mechanic's coverall with its top half peeled down and the sleeves tied at the waist over a fitted cropped tank top, work boots"
+    },
+    {
+     "key": "dungaree_bandeau",
+     "ko": "짧은 멜빵 데님",
+     "en": "short denim dungarees over a bandeau top, one strap unhooked, canvas sneakers"
+    },
+    {
+     "key": "utility_vest_shorts",
+     "ko": "유틸리티 조끼와 카고 반바지",
+     "en": "a multi-pocket utility vest worn closed over bare shoulders with high-waisted cargo shorts and ankle boots"
+    },
+    {
+     "key": "apron_knit_dress",
+     "ko": "공방 앞치마와 니트 원피스",
+     "en": "a canvas workshop apron over a fitted ribbed mini dress, sleeves pushed up"
+    },
+    {
+     "key": "lab_coat_crop",
+     "ko": "짧은 실험 가운",
+     "en": "a short white lab coat worn open over a cropped knit top and a pencil mini skirt"
+    },
+    {
+     "key": "gardener_set",
+     "ko": "정원사 차림",
+     "en": "a gardener's look — a knotted linen shirt, high-waisted shorts, a tool belt and rubber boots"
+    },
+    {
+     "key": "leather_apron_top",
+     "ko": "가죽 앞치마",
+     "en": "a leather work apron over a sleeveless fitted top and slim work trousers, gauntlet gloves tucked in the belt"
+    },
+    {
+     "key": "painter_dungaree",
+     "ko": "페인트 묻은 멜빵바지",
+     "en": "paint-flecked white painter's dungarees with one strap down over a cropped tee"
+    },
+    {
+     "key": "ww_coverall",
+     "ko": "허리에 묶은 작업 점프수트",
+     "en": "fitted work coveralls with the sleeves tied at the waist over a tank top",
+     "start_median": true
+    },
+    {
+     "key": "ww_canvas_apron",
+     "ko": "캔버스 작업 앞치마",
+     "en": "a heavy canvas work apron over a rolled-sleeve shirt and work trousers",
+     "start_median": true
+    },
+    {
+     "key": "ww_safety_vest",
+     "ko": "반사 안전 조끼",
+     "en": "a reflective safety vest over a fitted long-sleeve top and cargo work trousers",
+     "start_median": true
+    },
+    {
+     "key": "ww_chore_jacket",
+     "ko": "초어 재킷 + 카펜터 팬츠",
+     "en": "a sturdy chore jacket over a fitted tee with carpenter trousers",
+     "start_median": true
+    },
+    {
+     "key": "ww_tool_belt",
+     "ko": "작업 셔츠 + 공구 벨트",
+     "en": "a fitted work shirt and durable trousers with a loaded tool belt at the hips",
+     "start_median": true
+    }
+   ]
+  },
+  {
+   "key": "streetwear",
+   "ko": "스트리트 · 테크웨어",
+   "items": [
+    {
+     "key": "sw_hoodie_cargo",
+     "ko": "후디 + 카고 팬츠",
+     "en": "a cropped zip hoodie over a fitted tank and wide cargo trousers with strap details",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "sw_windbreaker",
+     "ko": "윈드브레이커 세트",
+     "en": "a colour-blocked nylon windbreaker over a fitted crop top and matching track shorts",
+     "start_median": true
+    },
+    {
+     "key": "sw_techwear_shell",
+     "ko": "테크웨어 셸 재킷",
+     "en": "a matte waterproof shell jacket with sealed seams and buckled straps over slim tech trousers",
+     "start_median": true
+    },
+    {
+     "key": "sw_bomber_mini",
+     "ko": "봄버 + 미니스커트",
+     "en": "an oversized satin bomber jacket over a ribbed crop top and a pleated mini skirt",
+     "start_median": true
+    },
+    {
+     "key": "sw_utility_vest",
+     "ko": "유틸리티 조끼",
+     "en": "a multi-pocket utility vest over a fitted long-sleeve top and slim cargo joggers",
+     "start_median": true
+    },
+    {
+     "key": "sw_print_tee",
+     "ko": "오버사이즈 프린트 티 + 바이크 쇼츠",
+     "en": "an oversized abstract-print tee knotted at the hip over fitted bike shorts",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "sw_track_jacket",
+     "ko": "트랙 재킷 + 와이드 트랙 팬츠",
+     "en": "a retro track jacket zipped halfway over a bralette top with wide track trousers",
+     "start_median": true
+    },
+    {
+     "key": "sw_puffer_crop",
+     "ko": "크롭 패딩 + 스트레이트 진",
+     "en": "a cropped glossy puffer jacket over a fitted turtleneck and straight jeans",
+     "start_median": true
+    },
+    {
+     "key": "sw_overall_shorts",
+     "ko": "유틸리티 오버올 쇼츠",
+     "en": "loose utility overall shorts with one strap dropped over a fitted sports top",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "sw_harness_shirt",
+     "ko": "오버셔츠 + 웨빙 하네스",
+     "en": "an oversized poplin shirt worn open over a fitted tank with a slim webbing chest harness",
+     "start_median": true
+    },
+    {
+     "key": "sw_skate_set",
+     "ko": "스케이트 룩",
+     "en": "a loose flannel overshirt over a cropped tee, baggy jeans and high-top sneakers",
+     "start_median": true
+    },
+    {
+     "key": "sw_jersey_dress",
+     "ko": "저지 미니 원피스",
+     "en": "an oversized sports-jersey mini dress belted low with a webbing belt and knee socks",
+     "start_median": true
+    },
+    {
+     "key": "sw_anorak",
+     "ko": "아노락 + 레깅스",
+     "en": "a half-zip pullover anorak over sleek leggings and chunky trail sneakers",
+     "start_median": true
+    },
+    {
+     "key": "sw_corset_hoodie",
+     "ko": "크롭 후디 + 유틸리티 코르셋 벨트",
+     "en": "a cropped hoodie cinched with a wide utility corset belt over parachute trousers",
+     "start_median": true
+    },
+    {
+     "key": "sw_mesh_layer",
+     "ko": "레이어드 메시 톱 + 카고",
+     "en": "an opaque fitted top layered under a loose mesh long-sleeve, with low-slung cargo trousers",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "sw_tech_skirt",
+     "ko": "테크 랩 스커트",
+     "en": "a nylon wrap mini skirt with buckled side straps, a fitted half-zip top and lug-sole boots",
+     "start_median": true
+    },
+    {
+     "key": "sw_varsity",
+     "ko": "크롭 바시티 재킷",
+     "en": "a cropped varsity jacket with plain patches over a ribbed tank and a denim mini skirt",
+     "start_median": true
+    }
+   ],
+   "en": "a contemporary streetwear or techwear look — layered, utilitarian and fitted to her"
+  },
+  {
+   "key": "office",
+   "ko": "오피스 · 비즈니스",
+   "items": [
+    {
+     "key": "of_pencil_suit",
+     "ko": "블레이저 + 펜슬 스커트",
+     "en": "a tailored blazer over a silk blouse and a pencil skirt with sheer tights and pumps",
+     "start_median": true
+    },
+    {
+     "key": "of_trouser_suit",
+     "ko": "더블 바지 정장",
+     "en": "a sharp double-breasted trouser suit over a fine knit shell top and pointed heels",
+     "start_median": true
+    },
+    {
+     "key": "of_shirt_dress",
+     "ko": "벨트 셔츠 원피스",
+     "en": "a belted poplin shirt dress with rolled sleeves and slingback heels",
+     "start_median": true
+    },
+    {
+     "key": "of_cardigan_set",
+     "ko": "트윈 카디건 + 플리츠 미디",
+     "en": "a fine-knit twin-set cardigan over a matching shell and a pleated midi skirt",
+     "start_median": true
+    },
+    {
+     "key": "of_vest_suit",
+     "ko": "조끼 + 와이드 슬랙스",
+     "en": "a fitted waistcoat buttoned over a crisp shirt with tailored wide trousers",
+     "start_median": true
+    },
+    {
+     "key": "of_sheath_dress",
+     "ko": "시스 원피스 + 어깨 재킷",
+     "en": "a knee-length sheath dress with a neat jacket over the shoulders and low heels",
+     "start_median": true
+    },
+    {
+     "key": "of_turtleneck_trousers",
+     "ko": "터틀넥 + 하이웨이스트 슬랙스",
+     "en": "a fine turtleneck tucked into high-waisted pleated trousers with a slim belt and loafers",
+     "start_median": true
+    },
+    {
+     "key": "of_wrap_dress",
+     "ko": "저지 랩 원피스",
+     "en": "a jersey wrap dress with a modest V-neck, a thin belt and block heels",
+     "start_median": true
+    },
+    {
+     "key": "of_bow_blouse",
+     "ko": "타이넥 블라우스 + A라인 스커트",
+     "en": "a tie-neck bow blouse tucked into an A-line skirt with tights and ankle boots",
+     "start_median": true
+    },
+    {
+     "key": "of_blazer_dress",
+     "ko": "블레이저 원피스",
+     "en": "a belted blazer dress with structured shoulders and sheer tights",
+     "start_median": true
+    },
+    {
+     "key": "of_knit_suit",
+     "ko": "니트 재킷 + 니트 스커트 셋업",
+     "en": "a soft knit cardigan jacket and a matching knit skirt with pumps",
+     "start_median": true
+    },
+    {
+     "key": "of_trench_suit",
+     "ko": "트렌치코트 + 바지 정장",
+     "en": "a classic trench coat worn open over a tailored trouser suit and loafers",
+     "start_median": true
+    },
+    {
+     "key": "of_shirt_trousers",
+     "ko": "오버사이즈 셔츠 + 와이드 슬랙스",
+     "en": "a crisp oversized shirt half-tucked into wide-leg tailored trousers with mules",
+     "start_median": true
+    },
+    {
+     "key": "of_pinafore",
+     "ko": "테일러드 피나포어",
+     "en": "a tailored pinafore dress over a fitted blouse with tights and loafers",
+     "start_median": true
+    },
+    {
+     "key": "of_cropped_blazer",
+     "ko": "크롭 블레이저 + 미디 스커트",
+     "en": "a cropped boxy blazer over a fitted camisole and a high-waisted midi skirt",
+     "start_median": true
+    },
+    {
+     "key": "of_peplum",
+     "ko": "페플럼 블라우스 + 시가렛 팬츠",
+     "en": "a fitted peplum blouse with slim cigarette trousers and pointed flats",
+     "start_median": true
+    }
+   ],
+   "en": "smart office or business wear — tailored, polished and work-ready"
+  },
+  {
+   "key": "outdoor",
+   "ko": "아웃도어 · 캠핑",
+   "items": [
+    {
+     "key": "od_fleece_shorts",
+     "ko": "하프집 플리스 + 트레일 쇼츠",
+     "en": "a half-zip fleece over a fitted base layer with trail shorts and hiking boots",
+     "start_median": true
+    },
+    {
+     "key": "od_rain_shell",
+     "ko": "레인 셸 + 하이킹 레깅스",
+     "en": "a packable rain shell with the hood down over hiking leggings and trail runners",
+     "start_median": true
+    },
+    {
+     "key": "od_flannel_vest",
+     "ko": "플란넬 셔츠 + 다운 조끼",
+     "en": "a soft flannel shirt under a quilted down vest with straight jeans",
+     "start_median": true
+    },
+    {
+     "key": "od_hiking_dress",
+     "ko": "퀵드라이 하이킹 원피스",
+     "en": "a quick-dry sleeveless hiking dress with a webbing belt and trail sandals",
+     "start_median": true
+    },
+    {
+     "key": "od_convertible",
+     "ko": "지퍼 분리 등산 바지",
+     "en": "convertible zip-off hiking trousers, a fitted tee and a lightweight sun shirt tied at the waist",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "od_down_jacket",
+     "ko": "경량 다운 재킷",
+     "en": "a lightweight packable down jacket over a fleece pullover and thermal leggings",
+     "start_median": true
+    },
+    {
+     "key": "od_bib_overall",
+     "ko": "캔버스 멜빵 바지",
+     "en": "rugged canvas bib overalls over a waffle-knit thermal top and lace-up boots",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "od_anorak_skirt",
+     "ko": "아노락 + 트레일 스커트",
+     "en": "a cropped anorak over a fitted top and a quick-dry trail skirt with leggings",
+     "start_median": true
+    },
+    {
+     "key": "od_sun_hoodie",
+     "ko": "자외선 차단 후디 + 트레일 쇼츠",
+     "en": "a light sun hoodie over a fitted sports top and trail shorts",
+     "start_median": true
+    },
+    {
+     "key": "od_camp_set",
+     "ko": "캠프 칼라 셔츠 + 카고 쇼츠",
+     "en": "a camp-collar utility shirt with matching cargo shorts, crew socks and boots",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "od_softshell",
+     "ko": "소프트셸 재킷 + 스트레치 팬츠",
+     "en": "a fitted softshell jacket over a merino long-sleeve and slim stretch trousers",
+     "start_median": true
+    },
+    {
+     "key": "od_fisherman_knit",
+     "ko": "피셔맨 스웨터 + 니커 팬츠",
+     "en": "a chunky wool fisherman sweater, knee-length knickers and tall wool socks",
+     "start_median": true
+    },
+    {
+     "key": "od_rain_poncho",
+     "ko": "후드 판초 + 방수 바지",
+     "en": "a hooded rain poncho over a fitted base layer and waterproof trousers",
+     "start_median": true
+    },
+    {
+     "key": "od_shacket",
+     "ko": "퀼팅 셔킷 + 하이킹 레깅스",
+     "en": "a quilted flannel shacket over a fitted crop top and high-waisted hiking leggings",
+     "start_median": true
+    },
+    {
+     "key": "od_fishing_vest",
+     "ko": "포켓 많은 피싱 조끼",
+     "en": "a many-pocket fishing vest over a light long-sleeve shirt with rolled cargo trousers",
+     "start_median": true
+    }
+   ],
+   "en": "practical outdoor and camping wear — technical layers, trail-ready and fitted"
+  },
+  {
+   "key": "party",
+   "ko": "클럽 · 파티",
+   "items": [
+    {
+     "key": "pt_sequin_mini",
+     "ko": "긴소매 시퀸 미니",
+     "en": "a long-sleeved sequin mini dress with a modest neckline and strappy heels",
+     "start_median": true
+    },
+    {
+     "key": "pt_slip_fur",
+     "ko": "슬립 드레스 + 페이크 퍼 재킷",
+     "en": "a bias-cut slip dress with thin straps under a cropped faux-fur jacket, with heeled sandals",
+     "start_median": true
+    },
+    {
+     "key": "pt_corset_leather",
+     "ko": "코르셋 톱 + 레더 팬츠",
+     "en": "a structured corset top with slim leather trousers and pointed heels",
+     "start_median": true
+    },
+    {
+     "key": "pt_metallic_halter",
+     "ko": "메탈릭 홀터 + 새틴 미니",
+     "en": "a metallic halter top with a low back, a satin mini skirt and ankle-strap heels",
+     "start_median": true
+    },
+    {
+     "key": "pt_feather_dress",
+     "ko": "깃털 장식 미니 원피스",
+     "en": "a short feather-trimmed dress with a fitted bodice and sheer tights",
+     "start_median": true
+    },
+    {
+     "key": "pt_jumpsuit",
+     "ko": "딥 백 파티 점프수트",
+     "en": "a sleek wide-leg jumpsuit with a deep back cut and platform heels",
+     "start_median": true
+    },
+    {
+     "key": "pt_tuxedo_mini",
+     "ko": "턱시도 블레이저 미니",
+     "en": "an oversized tuxedo blazer worn as a belted mini dress with sheer tights",
+     "start_median": true
+    },
+    {
+     "key": "pt_sparkle_two",
+     "ko": "반짝이 크롭 투피스",
+     "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+     "start_median": true
+    },
+    {
+     "key": "pt_ruched_mini",
+     "ko": "셔링 원숄더 미니",
+     "en": "a ruched one-shoulder mini dress that hugs the figure, with strappy heels",
+     "start_median": true
+    },
+    {
+     "key": "pt_cutout_mini",
+     "ko": "사이드 컷아웃 미니",
+     "en": "a fitted mini dress with small side cutouts and pointed heels",
+     "start_median": true
+    },
+    {
+     "key": "pt_glitter_bodysuit",
+     "ko": "글리터 보디수트 + 새틴 스커트",
+     "en": "a long-sleeved glitter bodysuit with a high-waisted satin skirt",
+     "start_median": true
+    },
+    {
+     "key": "pt_fringe_dress",
+     "ko": "프린지 미니 원피스",
+     "en": "a swinging fringe mini dress that moves with every step, with heeled boots",
+     "start_median": true
+    },
+    {
+     "key": "pt_velvet_wrap",
+     "ko": "벨벳 랩 미니",
+     "en": "a velvet wrap mini dress tied at the waist with heeled sandals",
+     "start_median": true
+    },
+    {
+     "key": "pt_tube_cargo",
+     "ko": "새틴 튜브 톱 + 새틴 카고",
+     "en": "a satin tube top with low-slung satin cargo trousers and platform heels",
+     "start_median": true
+    },
+    {
+     "key": "pt_disco_jumpsuit",
+     "ko": "디스코 홀터 점프수트",
+     "en": "a shimmering disco jumpsuit with flared legs and a halter neck",
+     "start_median": true
+    },
+    {
+     "key": "pt_lace_mini",
+     "ko": "안감 레이스 미니",
+     "en": "a fully lined lace mini dress with long sleeves and pointed heels",
+     "start_median": true
+    },
+    {
+     "key": "pt_vinyl_skirt",
+     "ko": "비닐 미니 + 니트 톱",
+     "en": "a glossy vinyl mini skirt with a fine fitted knit top and knee boots",
+     "start_median": true
+    }
+   ],
+   "en": "a club or party outfit — made for a night out, catching the light and moving well"
+  },
+  {
+   "key": "winter_knit",
+   "ko": "겨울 아우터 · 니트",
+   "items": [
+    {
+     "key": "wk_long_padding",
+     "ko": "롱 패딩",
+     "en": "a long hooded down coat zipped up to the chin over leggings and snow boots",
+     "start_median": true
+    },
+    {
+     "key": "wk_cable_knit",
+     "ko": "꽈배기 니트 + 니트 미니",
+     "en": "a chunky cable-knit sweater over a knit mini skirt with thick tights and boots",
+     "start_median": true
+    },
+    {
+     "key": "wk_wool_coat",
+     "ko": "벨트 울 코트 + 터틀넥",
+     "en": "a belted double-faced wool coat over a fine turtleneck and straight trousers",
+     "start_median": true
+    },
+    {
+     "key": "wk_shearling",
+     "ko": "무스탕 재킷 + 골지 니트 원피스",
+     "en": "a cropped shearling-lined jacket over a ribbed knit dress and knee boots",
+     "start_median": true
+    },
+    {
+     "key": "wk_knit_dress",
+     "ko": "터틀넥 롱 니트 원피스",
+     "en": "a long ribbed turtleneck knit dress with slouchy boots",
+     "start_median": true
+    },
+    {
+     "key": "wk_yoke_sweater",
+     "ko": "노르딕 요크 스웨터",
+     "en": "a patterned Nordic-yoke sweater with leggings and fur-lined boots",
+     "start_median": true
+    },
+    {
+     "key": "wk_duffle",
+     "ko": "더플코트 + 플리츠 스커트",
+     "en": "a toggle-fastened duffle coat over a knit sweater and a pleated skirt with tights",
+     "start_median": true
+    },
+    {
+     "key": "wk_knit_set",
+     "ko": "니트 카디건 + 와이드 니트 팬츠",
+     "en": "a matching knit cardigan and wide knit trousers over a fitted knit top",
+     "start_median": true
+    },
+    {
+     "key": "wk_puffer_mini",
+     "ko": "숏 패딩 + 울 미니",
+     "en": "a cropped puffer jacket over a turtleneck, a wool mini skirt and over-the-knee socks",
+     "start_median": true
+    },
+    {
+     "key": "wk_cape_coat",
+     "ko": "울 케이프 코트",
+     "en": "a wool cape coat over a fine knit dress with ankle boots",
+     "start_median": true
+    },
+    {
+     "key": "wk_teddy_coat",
+     "ko": "테디 코트 + 스트레이트 진",
+     "en": "a fluffy teddy coat over a fitted knit top and straight jeans",
+     "start_median": true
+    },
+    {
+     "key": "wk_mohair",
+     "ko": "모헤어 가디건 + 슬립 스커트",
+     "en": "a fuzzy mohair cardigan over a fitted camisole and a slip skirt",
+     "start_median": true
+    },
+    {
+     "key": "wk_ski_layer",
+     "ko": "스키 이너 + 열린 패딩",
+     "en": "a fitted thermal base layer under an open insulated jacket with snow trousers",
+     "start_median": true
+    },
+    {
+     "key": "wk_peacoat",
+     "ko": "피코트 + 케이블 니트",
+     "en": "a short double-breasted peacoat over a cable knit and a plaid skirt",
+     "start_median": true
+    },
+    {
+     "key": "wk_hood_knit",
+     "ko": "후드 니트 원피스 + 레그워머",
+     "en": "a hooded chunky-knit sweater dress with leg warmers",
+     "start_median": true
+    },
+    {
+     "key": "wk_quilted_coat",
+     "ko": "퀼팅 롱코트",
+     "en": "a long quilted coat over a knit dress and suede boots",
+     "start_median": true
+    }
+   ],
+   "en": "winter outerwear and knitwear — warm coats, padding and chunky knits"
+  },
+  {
+   "key": "gothic",
+   "ko": "고딕 · 다크",
+   "items": [
+    {
+     "key": "gt_lace_dress",
+     "ko": "하이넥 레이스 원피스",
+     "en": "a high-necked lined lace dress with long bell sleeves and lace-up boots",
+     "start_median": true
+    },
+    {
+     "key": "gt_corset_skirt",
+     "ko": "코르셋 + 러플 블라우스 + 롱스커트",
+     "en": "a structured corset over a ruffled blouse with a long layered skirt",
+     "start_median": true
+    },
+    {
+     "key": "gt_velvet_gown",
+     "ko": "벨벳 롱 가운",
+     "en": "a long velvet gown with a sweetheart bodice and sheer sleeves",
+     "start_median": true
+    },
+    {
+     "key": "gt_victorian_blouse",
+     "ko": "빅토리안 블라우스 + 하이웨이스트 스커트",
+     "en": "a high-collared Victorian blouse with a cameo brooch, a high-waisted skirt and buttoned boots",
+     "start_median": true
+    },
+    {
+     "key": "gt_mesh_duster",
+     "ko": "보디수트 + 롱 메시 더스터",
+     "en": "a fitted opaque bodysuit under a long mesh duster coat, with tailored trousers and platform boots",
+     "start_median": true
+    },
+    {
+     "key": "gt_tulle_corset",
+     "ko": "튤 미니 + 코르셋 톱",
+     "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+     "start_median": true
+    },
+    {
+     "key": "gt_capelet_dress",
+     "ko": "후드 케이플릿 원피스",
+     "en": "a short dark dress with a hooded capelet and over-the-knee boots",
+     "start_median": true
+    },
+    {
+     "key": "gt_leather_corset",
+     "ko": "가죽 코르셋 원피스 + 망사 타이츠",
+     "en": "a leather corset dress with buckled straps and fishnet tights",
+     "start_median": true
+    },
+    {
+     "key": "gt_poet_shirt",
+     "ko": "포엣 셔츠 + 웨이스트 신처",
+     "en": "a billowing ruffled poet shirt with a laced waist cincher over slim leggings and riding boots",
+     "start_median": true
+    },
+    {
+     "key": "gt_slip_cardigan",
+     "ko": "레이스 트림 슬립 + 시스루 롱 카디건",
+     "en": "a long satin slip dress with lace trim and a sheer long cardigan",
+     "start_median": true
+    },
+    {
+     "key": "gt_tailcoat",
+     "ko": "테일코트 + 코르셋 조끼",
+     "en": "a fitted tailcoat over a corset vest and slim trousers with buckled boots",
+     "start_median": true
+    },
+    {
+     "key": "gt_harness_mini",
+     "ko": "하네스 미니 원피스",
+     "en": "a fitted long-sleeve mini dress with a strappy body harness and platform boots",
+     "start_median": true
+    },
+    {
+     "key": "gt_velvet_suit",
+     "ko": "벨벳 블레이저 + 자보 블라우스",
+     "en": "a velvet blazer and flared trousers over a ruffled jabot blouse",
+     "start_median": true
+    },
+    {
+     "key": "gt_slit_maxi",
+     "ko": "하이넥 슬릿 맥시",
+     "en": "a high-necked fitted maxi dress with a thigh-high slit and pointed boots",
+     "start_median": true
+    },
+    {
+     "key": "gt_glove_veil",
+     "ko": "긴 레이스 장갑 + 베일 장식",
+     "en": "a fitted dark-romantic midi dress with long lace gloves and a small netted veil fascinator",
+     "start_median": true
+    },
+    {
+     "key": "gt_batwing",
+     "ko": "박쥐 소매 톱 + 슬릿 스커트",
+     "en": "a draped batwing-sleeve top with a long slit skirt and a studded belt",
+     "start_median": true
+    }
+   ],
+   "en": "a gothic, dark-romantic look — dramatic, moody silhouettes with ruffles and high collars, tasteful and fully lined"
   }
  ],
  "required": {

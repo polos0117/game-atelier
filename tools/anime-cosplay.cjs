@@ -55,12 +55,14 @@ function problems(d, gameList) {
 }
 function load() { return [JSON.parse(fs.readFileSync(SRC, 'utf8')), JSON.parse(fs.readFileSync(GAME, 'utf8'))]; }
 function check() {
+  if (JSON.parse(fs.readFileSync(SRC, 'utf8')).outfit_version) require('./cosplay-outfits.cjs').check();
   const [d, G] = load(), bad = problems(d, G);
   if (bad.length) { console.log(bad.join('\n')); process.exit(1); }
   const cs = d.games.flatMap(w => w.characters);
-  console.log('PASS 애니 · 만화 코스프레 목록: 작품 ' + d.games.length + ' · 캐릭터 ' + cs.length + '(여 ' + cs.filter(c => c.female).length + ' · 남 ' + cs.filter(c => !c.female).length + ' · modest ' + cs.filter(c => c.modest).length + ') · 재단 ' + d.cuts.length + '(modest 는 덮는 재단만)');
+  console.log('PASS 애니 · 만화 코스프레 목록: 작품 ' + d.games.length + ' · 캐릭터 ' + cs.length + '(여 ' + cs.filter(c => c.female).length + ' · 남 ' + cs.filter(c => !c.female).length + ' · modest ' + cs.filter(c => c.modest).length + ') · 활성 재단 ' + d.cuts.filter(c => !c.legacy).length + ' · 기록 호환 재단 ' + d.cuts.filter(c => c.legacy).length);
 }
 function sync() {
+  if (JSON.parse(fs.readFileSync(SRC, 'utf8')).outfit_version) { require('./cosplay-outfits.cjs').sync(); return; }
   const t = fs.readFileSync(SRC, 'utf8');
   for (const s of SIB) { const dir = path.join(ROOT, '..', s, 'data'); if (!fs.existsSync(dir)) { console.log('없음 ' + s); continue; } fs.writeFileSync(path.join(dir, 'anime-cosplay.json'), t); console.log('→ ' + s + '/data/anime-cosplay.json'); }
 }

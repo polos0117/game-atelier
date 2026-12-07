@@ -12,6 +12,16 @@
 
 
 
+## 2026-12-07 · gpt · 코스튬 재단과 실제 의상 후보 연결
+- data/game-cosplay.json · data/anime-cosplay.json — 활성 재단 21개와 실제 의상 후보 65개. 수영복은 비키니 4개·원피스 4개를 통합하고 이전 세 재단은 기록 호환용으로 유지.
+- lib/cosplay-outfits.js · tools/cosplay-outfits.cjs · tools/game-cosplay.cjs · tools/anime-cosplay.cjs — 후보 선택·사용 이력·씨앗·스냅샷 검사와 다섯 공방의 목록·파생 의상 동기화.
+- docs/COSPLAY_OUTFITS.md · tests/cosplay-outfits.cjs — 구조·호환·동기화 계약과 다섯 공방의 후보·의상 특징·저장·프롬프트·수동 선택 검증.
+
+## 2026-12-07 · gpt · 다른 공방의 공통 의상 목록을 게임공방에 반영
+- data/casual-tree.json — 원소·삼국지·도시·이물 공방에서 일치하는 일반 의상 26계열 732개를 반영하고 게임 고유 hero_costume 4개를 보존해 27계열 736개로 확장(451개 추가). 같은 키의 설명은 다섯 공방 중 다수 일치값을 채택하며 idol_stage는 네 공방의 크롭 코르셋·핫팬츠 설명을 사용. 의상별 cls와 갈래 classes를 함께 반영하고, 공통 시대·장소에서 새 계열을 선택할 수 있게 연결. 포켓몬 전용 목록과 game_cosplay 실행용 항목은 가져오지 않으며 기존 기록·추천 조합·게임 전용 시대와 장소는 유지. 다른 공방의 파일은 수정하지 않음.
+- data/casual-tree-v2.json — 공통 의상의 주머니·끈·옷깃 특징을 게임공방 런타임이 지원하는 범위에서 반영. 재단 21갈래 통합·코스튬 후보 연결·새 사건 및 자세 기능은 후속 작업으로 분리.
+- data/casual-tree.json — 공통 장소만 복사하면 선택 경로가 없는 휴양지복·작업복은 기존 해변·리조트·요트·바닷가 산책길과 화실에 연결. 장소 자체나 동작은 추가하지 않음.
+
 ## 2026-12-07 · gpt · 게임·애니 전체 코스튬의 캐릭터별 제한 해제
 - data/game-cosplay.json · data/anime-cosplay.json — 남아 있던 게임 1명·애니 20명의 modest 지정을 제거하고 게임공방 원본과 동기화. 현재 규칙과 과거 이력을 구분.
 - AGENTS.md — 모든 코스튬에 일반 규칙을 적용하는 현재 정책과 재단 분류 필드의 차이를 명시.
