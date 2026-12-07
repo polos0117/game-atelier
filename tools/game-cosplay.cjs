@@ -15,7 +15,7 @@ function check() {
   for (const c of cuts) if (!c.key || !c.ko || !/^cut as /.test(c.en || '')) bad.push('재단 ' + c.key);
   for (const c of cuts) if ('en_adult' in c && (!c.modest_ok || !/^cut as /.test(c.en_adult || ''))) bad.push('재단 ' + c.key + ' en_adult(덮는 재단만 · 「cut as …」)');   /* 성인 캐릭터용 글(2026-12-01) */
   if (!/\{modest\}/.test((d.text || {}).modest || '') || !String(d.modest_text || '').trim() || /[가-힣]/.test(d.modest_text || '')) bad.push('modest 글(text.modest 의 {modest} · modest_text 영어 한 줄)');
-  for (const g of d.games || []) for (const c of g.characters || []) if ('modest' in c && c.modest !== true) bad.push(g.key + ' ' + c.name + ' modest 는 true 이거나 없다');
+  for (const g of d.games || []) for (const c of g.characters || []) if ('modest' in c) bad.push(g.key + ' ' + c.name + ' 캐릭터별 modest 지정은 사용하지 않는다');
   for (const g of d.games || []) {
     if (!keys.has(g.key)) bad.push('설계표에 없는 게임 ' + g.key);
     if (!g.en || !g.ko) bad.push(g.key + ' 이름');

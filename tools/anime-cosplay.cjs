@@ -41,7 +41,7 @@ function problems(d, gameList) {
     for (const c of cs) {
       if (!c.name || typeof c.female !== 'boolean') bad.push(w.key + ' ' + c.name + ' 이름 · female');
       if (!String(c.ko || '').trim()) bad.push(w.key + ' ' + c.name + ' 한글 이름(ko)');
-      if ('modest' in c && c.modest !== true) bad.push(w.key + ' ' + c.name + ' modest 는 true 이거나 없다');
+      if ('modest' in c) bad.push(w.key + ' ' + c.name + ' 캐릭터별 modest 지정은 사용하지 않는다');
       for (const n of [c.name].concat(c.aka || [])) {
         if (typeof n !== 'string' || !n.trim()) bad.push(w.key + ' ' + c.name + ' aka 는 글자 목록');
         else if (seen[nk(n)] && seen[nk(n)] !== c.name) bad.push(w.key + ' 이름 ' + n + ' 가 ' + seen[nk(n)] + ' · ' + c.name + ' 둘에');

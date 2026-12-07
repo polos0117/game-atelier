@@ -12,6 +12,12 @@
 
 
 
+## 2026-12-07 · gpt · 게임·애니 전체 코스튬의 캐릭터별 제한 해제
+- data/game-cosplay.json · data/anime-cosplay.json — 남아 있던 게임 1명·애니 20명의 modest 지정을 제거하고 게임공방 원본과 동기화. 현재 규칙과 과거 이력을 구분.
+- AGENTS.md — 모든 코스튬에 일반 규칙을 적용하는 현재 정책과 재단 분류 필드의 차이를 명시.
+- tests/cosplay-catalog.cjs — 전체 목록에 제한 지정이 없고 원본과 사본이 일치하는지 검사.
+- tools/game-cosplay.cjs · tools/anime-cosplay.cjs · tests/anime-cosplay.cjs — 캐릭터별 제한 재도입을 검사하고 전체 재단 선택을 확인.
+
 ## 2026-12-06 · claude · core v15 — 나이 baby_faced(동안)
 - 사용자 「설계표에 19세랑 동안 값도 같이 넣고 기존 이미지 있는것도 포함해서 재분배 시켜줘. 다른 공방도 마찬가지야」
 - lib/prompt-spec.js — style-atelier core v15 블록(나이 baby_faced), prompt.html ?v=core15
