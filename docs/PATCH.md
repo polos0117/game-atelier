@@ -12,6 +12,11 @@
 
 
 
+## 2026-12-07 · gpt · 기본 의상을 유지하는 꾸밈과 저장 호환
+- 의상별 보호 정보와 21개 마감·솔기·테두리·기존 부품 꾸밈을 연결했다. 새 계획은 최대 두 개(정체성 의상은 하나), 같은 축·부위 중복과 형태 변경을 제외한다.
+- 새 ostyle 스냅샷에 의상 설명·특징·꾸밈 문구를 저장한다. 옛 기록은 유지하고 의상 변경 시 이전 꾸밈을 지운다.
+- 기존 의상 목록·코스튬 후보는 보존했다. 공통 원본·동기화·검사 계약은 style-atelier/docs/OUTFIT_VARIATIONS.md.
+
 ## 2026-12-07 · gpt · 코스튬 재단과 실제 의상 후보 연결
 - data/game-cosplay.json · data/anime-cosplay.json — 활성 재단 21개와 실제 의상 후보 65개. 수영복은 비키니 4개·원피스 4개를 통합하고 이전 세 재단은 기록 호환용으로 유지.
 - lib/cosplay-outfits.js · tools/cosplay-outfits.cjs · tools/game-cosplay.cjs · tools/anime-cosplay.cjs — 후보 선택·사용 이력·씨앗·스냅샷 검사와 다섯 공방의 목록·파생 의상 동기화.

@@ -169,7 +169,7 @@ function plan(game, slots, old, { seed = Date.now(), required = '' } = {}) {
     const free = props.filter(p => !old.some(c => c.prop === p));
     cuts.forEach((c, i) => { c.prop = free.length ? free[(i + Math.floor(r() * free.length)) % free.length] : ''; });
     const errs = check(cuts, game, old);
-    if (!errs.length) return { cuts, attempt, required: want || requiredType(old.find(c => requiredType(c))) };
+    if (!errs.length) { C2.spreadStyles(T2, cuts, r, old); return { cuts, attempt, required: want || requiredType(old.find(c => requiredType(c))) }; }
   }
   throw new Error('규칙을 다 지키는 묶음을 못 찾았다 — 이미 있는 컷이 칸을 너무 많이 차지했는지 본다');
 }
@@ -367,7 +367,7 @@ function plan2(game, slots, old, { seed = Date.now(), required = '', usage = {} 
       if (!got) break;
       cuts.push(got);
     }
-    if (cuts.length === slots.length && !check2(cuts, game, old).length) return { cuts, attempt, required: want || requiredType(old.find(c => requiredType(c))) };
+    if (cuts.length === slots.length && !check2(cuts, game, old).length) { C2.spreadStyles(T2, cuts, r, old); return { cuts, attempt, required: want || requiredType(old.find(c => requiredType(c))) }; }
   }
   throw new Error('규칙을 다 지키는 버전2 묶음을 못 찾았다 — 이미 있는 컷이 칸을 너무 많이 차지했는지 본다');
 }
