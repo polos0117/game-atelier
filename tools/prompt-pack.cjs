@@ -72,7 +72,7 @@ function initSettings(game, planPath) {
     _: 'tools/prompt-pack.cjs 의 설정 — 고칠 수 있는 칸만 있다. 직접 입력(글 칸 · 표에 없는 값)엔 why 에 까닭을 적는다. 고친 뒤 build',
     game: game.key, style: styleOf().key, plan: planPath ? path.resolve(planPath) : '',
     card: { motifs: '', lookNote: '', faceDesignOn: true, silhouetteOn: true, exposure: S.FORM_EXPOSURE_DEFAULT, params: {}, why: '' },
-    slots: Object.fromEntries(list.map(s => [s.slot, s.mode === 'casual' ? { custom: '', why: '' } : { scene: {}, why: '' }]))
+    slots: Object.fromEntries(list.map(s => [s.slot, s.mode === 'casual' ? { custom: '', why: '' } : { scene: {}, worldWardrobe: 'auto', why: '' }]))
   };
 }
 
@@ -106,7 +106,7 @@ function validate(set, game, plan) {
       if ((x.custom || '').trim() && !(x.why || '').trim()) errs.push('slots.' + s.slot + '.custom 의 why 가 비었다');
       continue;
     }
-    unknown(x, ['scene', 'exposure', 'why'], 'slots.' + s.slot);
+    unknown(x, ['scene', 'exposure', 'worldWardrobe', 'why'], 'slots.' + s.slot);
     lower(x, 'slots.' + s.slot);
     unknown(x.scene, [...Object.keys(SELECT), ...TEXT], 'slots.' + s.slot + '.scene');
     for (const [k, rows] of Object.entries(SELECT)) { const v = (x.scene || {})[k]; if (v && !keys(rows).includes(v)) errs.push('slots.' + s.slot + '.scene.' + k + ' 의 값 ' + v + ' 가 표에 없다'); }
@@ -133,7 +133,7 @@ function stateOf(game, set, s, pilot) {
     const { n, ...cut } = s.cut, x = set.slots[s.slot];
     st.scenes.casual = { ...blankCasual(), ...cut, custom: x.custom || '', randomLocks: { ...CASUAL_LOCKS } };
     if (x.exposure) st.scenes.casual.axes = { ...(st.scenes.casual.axes || {}), skin_exposure: x.exposure };
-  } else { st.scenes[s.mode] = { ...blankScene(), ...((set.slots[s.slot] || {}).scene || {}) }; if ((set.slots[s.slot] || {}).exposure) st.exposure = set.slots[s.slot].exposure; }
+  } else { st.worldWardrobe = (set.slots[s.slot] || {}).worldWardrobe; st.scenes[s.mode] = { ...blankScene(), ...((set.slots[s.slot] || {}).scene || {}) }; if ((set.slots[s.slot] || {}).exposure) st.exposure = set.slots[s.slot].exposure; }
   return st;
 }
 function promptOf(game, st, s) {
@@ -141,6 +141,7 @@ function promptOf(game, st, s) {
   const input = { ...st, ...scene, game, tree, tree2, stage: STAGE[st.form], baseStage: STAGE[st.baseForm], styleText: sv.ver.text, styleCasual: sv.ver.casual || '',
     styleCheck: sv.ver.check || '', styleRef: false, sections: P.sectionsOn(style, sv.ver), styleAvoid: sv.ver.avoid || [], outputMode: s.mode, identityMode: s.mode !== 'form' || st.identityMode === 'reference' ? 'reference' : 'create',
     params: Object.entries(st.params) };
+  if (s.mode !== 'casual' && typeof input.worldWardrobe === 'string') { st.worldWardrobe = P.planWorldWardrobe(input, input.worldWardrobe); input.worldWardrobe = st.worldWardrobe; }
   return s.mode === 'casual' ? P.buildCasual(input) : P.buildPrompt(input);
 }
 function recordOf(game, st, s, text) {
