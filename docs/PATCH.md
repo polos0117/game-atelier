@@ -12,6 +12,10 @@
 
 
 
+## 2026-12-09 · claude · 즐겨찾기 removeMany · restore — 공방 모음의 골라서 빼기
+
+- lib/favorites.js — 화풍공방 shared 원본에서 맞춤(sync.cjs). 여러 칸을 한 번에 빼고(한 번 읽고 한 번 쓴다 · 사건 한 번) 되돌리는 removeMany · restore 를 더했다. 허브 favorites.html 「골라서 빼기」 가 쓴다 — 공방 도감 동작은 그대로
+
 ## 2026-12-07 · claude · 세계 의상 변형 · 일상컷 의상 꾸밈 되돌림
 
 - lib/prompt-game.js · lib/prompt-ui.js · tools/prompt-pack.cjs · prompt.html · IMAGE_RULES.md · tests/world-wardrobe-screen.cjs — 세계 의상 변형 빼기, data/casual-tree-v2.json · lib/casual-tree-v2.js · tools/casual-plan.cjs — 옛 꾸밈으로
