@@ -242,9 +242,12 @@ function randomSlot2(r, game, reqType, sigProp, { frame = '', wantSig = false, e
   /* 소품 동작 — 그 칸에서 쓸 수 있는 것 가운데 덜 쓴 소품 쪽으로(무게 1/(1+횟수)²). 다시 검사가 랜덤으로 고른 것을 그대로 두면 아무 데서나 되는 컵이 남았다 */
   if (!wantSig && sc.use && !sigProp2(sc)) {
     const alt = C2.choices(T2, sc, 'use', game).filter(k => C2.use(T2, k).prop !== 'signature');
+    /* 마실 것 넷은 한 무리로 센다 — 잔만 세면 찻주전자 · 물병으로 옮겨 갔다 */
+    const n = p => DRINKS.includes(p) ? DRINKS.reduce((a, d) => a + (U.prop[d] || 0), 0) : (U.prop[p] || 0);
+    /* 다른 소품이 없는 칸(두 손 감싸기 추천 → 그 장소엔 컵만)도 마실 것이면 같은 무게로 — 안 뽑히면 칸을 다시 뽑는다(2026-12-13, 공통 장소를 더하자 네 게임의 같은 칸이 테라스 컵 감싸기로 모였다) */
+    const only = alt.length <= 1 && C2.use(T2, sc.use);
+    if (only && DRINKS.includes(only.prop) && rUse() >= 1 / Math.pow(1 + n(only.prop), 2)) return null;
     if (alt.length > 1) {
-      /* 마실 것 넷은 한 무리로 센다 — 잔만 세면 찻주전자 · 물병으로 옮겨 갔다 */
-      const n = p => DRINKS.includes(p) ? DRINKS.reduce((a, d) => a + (U.prop[d] || 0), 0) : (U.prop[p] || 0);
       /* 따로 된 난수 흐름(rUse)으로 — 같은 흐름이면 바로 앞의 자세 추천 뽑기와 이어져 이 자리 값이 늘 작게 나왔다(table_lean_use 스물여섯 번에 첫 후보 「책」 스물두 번) */
       const u = weighted(rUse, Object.fromEntries(alt.map(k => [k, 1 / Math.pow(1 + n(C2.use(T2, k).prop), 2)])));
       const next = C2.set(T2, sc, 'use', u, game, rp);
