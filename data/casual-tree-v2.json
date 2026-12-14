@@ -5308,6 +5308,16 @@
    ],
    "lg_bralette_bloomers": [
     "strap"
+   ],
+   "st_leopard_leather_biker": [
+    "collar"
+   ],
+   "lg_leopard_satin_set": [
+    "strap"
+   ],
+   "st_croc_trench": [
+    "collar",
+    "pocket"
    ]
   },
   "remove": {
