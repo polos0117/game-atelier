@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* 게임 코스프레 목록(data/game-cosplay.json, 2026-11-15) — 원본은 이 저장소. 다섯 공방(pkm · 원소 · 삼국지 · 도시 · 이물)의 data/game-cosplay.json 은 같은 사본.
-   node tools/game-cosplay.cjs check   목록 꼴(게임 열쇠가 설계표에 있다 · many 면 roster · 아니면 character · outfit · 한글 이름(ko · character_ko))
+   node tools/game-cosplay.cjs check   목록 꼴(게임 열쇠가 설계표에 있다 — 코스튬 전용 작품 cosplay_only: true 는 빼고 · many 면 roster · 아니면 character · outfit · 한글 이름(ko · character_ko))
    node tools/game-cosplay.cjs sync    옆 저장소 다섯(../pkm-atelier · ../element-atelier · ../sam-atelier · ../city-atelier · ../bestiary-atelier)에 그대로 쓴다(커밋은 그 저장소에서) */
 'use strict';
 const fs = require('node:fs'), path = require('node:path'), ROOT = path.join(__dirname, '..');
@@ -18,7 +18,12 @@ function check() {
   if (!/\{modest\}/.test((d.text || {}).modest || '') || !String(d.modest_text || '').trim() || /[가-힣]/.test(d.modest_text || '')) bad.push('modest 글(text.modest 의 {modest} · modest_text 영어 한 줄)');
   for (const g of d.games || []) for (const c of g.characters || []) if ('modest' in c) bad.push(g.key + ' ' + c.name + ' 캐릭터별 modest 지정은 사용하지 않는다');
   for (const g of d.games || []) {
-    if (!keys.has(g.key)) bad.push('설계표에 없는 게임 ' + g.key);
+    /* 코스튬 전용 작품(2026-12-14 사용자 — 설계표에 없는 작품을 코스프레 목록에만): cosplay_only: true 면 설계표 등록만 안 본다(나머지 꼴 검사는 그대로).
+       설계표에 들어오면 플래그를 빼게 멈춘다 — 낡은 예외가 남지 않게 */
+    if ('cosplay_only' in g) {
+      if (g.cosplay_only !== true) bad.push(g.key + ' cosplay_only 는 true 만(아니면 칸을 뺀다)');
+      if (keys.has(g.key)) bad.push(g.key + ' 는 설계표에 있다 — cosplay_only 를 뺀다');
+    } else if (!keys.has(g.key)) bad.push('설계표에 없는 게임 ' + g.key + ' — 코스튬 전용이면 cosplay_only: true');
     if (!g.en || !g.ko) bad.push(g.key + ' 이름');
     if (g.many ? !(g.roster > 0) : !(g.character && g.outfit)) bad.push(g.key + (g.many ? ' roster' : ' character · outfit'));
     if (g.many && (!Array.isArray(g.characters) || g.characters.length !== g.roster || new Set(g.characters.map(c => c.name)).size !== g.characters.length || g.characters.some(c => !c.name || typeof c.female !== 'boolean'))) bad.push(g.key + ' characters(이름 · female · 겹침 없음 · roster = 수)');
@@ -28,6 +33,7 @@ function check() {
     if (g.many) { const seen = {}, nk = x => String(x || '').trim().toLowerCase().replace(/\s+/g, ' ');
       for (const c of g.characters || []) for (const n of [c.name].concat(c.aka || [])) { if (typeof n !== 'string' || !n.trim()) bad.push(g.key + ' ' + c.name + ' aka 는 글자 목록'); else if (seen[nk(n)] && seen[nk(n)] !== c.name) bad.push(g.key + ' 이름 ' + n + ' 가 ' + seen[nk(n)] + ' · ' + c.name + ' 둘에'); else seen[nk(n)] = c.name; } }
     if (!g.many && !String(g.character_ko || '').trim()) bad.push(g.key + ' character_ko');
+    if (!g.many && typeof g.female !== 'boolean') bad.push(g.key + ' female(주인공 하나 — 캐릭터 위주 고르기의 여자 2 · 남자 1 무게, 2026-12-14)');
   }
   const cutKeys = new Set((d.cuts || []).map(c => c.key));
   for (const k of ['fixed', 'pick', 'again', 'none', 'assigned']) if (!(d.text || {})[k]) bad.push('글 ' + k);
@@ -41,7 +47,7 @@ function check() {
     if (!String(why || '').trim()) bad.push('excluded.' + k + ' 까닭이 비었다');
   }
   if (bad.length) { console.log(bad.join('\n')); process.exit(1); }
-  console.log('PASS 게임 코스프레 목록: 게임 ' + d.games.length + '(등장인물 많음 ' + d.games.filter(g => g.many).length + ') · 뺌 ' + Object.keys(d.excluded || {}).length + ' · 설계표 ' + keys.size + ' 다 정함 · 활성 재단 ' + d.cuts.filter(c => !c.legacy).length + ' · 기록 호환 재단 ' + d.cuts.filter(c => c.legacy).length);
+  console.log('PASS 게임 코스프레 목록: 게임 ' + d.games.length + '(등장인물 많음 ' + d.games.filter(g => g.many).length + ') · 뺌 ' + Object.keys(d.excluded || {}).length + ' · 코스튬 전용 ' + d.games.filter(g => g.cosplay_only === true).length + ' · 설계표 ' + keys.size + ' 다 정함 · 활성 재단 ' + d.cuts.filter(c => !c.legacy).length + ' · 기록 호환 재단 ' + d.cuts.filter(c => c.legacy).length);
 }
 function sync() {
   if (JSON.parse(fs.readFileSync(SRC, 'utf8')).outfit_version) { require('./cosplay-outfits.cjs').sync(); return; }

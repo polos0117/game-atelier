@@ -12,6 +12,10 @@
 
 
 
+## 2026-12-14 · claude · 코스튬 고르기 캐릭터 위주(사용자 「케릭터 위주로 변경해줘」)
+- data/game-cosplay.json — 주인공 하나 게임 열둘에 female(클레어 · 라라 · 2B · 베요네타 true) — 캐릭터 위주 고르기의 여자 2 · 남자 1 무게를 주인공도 받게. sync 로 다섯 공방 사본 같게
+- tools/game-cosplay.cjs — 주인공 하나 게임 female 검사, 코스튬 전용 작품 cosplay_only: true(설계표 등록만 안 보고 나머지 꼴 검사는 그대로 · true 만 · 설계표에 들어오면 플래그를 빼게 멈춤 — 사용자 제안 「코스튬 전용 작품이라는 구분」)
+
 ## 2026-12-14 · claude · 공통 옷 11 · 장소 4 · 자세 · 세계 원단 · 배색 위치(사용자 xlsx 검토 「응 순서대로 진행해줘」 2번)
 - data/casual-tree.json · data/casual-tree-v2.json — 화풍공방 공통 원본 동기화(장소 넷 · 옷 열하나, start_median) — 버전2 자세 칸은 버전2 공방만
 
